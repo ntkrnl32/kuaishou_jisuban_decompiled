@@ -1,0 +1,74 @@
+.class public Lc/t/m/g/m4$b;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lc/t/m/g/m4;->o()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lc/t/m/g/m4;
+
+
+# direct methods
+.method public constructor <init>(Lc/t/m/g/m4;)V
+    .locals 0
+
+    .line 17170432
+    iput-object p1, p0, Lc/t/m/g/m4$b;->a:Lc/t/m/g/m4;
+
+    .line 17170433
+    .line 17170434
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 17170435
+    .line 17170436
+    .line 17170437
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 1
+
+    .line 65536
+    iget-object v0, p0, Lc/t/m/g/m4$b;->a:Lc/t/m/g/m4;
+
+    .line 65537
+    .line 65538
+    invoke-virtual {v0}, Lc/t/m/g/m4;->p()V
+
+    .line 65539
+    .line 65540
+    .line 65541
+    iget-object v0, p0, Lc/t/m/g/m4$b;->a:Lc/t/m/g/m4;
+
+    .line 65542
+    .line 65543
+    invoke-static {v0}, Lc/t/m/g/m4;->a(Lc/t/m/g/m4;)Ljava/util/concurrent/CountDownLatch;
+
+    .line 65544
+    .line 65545
+    .line 65546
+    move-result-object v0
+
+    .line 65547
+    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
+
+    .line 65548
+    .line 65549
+    .line 65550
+    return-void
+.end method

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/root_view" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070212" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/search_bg_icon" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600ac" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600b2" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070272" n1:scaleType="fitXY" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/rank_widget_msg_container" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_marginBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057">
+        <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginTop="1.5dip" n1:layout_marginBottom="1.5dip" n1:minHeight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060060" n1:layout_weight="1.0">
+            <ImageView n1:id="@id/iv_logo" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600ec" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005a" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070273" n1:layout_centerVertical="true" />
+            <ImageView n1:id="@id/search_btn" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060060" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060060" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070275" n1:scaleType="fitEnd" n1:layout_toRightOf="@id/iv_logo" n1:layout_alignParentRight="true" n1:layout_centerVertical="true" />
+        </RelativeLayout>
+        <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c00a3" />
+        <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c00a3" />
+        <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c00a3" />
+        <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c00a3" />
+    </LinearLayout>
+</FrameLayout>

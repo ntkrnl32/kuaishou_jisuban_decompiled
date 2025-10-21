@@ -1,0 +1,72 @@
+.class public final Lcom/kuaishou/live/ad/fanstop/LiveAudienceAdNeoPendantPresenter$h;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lhek/g;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/kuaishou/live/ad/fanstop/LiveAudienceAdNeoPendantPresenter;->q()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lhek/g;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Lcom/kuaishou/live/ad/fanstop/LiveAudienceAdNeoPendantPresenter;
+
+
+# direct methods
+.method public constructor <init>(Lcom/kuaishou/live/ad/fanstop/LiveAudienceAdNeoPendantPresenter;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/kuaishou/live/ad/fanstop/LiveAudienceAdNeoPendantPresenter$h;->b:Lcom/kuaishou/live/ad/fanstop/LiveAudienceAdNeoPendantPresenter;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public accept(Ljava/lang/Object;)V
+    .locals 2
+
+    .line 16908288
+    check-cast p1, Lf37/d;
+
+    .line 16908289
+    .line 16908290
+    iget-object p1, p1, Lf37/d;->F:Lf37/e;
+
+    .line 16908291
+    .line 16908292
+    iget-object v0, p0, Lcom/kuaishou/live/ad/fanstop/LiveAudienceAdNeoPendantPresenter$h;->b:Lcom/kuaishou/live/ad/fanstop/LiveAudienceAdNeoPendantPresenter;
+
+    .line 16908293
+    .line 16908294
+    iget-wide v0, v0, Lcom/kuaishou/live/ad/fanstop/LiveAudienceAdNeoPendantPresenter;->G:J
+
+    .line 16908295
+    .line 16908296
+    iput-wide v0, p1, Lf37/e;->q2:J
+
+    .line 16908297
+    .line 16908298
+    return-void
+.end method

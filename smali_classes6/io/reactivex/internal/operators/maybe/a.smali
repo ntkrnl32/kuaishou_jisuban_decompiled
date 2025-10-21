@@ -1,0 +1,78 @@
+.class public abstract Lio/reactivex/internal/operators/maybe/a;
+.super Leek/m;
+.source "kSourceFile"
+
+# interfaces
+.implements Lio/reactivex/internal/fuseable/f;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        "R:",
+        "Ljava/lang/Object;",
+        ">",
+        "Leek/m<",
+        "TR;>;",
+        "Lio/reactivex/internal/fuseable/f<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final b:Leek/q;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Leek/q<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Leek/q;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Leek/q<",
+            "TT;>;)V"
+        }
+    .end annotation
+
+    .line 17039360
+    invoke-direct {p0}, Leek/m;-><init>()V
+
+    .line 17039361
+    .line 17039362
+    .line 17039363
+    iput-object p1, p0, Lio/reactivex/internal/operators/maybe/a;->b:Leek/q;
+
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Leek/q;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Leek/q<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 65536
+    iget-object v0, p0, Lio/reactivex/internal/operators/maybe/a;->b:Leek/q;
+
+    .line 65537
+    .line 65538
+    return-object v0
+.end method

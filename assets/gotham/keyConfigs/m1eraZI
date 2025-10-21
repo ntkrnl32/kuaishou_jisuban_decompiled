@@ -1,0 +1,206 @@
+[
+    {
+        "keyName": "conEnable",
+        "keyType": 2
+    },
+    {
+        "keyName": "california_enable_v4",
+        "keyType": 0
+    },
+    {
+        "keyName": "gothamLocalCacheRequestEnable",
+        "keyType": 2
+    },
+    {
+        "keyName": "goFull",
+        "keyType": 2
+    },
+    {
+        "keyName": "goFuseEnable",
+        "keyType": 2
+    },
+    {
+        "keyName": "goIntent",
+        "keyType": 2
+    },
+    {
+        "keyName": "gotham_read_clipboard_when_foreground",
+        "keyType": 2
+    },
+    {
+        "keyName": "goSearch",
+        "keyType": 2
+    },
+    {
+        "keyName": "goAlarm",
+        "keyType": 2
+    },
+    {
+        "keyName": "goDisplay",
+        "keyType": 2
+    },
+    {
+        "keyName": "goTheme",
+        "keyType": 2
+    },
+    {
+        "keyName": "goWallet",
+        "keyType": 2
+    },
+    {
+        "keyName": "goContentCatcher",
+        "keyType": 2
+    },
+    {
+        "keyName": "goMediaButton",
+        "keyType": 2
+    },
+    {
+        "keyName": "goVBPush",
+        "keyType": 2
+    },
+    {
+        "keyName": "goUpdater",
+        "keyType": 2
+    },
+    {
+        "keyName": "goFree",
+        "keyType": 2
+    },
+    {
+        "keyName": "goHarmonyConnect",
+        "keyType": 2
+    },
+    {
+        "keyName": "goVivoAssists",
+        "keyType": 2
+    },
+    {
+        "keyName": "goWindow",
+        "keyType": 2
+    },
+    {
+        "keyName": "goPush",
+        "keyType": 2
+    },
+    {
+        "keyName": "gothamLibPluginEnable",
+        "keyType": 2
+    },
+    {
+        "keyName": "go_dialog_show_frequency_in_minutes",
+        "keyType": 3
+    },
+    {
+        "keyName": "gothamLocalCacheClearDBEnable",
+        "keyType": 2
+    },
+    {
+        "keyName": "gothamEveManagerEnable",
+        "keyType": 2
+    },
+    {
+        "keyName": "lock_screen_v2_swipe_top_open",
+        "keyType": 2
+    },
+    {
+        "keyName": "go_dtk_template_enable",
+        "keyType": 2
+    },
+    {
+        "keyName": "go_can_capture",
+        "keyType": 2
+    },
+    {
+        "keyName": "gotham_local_active_decision_fuse",
+        "keyType": 2
+    },
+    {
+        "keyName": "matrix_local_today_active_fuse",
+        "keyType": 2
+    },
+    {
+        "keyName": "goEnableDtk",
+        "keyType": 2
+    },
+    {
+        "keyName": "screenLockPush_v2",
+        "keyType": 2
+    },
+    {
+        "keyName": "go_floating_window_interceptor_enable",
+        "keyType": 2
+    },
+    {
+        "keyName": "spring_dialog_vibrate_enable",
+        "keyType": 2
+    },
+    {
+        "keyName": "gotham_timing_home_and_app_enter_barrier_times",
+        "keyType": 3
+    },
+    {
+        "keyName": "gotham_timing_trigger",
+        "keyType": 2
+    },
+    {
+        "keyName": "gothamEnableRealTimeLog",
+        "keyType": 2
+    },
+    {
+        "keyName": "gothamRequestEnable",
+        "keyType": 2
+    },
+    {
+        "keyName": "goOTheme",
+        "keyType": 2
+    },
+    {
+        "keyName": "goMsp",
+        "keyType": 2
+    },
+    {
+        "keyName": "gotham_detect_status_bar",
+        "keyType": 2
+    },
+    {
+        "keyName": "gothamBoloLibPluginEnable",
+        "keyType": 2
+    },
+    {
+        "keyName": "goHwPoiEnable",
+        "keyType": 2
+    },
+    {
+        "keyName": "gothamEveManagerModuleUseful",
+        "keyType": 2
+    },
+    {
+        "keyName": "gothamEveAbTestFrequency",
+        "keyType": 3
+    },
+    {
+        "keyName": "gothamEveManagerEnableV2",
+        "keyType": 2
+    },
+    {
+        "keyName": "goHwPoiLabelList",
+        "keyType": 0
+    },
+    {
+        "keyName": "go_cache_pic_prefetch_nonrealtime",
+        "keyType": 2
+    },
+    {
+        "keyName": "go_cache_pic_prefetch_realtime",
+        "keyType": 2
+    },
+    {
+        "keyName": "go_add_new_task_flag",
+        "keyType": 2
+    },
+    {
+        "keyName": "go_foreground_block_enable",
+        "keyType": 2
+    }
+]

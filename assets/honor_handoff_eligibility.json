@@ -1,0 +1,27 @@
+{
+  "Version": "1.03",
+  "Phone": [
+    {
+      "Policy": 1,
+      "Package": "com.kuaishou.nebula",
+      "AppId":104409573,
+      "AppMarket": [
+        2
+      ],
+      "MinVersionCode": "0",
+      "MinVersion": "13.0.10"
+    }
+  ],
+  "Tablet": [
+    {
+      "Policy": 1,
+      "Package": "com.kuaishou.nebula",
+      "AppId":104409573,
+      "AppMarket": [
+        2
+      ],
+      "MinVersionCode": "0",
+      "MinVersion": "13.0.10"
+    }
+  ]
+}

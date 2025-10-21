@@ -1,0 +1,85 @@
+.class public final synthetic Lz19/n;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic b:Ljava/lang/Runnable;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Runnable;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lz19/n;->b:Ljava/lang/Runnable;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    .line 65536
+    iget-object v0, p0, Lz19/n;->b:Ljava/lang/Runnable;
+
+    .line 65537
+    .line 65538
+    invoke-static {}, Lcom/kwai/framework/init/f;->a()Z
+
+    .line 65539
+    .line 65540
+    .line 65541
+    move-result v1
+
+    .line 65542
+    if-eqz v1, :cond_0
+
+    .line 65543
+    .line 65544
+    sget-object v1, Lcom/kwai/framework/init/f;->b:Ljava/util/List;
+
+    .line 65545
+    .line 65546
+    monitor-enter v1
+
+    .line 65547
+    :try_start_0
+    invoke-interface {v1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 65548
+    .line 65549
+    .line 65550
+    monitor-exit v1
+
+    .line 65551
+    goto :goto_0
+
+    .line 65552
+    :catchall_0
+    move-exception v0
+
+    .line 65553
+    monitor-exit v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 65554
+    throw v0
+
+    .line 65555
+    :cond_0
+    invoke-static {v0}, Lcom/kwai/async/a;->j(Ljava/lang/Runnable;)Ljava/util/concurrent/Future;
+
+    .line 65556
+    .line 65557
+    .line 65558
+    :goto_0
+    return-void
+.end method

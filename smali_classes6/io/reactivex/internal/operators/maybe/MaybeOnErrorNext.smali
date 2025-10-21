@@ -1,0 +1,115 @@
+.class public final Lio/reactivex/internal/operators/maybe/MaybeOnErrorNext;
+.super Lio/reactivex/internal/operators/maybe/a;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lio/reactivex/internal/operators/maybe/MaybeOnErrorNext$OnErrorNextMaybeObserver;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lio/reactivex/internal/operators/maybe/a<",
+        "TT;TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final c:Lhek/o;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lhek/o<",
+            "-",
+            "Ljava/lang/Throwable;",
+            "+",
+            "Leek/q<",
+            "+TT;>;>;"
+        }
+    .end annotation
+.end field
+
+.field public final d:Z
+
+
+# direct methods
+.method public constructor <init>(Leek/q;Lhek/o;Z)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Leek/q<",
+            "TT;>;",
+            "Lhek/o<",
+            "-",
+            "Ljava/lang/Throwable;",
+            "+",
+            "Leek/q<",
+            "+TT;>;>;Z)V"
+        }
+    .end annotation
+
+    .line 50462720
+    invoke-direct {p0, p1}, Lio/reactivex/internal/operators/maybe/a;-><init>(Leek/q;)V
+
+    .line 50462721
+    .line 50462722
+    .line 50462723
+    iput-object p2, p0, Lio/reactivex/internal/operators/maybe/MaybeOnErrorNext;->c:Lhek/o;
+
+    .line 50462724
+    .line 50462725
+    iput-boolean p3, p0, Lio/reactivex/internal/operators/maybe/MaybeOnErrorNext;->d:Z
+
+    .line 50462726
+    .line 50462727
+    return-void
+.end method
+
+
+# virtual methods
+.method public H(Leek/p;)V
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Leek/p<",
+            "-TT;>;)V"
+        }
+    .end annotation
+
+    .line 17235968
+    iget-object v0, p0, Lio/reactivex/internal/operators/maybe/a;->b:Leek/q;
+
+    .line 17235969
+    .line 17235970
+    new-instance v1, Lio/reactivex/internal/operators/maybe/MaybeOnErrorNext$OnErrorNextMaybeObserver;
+
+    .line 17235971
+    .line 17235972
+    iget-object v2, p0, Lio/reactivex/internal/operators/maybe/MaybeOnErrorNext;->c:Lhek/o;
+
+    .line 17235973
+    .line 17235974
+    iget-boolean v3, p0, Lio/reactivex/internal/operators/maybe/MaybeOnErrorNext;->d:Z
+
+    .line 17235975
+    .line 17235976
+    invoke-direct {v1, p1, v2, v3}, Lio/reactivex/internal/operators/maybe/MaybeOnErrorNext$OnErrorNextMaybeObserver;-><init>(Leek/p;Lhek/o;Z)V
+
+    .line 17235977
+    .line 17235978
+    .line 17235979
+    invoke-interface {v0, v1}, Leek/q;->b(Leek/p;)V
+
+    .line 17235980
+    .line 17235981
+    .line 17235982
+    return-void
+.end method

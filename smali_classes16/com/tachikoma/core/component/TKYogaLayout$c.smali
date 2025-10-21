@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/tachikoma/core/component/TKYogaLayout$c;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tachikoma/core/component/TKYogaLayout;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "c"
+.end annotation
+
+
+# virtual methods
+.method public abstract dispatchTouchEvent(Landroid/view/MotionEvent;)Z
+.end method

@@ -1,0 +1,148 @@
+{
+  "base": [
+    {
+      "platform": "all",
+      "priority": 10,
+      "action": "KwaiKnr"
+    },
+    {
+      "platform": "all",
+      "matchCondition": {
+        "regex": "^http[s]?://[^\\s]*"
+      },
+      "action": "OpenH5Url",
+      "priority": 5
+    },
+    {
+      "platform": "all",
+      "priority": 4,
+      "action": "KWAI_SCHEME"
+    },
+    {
+      "platform": "all",
+      "priority": 2,
+      "action": "UnknownKwaiString"
+    },
+    {
+      "platform": "android",
+      "priority": 0,
+      "action": "PlainString"
+    }
+  ],
+  "standard": [
+    {
+      "platform": "all",
+      "matchCondition": {
+        "regex": "http[s]?://[^\\s]*/u/[a-z0-9_\\-]+"
+      },
+      "action": "OpenProfile",
+      "priority": 1010
+    },
+    {
+      "platform": "all",
+      "matchCondition": {
+        "regex": "/l/[a-z0-9_\\-]+"
+      },
+      "action": "OAuth",
+      "priority": 990
+    },
+    {
+      "platform": "all",
+      "matchCondition": {
+        "host": [
+          "open.kuaishou.com",
+          "open.test.gifshow.com"
+        ],
+        "path": [
+          "/oauth2/qr/authorize"
+        ]
+      },
+      "action": "NativeOAuth",
+      "priority": 980
+    },
+    {
+      "platform": "all",
+      "matchCondition": {
+        "host": [
+          "miniapi.ksapisrv.com",
+          "miniapi.gifshow.com",
+          "miniapp.corp.kuaishou.com",
+          "miniapp-server.test.gifshow.com"
+        ],
+        "path": [
+          "/rest/miniapi/scheme"
+        ]
+      },
+      "action": "OpenMiniApp",
+      "priority": 960
+    },
+    {
+      "platform": "android",
+      "priority": 950,
+      "action": "KWAI_LOGGER"
+    }
+  ],
+  "custom": [
+    {
+      "platform": "all",
+      "matchCondition": {
+        "regex": "^studio://post\\?effectId=.+"
+      },
+      "action": "OpenStudioTool",
+      "priority": 990
+    },
+    {
+      "platform": "all",
+      "priority": 957,
+      "action": "KwaiGrowth"
+    },
+    {
+      "platform": "all",
+      "priority": 955,
+      "action": "KwaiToken"
+    },
+    {
+      "platform": "android",
+      "priority": 930,
+      "action": "KWAI_PLUGIN"
+    },
+    {
+      "platform": "android",
+      "priority": 910,
+      "action": "KWAI_FT_TEST"
+    },
+    {
+      "platform": "android",
+      "priority": 911,
+      "action": "KWAI_MOCK_ENV_TOOL"
+    },
+    {
+      "platform": "android",
+      "priority": 1000,
+      "action": "LocalBusinessCouponVerification"
+    },
+    {
+      "platform": "android",
+      "priority": 1100,
+      "action": "LocalBusinessAuthorize"
+    },
+    {
+      "platform": "all",
+      "priority": 3,
+      "action": "KwaiTachikomaPreview"
+    },
+    {
+      "platform": "all",
+      "matchCondition": {
+        "regex": "^kstool://.+"
+      },
+      "action": "KSTool",
+      "priority": 666
+    },
+    {
+      "platform": "all",
+      "action": "KProxy",
+      "priority": 665
+    }
+  ]
+}

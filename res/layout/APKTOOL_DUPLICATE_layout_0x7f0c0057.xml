@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/root" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600e8" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600e8" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/widget_operation_icon" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <FrameLayout n1:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <ImageView n1:id="@id/widget_gradient" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitXY" />
+            <LinearLayout n1:orientation="vertical" n1:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060070" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c006f" />
+                <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c005a" />
+            </LinearLayout>
+        </FrameLayout>
+    </FrameLayout>
+    <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c0050" />
+</FrameLayout>

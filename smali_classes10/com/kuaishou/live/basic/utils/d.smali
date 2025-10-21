@@ -1,0 +1,49 @@
+.class public final synthetic Lcom/kuaishou/live/basic/utils/d;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lqfk/a;
+
+
+# static fields
+.field public static final synthetic b:Lcom/kuaishou/live/basic/utils/d;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/kuaishou/live/basic/utils/d;
+
+    invoke-direct {v0}, Lcom/kuaishou/live/basic/utils/d;-><init>()V
+
+    sput-object v0, Lcom/kuaishou/live/basic/utils/d;->b:Lcom/kuaishou/live/basic/utils/d;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 0
+    sget-object v0, Lw62/p;->a:Lcom/kwai/sdk/bizmonitor/error/BizErrorReporter;
+
+    .line 1
+    .line 2
+    sget-object v0, Ljz8/a;->a:Ljava/lang/String;
+
+    .line 3
+    .line 4
+    return-object v0
+.end method

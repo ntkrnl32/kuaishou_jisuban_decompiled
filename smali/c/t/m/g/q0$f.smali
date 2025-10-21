@@ -1,0 +1,65 @@
+.class public Lc/t/m/g/q0$f;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Landroid/location/GpsStatus$NmeaListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lc/t/m/g/q0;->h()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lc/t/m/g/q0;
+
+
+# direct methods
+.method public constructor <init>(Lc/t/m/g/q0;)V
+    .locals 0
+
+    .line 17170432
+    iput-object p1, p0, Lc/t/m/g/q0$f;->a:Lc/t/m/g/q0;
+
+    .line 17170433
+    .line 17170434
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 17170435
+    .line 17170436
+    .line 17170437
+    return-void
+.end method
+
+
+# virtual methods
+.method public onNmeaReceived(JLjava/lang/String;)V
+    .locals 1
+
+    .line 37617664
+    iget-object v0, p0, Lc/t/m/g/q0$f;->a:Lc/t/m/g/q0;
+
+    .line 37617665
+    .line 37617666
+    invoke-static {v0}, Lc/t/m/g/q0;->a(Lc/t/m/g/q0;)Lc/t/m/g/q0$g;
+
+    .line 37617667
+    .line 37617668
+    .line 37617669
+    move-result-object v0
+
+    .line 37617670
+    invoke-virtual {v0, p1, p2, p3}, Lc/t/m/g/q0$g;->a(JLjava/lang/String;)V
+
+    .line 37617671
+    .line 37617672
+    .line 37617673
+    return-void
+.end method

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:background="@color/APKTOOL_DUPLICATE_color_0x7f050150" n1:layout_width="fill_parent" n1:layout_height="70.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/downloadback_icon" n1:layout_width="40.0dip" n1:layout_height="40.0dip" n1:layout_margin="10.0dip" n1:src="@drawable/icon_download_resume" n1:scaleType="centerCrop" n1:layout_alignParentLeft="true" n1:layout_centerVertical="true" />
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="vertical" n1:paddingLeft="5.0dip" n1:paddingTop="10.0dip" n1:paddingRight="5.0dip" n1:paddingBottom="10.0dip" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_toRightOf="@id/downloadback_icon">
+        <TextView n1:textSize="15.0dip" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050082" n1:ellipsize="end" n1:id="@id/downloadback_name" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="1" />
+        <TextView n1:textSize="13.0dip" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0500ba" n1:ellipsize="end" n1:gravity="left" n1:id="@id/downloadback_detail" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:maxLines="1" />
+    </LinearLayout>
+    <TextView n1:textSize="13.0dip" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050077" n1:gravity="center" n1:id="@id/downloadback_install" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07018d" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007a" n1:layout_height="24.5dip" n1:layout_margin="15.0dip" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f11000f" />
+</LinearLayout>

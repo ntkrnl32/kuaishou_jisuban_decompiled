@@ -1,0 +1,42 @@
+version: 2.12.1
+apkFileName: input.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 21
+  targetSdkVersion: 30
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 10684
+  versionName: 13.9.10.10684
+doNotCompress:
+- aac
+- arsc
+- mp3
+- mp4
+- png
+- so
+- webp
+- HMSCore-availableupdate.properties
+- HMSCore-base.properties
+- HMSCore-baselegacyapi.properties
+- HMSCore-device.properties
+- HMSCore-hatool.properties
+- HMSCore-log.properties
+- HMSCore-stats.properties
+- HMSCore-ui.properties
+- META-INF/robust2_id
+- META-INF/services/ngk.j0
+- META-INF/services/tgk.a0
+- agconnect-core.properties
+- assets/channel.mf
+- assets/com.smile.gifmaker_20002_pack.bytes
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/filedownloader.properties
+- assets/gzip_entry_tag_config.json
+- network-common.properties
+- network-grs.properties
+- okhttp3/internal/publicsuffix/publicsuffixes.gz

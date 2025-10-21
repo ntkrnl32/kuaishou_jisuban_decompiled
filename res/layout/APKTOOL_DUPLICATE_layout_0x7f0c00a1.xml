@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/root_view" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700c9" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/ll_search_bg" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600b1" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600b2" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070271" n1:scaleType="fitXY" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_marginBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a">
+        <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c00a4" />
+        <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c00a3" />
+        <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c00a3" />
+        <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c00a3" />
+        <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c00a3" />
+    </LinearLayout>
+</FrameLayout>

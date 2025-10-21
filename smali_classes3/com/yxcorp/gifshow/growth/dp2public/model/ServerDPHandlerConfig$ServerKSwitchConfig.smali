@@ -1,0 +1,226 @@
+.class public final Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$ServerKSwitchConfig;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "ServerKSwitchConfig"
+.end annotation
+
+
+# instance fields
+.field public dpTag:Ljava/lang/String;
+    .annotation runtime Lxs/c;
+        value = "dpTag"
+    .end annotation
+.end field
+
+.field public rule:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$KSwitchItemConfig;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation runtime Lxs/c;
+        value = "rule"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    const-class v0, Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$ServerKSwitchConfig;
+
+    .line 4
+    .line 5
+    const-string v1, "1"
+
+    .line 6
+    .line 7
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoid(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :cond_0
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 15
+    .line 16
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 17
+    .line 18
+    .line 19
+    iput-object v0, p0, Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$ServerKSwitchConfig;->rule:Ljava/util/List;
+
+    .line 20
+    .line 21
+    const-string v0, ""
+
+    .line 22
+    .line 23
+    iput-object v0, p0, Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$ServerKSwitchConfig;->dpTag:Ljava/lang/String;
+
+    .line 24
+    .line 25
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getDpTag()Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$ServerKSwitchConfig;->dpTag:Ljava/lang/String;
+
+    .line 1
+    .line 2
+    return-object v0
+.end method
+
+.method public final getRule()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$KSwitchItemConfig;",
+            ">;"
+        }
+    .end annotation
+
+    .line 0
+    iget-object v0, p0, Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$ServerKSwitchConfig;->rule:Ljava/util/List;
+
+    .line 1
+    .line 2
+    return-object v0
+.end method
+
+.method public final setDpTag(Ljava/lang/String;)V
+    .locals 2
+
+    .line 20905984
+    const-class v0, Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$ServerKSwitchConfig;
+
+    .line 20905985
+    .line 20905986
+    const-string v1, "3"
+
+    .line 20905987
+    .line 20905988
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 20905989
+    .line 20905990
+    .line 20905991
+    move-result v0
+
+    .line 20905992
+    if-eqz v0, :cond_0
+
+    .line 20905993
+    .line 20905994
+    return-void
+
+    .line 20905995
+    :cond_0
+    const-string v0, "<set-?>"
+
+    .line 20905996
+    .line 20905997
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 20905998
+    .line 20905999
+    .line 20906000
+    iput-object p1, p0, Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$ServerKSwitchConfig;->dpTag:Ljava/lang/String;
+
+    .line 20906001
+    .line 20906002
+    return-void
+.end method
+
+.method public final setRule(Ljava/util/List;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$KSwitchItemConfig;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 20905984
+    const-class v0, Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$ServerKSwitchConfig;
+
+    .line 20905985
+    .line 20905986
+    const-string v1, "2"
+
+    .line 20905987
+    .line 20905988
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 20905989
+    .line 20905990
+    .line 20905991
+    move-result v0
+
+    .line 20905992
+    if-eqz v0, :cond_0
+
+    .line 20905993
+    .line 20905994
+    return-void
+
+    .line 20905995
+    :cond_0
+    const-string v0, "<set-?>"
+
+    .line 20905996
+    .line 20905997
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 20905998
+    .line 20905999
+    .line 20906000
+    iput-object p1, p0, Lcom/yxcorp/gifshow/growth/dp2public/model/ServerDPHandlerConfig$ServerKSwitchConfig;->rule:Ljava/util/List;
+
+    .line 20906001
+    .line 20906002
+    return-void
+.end method

@@ -1,0 +1,157 @@
+{
+  "HotSlideRerank" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "mainfollow" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "LaunchSlide" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "MerchantPreload" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "HistoryPoorNetPredict" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "EveFindAppChurnTask" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "VideoViewPredict" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "HotLaunchRealtimeTab" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "EvePlaySpeedTask" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "ChurnEveTask" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "InnerSearchRerank" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "ChurnForData" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "PostStickerRerank" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "FollowRefresh" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "FollowRedDotDisplayDecision" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "ChurnForFeaturePage" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "ActivePreloading" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "XTabEveTask" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "TopPageChangeReport" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "NearbyToOtherGuide" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "EveCommentRank" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "AdLaunchPrediction" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "SearchRerank" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "EveNRUProfilePred" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "ChurnTimePredictor" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "POI_PLC_CTR_PREDICTION" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "LocalLifePoiHesitateSignal" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "LocalLifeJudgeEnterProductDetail" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "LocalLifeEnterPoiRecommendGoods" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "LocalLifeClockInRerank" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  },
+  "LocalLifeGoodsCardRerank" : {
+    "enableTaskActivate" : false,
+    "enableTaskSaveInfer" : false,
+    "enableTaskInferenceReturnResult" : false
+  }
+}

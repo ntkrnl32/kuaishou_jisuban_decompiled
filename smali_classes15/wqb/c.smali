@@ -1,0 +1,42 @@
+.class public final synthetic Lwqb/c;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lcom/kwai/video/krtc/rtcengine/internal/y$a;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Ljava/lang/String;
+
+
+# direct methods
+.method public synthetic constructor <init>(ILjava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lwqb/c;->a:I
+
+    iput-object p2, p0, Lwqb/c;->b:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)V
+    .locals 2
+
+    iget v0, p0, Lwqb/c;->a:I
+
+    iget-object v1, p0, Lwqb/c;->b:Ljava/lang/String;
+
+    check-cast p1, Lcom/kwai/video/krtc/rtcengine/IRtcEngineEventHandler;
+
+    invoke-static {v0, v1, p1}, Lcom/kwai/video/krtc/rtcengine/extend/a/b$2;->a(ILjava/lang/String;Lcom/kwai/video/krtc/rtcengine/IRtcEngineEventHandler;)V
+
+    return-void
+.end method

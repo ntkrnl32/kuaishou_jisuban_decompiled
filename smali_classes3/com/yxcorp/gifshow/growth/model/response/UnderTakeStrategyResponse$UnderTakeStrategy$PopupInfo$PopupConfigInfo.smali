@@ -1,0 +1,193 @@
+.class public final Lcom/yxcorp/gifshow/growth/model/response/UnderTakeStrategyResponse$UnderTakeStrategy$PopupInfo$PopupConfigInfo;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yxcorp/gifshow/growth/model/response/UnderTakeStrategyResponse$UnderTakeStrategy$PopupInfo;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "PopupConfigInfo"
+.end annotation
+
+
+# instance fields
+.field public bundleId:Ljava/lang/String;
+    .annotation runtime Lxs/c;
+        value = "bundleId"
+    .end annotation
+.end field
+
+.field public krnUrl:Ljava/lang/String;
+    .annotation runtime Lxs/c;
+        value = "krnUrl"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    const-class v0, Lcom/yxcorp/gifshow/growth/model/response/UnderTakeStrategyResponse$UnderTakeStrategy$PopupInfo$PopupConfigInfo;
+
+    .line 4
+    .line 5
+    const-string v1, "1"
+
+    .line 6
+    .line 7
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoid(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    :cond_0
+    const-string v0, ""
+
+    .line 15
+    .line 16
+    iput-object v0, p0, Lcom/yxcorp/gifshow/growth/model/response/UnderTakeStrategyResponse$UnderTakeStrategy$PopupInfo$PopupConfigInfo;->bundleId:Ljava/lang/String;
+
+    .line 17
+    .line 18
+    iput-object v0, p0, Lcom/yxcorp/gifshow/growth/model/response/UnderTakeStrategyResponse$UnderTakeStrategy$PopupInfo$PopupConfigInfo;->krnUrl:Ljava/lang/String;
+
+    .line 19
+    .line 20
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getBundleId()Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lcom/yxcorp/gifshow/growth/model/response/UnderTakeStrategyResponse$UnderTakeStrategy$PopupInfo$PopupConfigInfo;->bundleId:Ljava/lang/String;
+
+    .line 1
+    .line 2
+    return-object v0
+.end method
+
+.method public final getKrnUrl()Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lcom/yxcorp/gifshow/growth/model/response/UnderTakeStrategyResponse$UnderTakeStrategy$PopupInfo$PopupConfigInfo;->krnUrl:Ljava/lang/String;
+
+    .line 1
+    .line 2
+    return-object v0
+.end method
+
+.method public final setBundleId(Ljava/lang/String;)V
+    .locals 2
+
+    .line 20905984
+    const-class v0, Lcom/yxcorp/gifshow/growth/model/response/UnderTakeStrategyResponse$UnderTakeStrategy$PopupInfo$PopupConfigInfo;
+
+    .line 20905985
+    .line 20905986
+    const-string v1, "2"
+
+    .line 20905987
+    .line 20905988
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 20905989
+    .line 20905990
+    .line 20905991
+    move-result v0
+
+    .line 20905992
+    if-eqz v0, :cond_0
+
+    .line 20905993
+    .line 20905994
+    return-void
+
+    .line 20905995
+    :cond_0
+    const-string v0, "<set-?>"
+
+    .line 20905996
+    .line 20905997
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 20905998
+    .line 20905999
+    .line 20906000
+    iput-object p1, p0, Lcom/yxcorp/gifshow/growth/model/response/UnderTakeStrategyResponse$UnderTakeStrategy$PopupInfo$PopupConfigInfo;->bundleId:Ljava/lang/String;
+
+    .line 20906001
+    .line 20906002
+    return-void
+.end method
+
+.method public final setKrnUrl(Ljava/lang/String;)V
+    .locals 2
+
+    .line 20905984
+    const-class v0, Lcom/yxcorp/gifshow/growth/model/response/UnderTakeStrategyResponse$UnderTakeStrategy$PopupInfo$PopupConfigInfo;
+
+    .line 20905985
+    .line 20905986
+    const-string v1, "3"
+
+    .line 20905987
+    .line 20905988
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 20905989
+    .line 20905990
+    .line 20905991
+    move-result v0
+
+    .line 20905992
+    if-eqz v0, :cond_0
+
+    .line 20905993
+    .line 20905994
+    return-void
+
+    .line 20905995
+    :cond_0
+    const-string v0, "<set-?>"
+
+    .line 20905996
+    .line 20905997
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 20905998
+    .line 20905999
+    .line 20906000
+    iput-object p1, p0, Lcom/yxcorp/gifshow/growth/model/response/UnderTakeStrategyResponse$UnderTakeStrategy$PopupInfo$PopupConfigInfo;->krnUrl:Ljava/lang/String;
+
+    .line 20906001
+    .line 20906002
+    return-void
+.end method

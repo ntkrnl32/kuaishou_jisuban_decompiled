@@ -1,0 +1,258 @@
+.class public final Lg/b$b;
+.super Lg/h$a;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lg/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+
+# instance fields
+.field public a:Ljava/lang/Integer;
+
+.field public b:Ljava/lang/String;
+
+.field public c:Ljava/lang/String;
+
+.field public d:Ljava/util/Set;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Set<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public e:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lg/h$a;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(I)Lg/h$a;
+    .locals 0
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lg/b$b;->a:Ljava/lang/Integer;
+
+    return-object p0
+.end method
+
+.method public b(Ljava/lang/String;)Lg/h$a;
+    .locals 1
+
+    const-string v0, "Null bcCdn"
+
+    invoke-static {p1, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p1, p0, Lg/b$b;->b:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public c(Ljava/util/Set;)Lg/h$a;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Set<",
+            "Ljava/lang/String;",
+            ">;)",
+            "Lg/h$a;"
+        }
+    .end annotation
+
+    const-string v0, "Null bcCdnList"
+
+    invoke-static {p1, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p1, p0, Lg/b$b;->d:Ljava/util/Set;
+
+    return-object p0
+.end method
+
+.method public d()Lg/h;
+    .locals 9
+
+    iget-object v0, p0, Lg/b$b;->a:Ljava/lang/Integer;
+
+    if-nez v0, :cond_0
+
+    const-string v0, " bcVer"
+
+    goto :goto_0
+
+    :cond_0
+    const-string v0, ""
+
+    :goto_0
+    iget-object v1, p0, Lg/b$b;->b:Ljava/lang/String;
+
+    if-nez v1, :cond_1
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, " bcCdn"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_1
+    iget-object v1, p0, Lg/b$b;->c:Ljava/lang/String;
+
+    if-nez v1, :cond_2
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, " bcMd5"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_2
+    iget-object v1, p0, Lg/b$b;->d:Ljava/util/Set;
+
+    if-nez v1, :cond_3
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, " bcCdnList"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_3
+    iget-object v1, p0, Lg/b$b;->e:Ljava/lang/String;
+
+    if-nez v1, :cond_4
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, " vmBizId"
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_4
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5
+
+    new-instance v0, Lg/b;
+
+    iget-object v1, p0, Lg/b$b;->a:Ljava/lang/Integer;
+
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v3
+
+    iget-object v4, p0, Lg/b$b;->b:Ljava/lang/String;
+
+    iget-object v5, p0, Lg/b$b;->c:Ljava/lang/String;
+
+    iget-object v6, p0, Lg/b$b;->d:Ljava/util/Set;
+
+    iget-object v7, p0, Lg/b$b;->e:Ljava/lang/String;
+
+    const/4 v8, 0x0
+
+    move-object v2, v0
+
+    invoke-direct/range {v2 .. v8}, Lg/b;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/util/Set;Ljava/lang/String;Lg/b$a;)V
+
+    return-object v0
+
+    :cond_5
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v3, "Missing required properties:"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+.end method
+
+.method public e(Ljava/lang/String;)Lg/h$a;
+    .locals 1
+
+    const-string v0, "Null bcMd5"
+
+    invoke-static {p1, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p1, p0, Lg/b$b;->c:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public f(Ljava/lang/String;)Lg/h$a;
+    .locals 1
+
+    const-string v0, "Null vmBizId"
+
+    invoke-static {p1, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    iput-object p1, p0, Lg/b$b;->e:Ljava/lang/String;
+
+    return-object p0
+.end method

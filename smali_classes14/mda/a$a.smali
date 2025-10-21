@@ -1,0 +1,34 @@
+.class public interface abstract Lmda/a$a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lmda/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "a"
+.end annotation
+
+
+# virtual methods
+.method public abstract a(Lmda/b;)Lmda/a$a;
+.end method
+
+.method public abstract b(Ljava/util/List;)Lmda/a$a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lmda/b;",
+            ">;)",
+            "Lmda/a$a;"
+        }
+    .end annotation
+.end method
+
+.method public abstract build()Lmda/a;
+.end method

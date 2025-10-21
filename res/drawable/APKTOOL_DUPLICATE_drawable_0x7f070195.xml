@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:variablePadding="true" android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="60" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070196" />
+    <item android:duration="60" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070197" />
+    <item android:duration="60" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070198" />
+    <item android:duration="60" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070199" />
+    <item android:duration="60" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07019a" />
+    <item android:duration="60" android:drawable="@drawable/bar" />
+    <item android:duration="60" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07019c" />
+    <item android:duration="60" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07019d" />
+    <item android:duration="60" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07019e" />
+    <item android:duration="60" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07019f" />
+    <item android:duration="60" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701a0" />
+    <item android:duration="60" android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701a1" />
+</animation-list>

@@ -1,0 +1,362 @@
+.class public final Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig$TypeAdapter;
+.super Lcom/google/gson/TypeAdapter;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/gson/TypeAdapter<",
+        "Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final b:Lbt/a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lbt/a<",
+            "Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# instance fields
+.field public final a:Lcom/google/gson/Gson;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    .line 65536
+    const-class v0, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig;
+
+    .line 65537
+    .line 65538
+    invoke-static {v0}, Lbt/a;->get(Ljava/lang/Class;)Lbt/a;
+
+    .line 65539
+    .line 65540
+    .line 65541
+    move-result-object v0
+
+    .line 65542
+    sput-object v0, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig$TypeAdapter;->b:Lbt/a;
+
+    .line 65543
+    .line 65544
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/google/gson/Gson;)V
+    .locals 2
+
+    .line 18546688
+    invoke-direct {p0}, Lcom/google/gson/TypeAdapter;-><init>()V
+
+    .line 18546689
+    .line 18546690
+    .line 18546691
+    const-class v0, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig$TypeAdapter;
+
+    .line 18546692
+    .line 18546693
+    const-string v1, "1"
+
+    .line 18546694
+    .line 18546695
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 18546696
+    .line 18546697
+    .line 18546698
+    move-result v0
+
+    .line 18546699
+    if-eqz v0, :cond_0
+
+    .line 18546700
+    .line 18546701
+    return-void
+
+    .line 18546702
+    :cond_0
+    iput-object p1, p0, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig$TypeAdapter;->a:Lcom/google/gson/Gson;
+
+    .line 18546703
+    .line 18546704
+    return-void
+.end method
+
+
+# virtual methods
+.method public read(Lcom/google/gson/stream/a;)Ljava/lang/Object;
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 21889024
+    const-class v0, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig$TypeAdapter;
+
+    .line 21889025
+    .line 21889026
+    const-string v1, "3"
+
+    .line 21889027
+    .line 21889028
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 21889029
+    .line 21889030
+    .line 21889031
+    move-result-object v0
+
+    .line 21889032
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 21889033
+    .line 21889034
+    if-eq v0, v1, :cond_0
+
+    .line 21889035
+    .line 21889036
+    check-cast v0, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig;
+
+    .line 21889037
+    .line 21889038
+    goto :goto_2
+
+    .line 21889039
+    :cond_0
+    invoke-virtual {p1}, Lcom/google/gson/stream/a;->B()Lcom/google/gson/stream/JsonToken;
+
+    .line 21889040
+    .line 21889041
+    .line 21889042
+    move-result-object v0
+
+    .line 21889043
+    sget-object v1, Lcom/google/gson/stream/JsonToken;->NULL:Lcom/google/gson/stream/JsonToken;
+
+    .line 21889044
+    .line 21889045
+    const/4 v2, 0x0
+
+    .line 21889046
+    if-ne v1, v0, :cond_1
+
+    .line 21889047
+    .line 21889048
+    invoke-virtual {p1}, Lcom/google/gson/stream/a;->w()V
+
+    .line 21889049
+    .line 21889050
+    .line 21889051
+    :goto_0
+    move-object v0, v2
+
+    .line 21889052
+    goto :goto_2
+
+    .line 21889053
+    :cond_1
+    sget-object v1, Lcom/google/gson/stream/JsonToken;->BEGIN_OBJECT:Lcom/google/gson/stream/JsonToken;
+
+    .line 21889054
+    .line 21889055
+    if-eq v1, v0, :cond_2
+
+    .line 21889056
+    .line 21889057
+    invoke-virtual {p1}, Lcom/google/gson/stream/a;->M()V
+
+    .line 21889058
+    .line 21889059
+    .line 21889060
+    goto :goto_0
+
+    .line 21889061
+    :cond_2
+    invoke-virtual {p1}, Lcom/google/gson/stream/a;->c()V
+
+    .line 21889062
+    .line 21889063
+    .line 21889064
+    new-instance v0, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig;
+
+    .line 21889065
+    .line 21889066
+    invoke-direct {v0}, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig;-><init>()V
+
+    .line 21889067
+    .line 21889068
+    .line 21889069
+    :goto_1
+    invoke-virtual {p1}, Lcom/google/gson/stream/a;->k()Z
+
+    .line 21889070
+    .line 21889071
+    .line 21889072
+    move-result v1
+
+    .line 21889073
+    if-eqz v1, :cond_4
+
+    .line 21889074
+    .line 21889075
+    invoke-virtual {p1}, Lcom/google/gson/stream/a;->u()Ljava/lang/String;
+
+    .line 21889076
+    .line 21889077
+    .line 21889078
+    move-result-object v1
+
+    .line 21889079
+    invoke-static {v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 21889080
+    .line 21889081
+    .line 21889082
+    const-string v2, "playPhotoEarnCoinSwitch"
+
+    .line 21889083
+    .line 21889084
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 21889085
+    .line 21889086
+    .line 21889087
+    move-result v1
+
+    .line 21889088
+    if-nez v1, :cond_3
+
+    .line 21889089
+    .line 21889090
+    invoke-virtual {p1}, Lcom/google/gson/stream/a;->M()V
+
+    .line 21889091
+    .line 21889092
+    .line 21889093
+    goto :goto_1
+
+    .line 21889094
+    :cond_3
+    iget-boolean v1, v0, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig;->mPlayPhotoEarnCoinSwitch:Z
+
+    .line 21889095
+    .line 21889096
+    invoke-static {p1, v1}, Lcom/vimeo/stag/KnownTypeAdapters$g;->a(Lcom/google/gson/stream/a;Z)Z
+
+    .line 21889097
+    .line 21889098
+    .line 21889099
+    move-result v1
+
+    .line 21889100
+    iput-boolean v1, v0, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig;->mPlayPhotoEarnCoinSwitch:Z
+
+    .line 21889101
+    .line 21889102
+    goto :goto_1
+
+    .line 21889103
+    :cond_4
+    invoke-virtual {p1}, Lcom/google/gson/stream/a;->i()V
+
+    .line 21889104
+    .line 21889105
+    .line 21889106
+    :goto_2
+    return-object v0
+.end method
+
+.method public write(Lcom/google/gson/stream/b;Ljava/lang/Object;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 38207488
+    check-cast p2, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig;
+
+    .line 38207489
+    .line 38207490
+    const-class v0, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig$TypeAdapter;
+
+    .line 38207491
+    .line 38207492
+    const-string v1, "2"
+
+    .line 38207493
+    .line 38207494
+    invoke-static {p1, p2, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidTwoRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 38207495
+    .line 38207496
+    .line 38207497
+    move-result v0
+
+    .line 38207498
+    if-eqz v0, :cond_0
+
+    .line 38207499
+    .line 38207500
+    goto :goto_0
+
+    .line 38207501
+    :cond_0
+    if-nez p2, :cond_1
+
+    .line 38207502
+    .line 38207503
+    invoke-virtual {p1}, Lcom/google/gson/stream/b;->p()Lcom/google/gson/stream/b;
+
+    .line 38207504
+    .line 38207505
+    .line 38207506
+    goto :goto_0
+
+    .line 38207507
+    :cond_1
+    invoke-virtual {p1}, Lcom/google/gson/stream/b;->d()Lcom/google/gson/stream/b;
+
+    .line 38207508
+    .line 38207509
+    .line 38207510
+    const-string v0, "playPhotoEarnCoinSwitch"
+
+    .line 38207511
+    .line 38207512
+    invoke-virtual {p1, v0}, Lcom/google/gson/stream/b;->n(Ljava/lang/String;)Lcom/google/gson/stream/b;
+
+    .line 38207513
+    .line 38207514
+    .line 38207515
+    iget-boolean p2, p2, Lcom/gifshow/kuaishou/floatwidget/model/config/comsumer/PlayPhotoEarnCoinConfig;->mPlayPhotoEarnCoinSwitch:Z
+
+    .line 38207516
+    .line 38207517
+    invoke-virtual {p1, p2}, Lcom/google/gson/stream/b;->L(Z)Lcom/google/gson/stream/b;
+
+    .line 38207518
+    .line 38207519
+    .line 38207520
+    invoke-virtual {p1}, Lcom/google/gson/stream/b;->i()Lcom/google/gson/stream/b;
+
+    .line 38207521
+    .line 38207522
+    .line 38207523
+    :goto_0
+    return-void
+.end method

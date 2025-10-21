@@ -1,0 +1,34 @@
+.class public final synthetic Lz08/l;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic b:Lcom/kwai/component/tabs/panel/c;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/kwai/component/tabs/panel/c;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lz08/l;->b:Lcom/kwai/component/tabs/panel/c;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    iget-object v0, p0, Lz08/l;->b:Lcom/kwai/component/tabs/panel/c;
+
+    invoke-virtual {v0}, Lcom/kwai/component/tabs/panel/c;->s()V
+
+    return-void
+.end method

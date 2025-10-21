@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:layout_gravity="bottom" n1:orientation="vertical" n1:background="@color/APKTOOL_DUPLICATE_color_0x7f050021" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <android.widget.Space n1:layout_width="fill_parent" n1:layout_height="10.0dip" />
+    <TextView n1:textSize="14.0sp" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0500ca" n1:id="@id/im_send_to_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="20.0dip" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f110043" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/share_im_list" n1:layout_width="fill_parent" n1:layout_height="114.0dip" n1:overScrollMode="never" />
+    <View n1:id="@id/share_im_divider" n1:background="@color/APKTOOL_DUPLICATE_color_0x7f050148" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06003c" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/share_platform_list" n1:layout_width="fill_parent" n1:layout_height="114.0dip" n1:overScrollMode="never" />
+    <View n1:id="@id/share_platform_divide" n1:background="@color/APKTOOL_DUPLICATE_color_0x7f050148" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06003c" />
+    <androidx.recyclerview.widget.RecyclerView n1:id="@id/function_list" n1:layout_width="fill_parent" n1:layout_height="114.0dip" n1:overScrollMode="never" />
+    <View n1:background="@color/APKTOOL_DUPLICATE_color_0x7f0500c0" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06003c" />
+    <Button n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060045" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0500cb" n1:gravity="center" n1:id="@id/cancel_button" n1:background="@color/APKTOOL_DUPLICATE_color_0x7f050021" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060044" n1:text="@string/cancel" />
+    <android.widget.Space n1:layout_width="fill_parent" n1:layout_height="0.0dip" />
+</LinearLayout>

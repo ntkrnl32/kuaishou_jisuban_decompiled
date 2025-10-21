@@ -1,0 +1,77 @@
+.class public Ls7i/b;
+.super Lcom/smile/gifshow/annotation/provider/v2/Accessor;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/smile/gifshow/annotation/provider/v2/Accessor<",
+        "Lcom/kuaishou/android/model/mix/CoverMeta;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic c:Lcom/yxcorp/gifshow/profile/model/feed/RewardNotFocusHostFeed;
+
+.field public final synthetic d:Ls7i/g;
+
+
+# direct methods
+.method public constructor <init>(Ls7i/g;Lcom/yxcorp/gifshow/profile/model/feed/RewardNotFocusHostFeed;)V
+    .locals 0
+
+    .line 34013184
+    iput-object p1, p0, Ls7i/b;->d:Ls7i/g;
+
+    .line 34013185
+    .line 34013186
+    iput-object p2, p0, Ls7i/b;->c:Lcom/yxcorp/gifshow/profile/model/feed/RewardNotFocusHostFeed;
+
+    .line 34013187
+    .line 34013188
+    invoke-direct {p0}, Lcom/smile/gifshow/annotation/provider/v2/Accessor;-><init>()V
+
+    .line 34013189
+    .line 34013190
+    .line 34013191
+    return-void
+.end method
+
+
+# virtual methods
+.method public get()Ljava/lang/Object;
+    .locals 1
+
+    .line 65536
+    iget-object v0, p0, Ls7i/b;->c:Lcom/yxcorp/gifshow/profile/model/feed/RewardNotFocusHostFeed;
+
+    .line 65537
+    .line 65538
+    iget-object v0, v0, Lcom/yxcorp/gifshow/profile/model/feed/RewardNotFocusHostFeed;->mCoverMeta:Lcom/kuaishou/android/model/mix/CoverMeta;
+
+    .line 65539
+    .line 65540
+    return-object v0
+.end method
+
+.method public set(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 16908288
+    check-cast p1, Lcom/kuaishou/android/model/mix/CoverMeta;
+
+    .line 16908289
+    .line 16908290
+    iget-object v0, p0, Ls7i/b;->c:Lcom/yxcorp/gifshow/profile/model/feed/RewardNotFocusHostFeed;
+
+    .line 16908291
+    .line 16908292
+    iput-object p1, v0, Lcom/yxcorp/gifshow/profile/model/feed/RewardNotFocusHostFeed;->mCoverMeta:Lcom/kuaishou/android/model/mix/CoverMeta;
+
+    .line 16908293
+    .line 16908294
+    return-void
+.end method

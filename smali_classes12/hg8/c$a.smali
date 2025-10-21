@@ -1,0 +1,139 @@
+.class public Lhg8/c$a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lhg8/c;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "a"
+.end annotation
+
+
+# instance fields
+.field public a:J
+
+.field public b:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 65536
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 65537
+    .line 65538
+    .line 65539
+    return-void
+.end method
+
+
+# virtual methods
+.method public toString()Ljava/lang/String;
+    .locals 3
+    .annotation build Lz0/a;
+    .end annotation
+
+    .line 524288
+    const-class v0, Lhg8/c$a;
+
+    .line 524289
+    .line 524290
+    const-string v1, "1"
+
+    .line 524291
+    .line 524292
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 524293
+    .line 524294
+    .line 524295
+    move-result-object v0
+
+    .line 524296
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 524297
+    .line 524298
+    if-eq v0, v1, :cond_0
+
+    .line 524299
+    .line 524300
+    check-cast v0, Ljava/lang/String;
+
+    .line 524301
+    .line 524302
+    return-object v0
+
+    .line 524303
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 524304
+    .line 524305
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 524306
+    .line 524307
+    .line 524308
+    const-string v1, "LiveUiJankInfo{mUiJankTime="
+
+    .line 524309
+    .line 524310
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 524311
+    .line 524312
+    .line 524313
+    iget-wide v1, p0, Lhg8/c$a;->a:J
+
+    .line 524314
+    .line 524315
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 524316
+    .line 524317
+    .line 524318
+    const-string v1, ", mUiJankCount="
+
+    .line 524319
+    .line 524320
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 524321
+    .line 524322
+    .line 524323
+    iget v1, p0, Lhg8/c$a;->b:I
+
+    .line 524324
+    .line 524325
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 524326
+    .line 524327
+    .line 524328
+    const/16 v1, 0x7d
+
+    .line 524329
+    .line 524330
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 524331
+    .line 524332
+    .line 524333
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 524334
+    .line 524335
+    .line 524336
+    move-result-object v0
+
+    .line 524337
+    return-object v0
+.end method

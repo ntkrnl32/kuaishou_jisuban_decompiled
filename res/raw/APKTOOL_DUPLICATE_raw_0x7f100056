@@ -1,0 +1,219 @@
+[
+  {
+    "host" : "apissl.ksapisrv.com",
+    "ipList" : [
+      "103.107.219.17",
+      "103.102.200.17"
+    ]
+  },
+  {
+    "host" : "apissl.gifshow.com",
+    "ipList" : [
+      "103.107.219.1",
+      "103.102.200.1"
+    ]
+  },
+  {
+    "host" : "apissl.kuaiapps.com",
+    "ipList" : [
+      "103.107.219.1",
+      "103.102.200.1"
+    ]
+  },
+  {
+    "host" : "apissl.kwaishouapp.com",
+    "ipList" : [
+      "103.107.219.17",
+      "103.102.200.17"
+    ]
+  },
+  {
+    "host" : "apinew.ksapisrv.com",
+    "ipList" : [
+      "103.102.200.17",
+      "103.107.219.17"
+    ]
+  },
+  {
+    "host" : "apinew.gifshow.com",
+    "ipList" : [
+      "103.102.200.1",
+      "103.107.219.1"
+    ]
+  },
+  {
+    "host" : "live.ksapisrv.com",
+    "ipList" : [
+      "103.107.219.17",
+      "103.102.200.17"
+    ]
+  },
+  {
+    "host" : "live.gifshow.com",
+    "ipList" : [
+      "103.107.219.1",
+      "103.102.200.1"
+    ]
+  },
+  {
+    "host" : "ulog.ksapisrv.com",
+    "ipList" : [
+      "103.107.217.65",
+      "103.107.219.7"
+    ]
+  },
+  {
+    "host" : "ulog.gifshow.com",
+    "ipList" : [
+      "103.107.219.7",
+      "103.107.217.65"
+    ]
+  },
+  {
+    "host" : "push.gifshow.com",
+    "ipList" : [
+      "103.107.219.7",
+      "103.107.217.65"
+    ]
+  },
+  {
+    "host" : "push.ksapisrv.com",
+    "ipList" : [
+      "103.107.217.65",
+      "103.107.219.7"
+    ]
+  },
+  {
+    "host" : "upload.gifshow.com",
+    "ipList" : [
+      "103.107.219.1",
+      "103.102.200.1"
+    ]
+  },
+  {
+    "host" : "upload.ksapisrv.com",
+    "ipList" : [
+      "103.107.219.17",
+      "103.102.200.17"
+    ]
+  },
+  {
+    "host" : "apis1.ksapisrv.com",
+    "ipList" : [
+      "103.107.219.17",
+      "103.102.200.17"
+    ]
+  },
+  {
+    "host" : "apis1.gifshow.com",
+    "ipList" : [
+      "103.107.219.1",
+      "103.102.200.1"
+    ]
+  },
+  {
+    "host" : "apis2.ksapisrv.com",
+    "ipList" : [
+      "103.102.200.17",
+      "103.107.219.17"
+    ]
+  },
+  {
+    "host" : "apis2.gifshow.com",
+    "ipList" : [
+      "103.102.200.1",
+      "103.107.219.1"
+    ]
+  },
+  {
+    "host" : "lives1.ksapisrv.com",
+    "ipList" : [
+      "103.107.219.17",
+      "103.102.200.17"
+    ]
+  },
+  {
+    "host" : "lives1.gifshow.com",
+    "ipList" : [
+      "103.107.219.1",
+      "103.102.200.1"
+    ]
+  },
+  {
+    "host" : "lives2.ksapisrv.com",
+    "ipList" : [
+      "103.102.200.17",
+      "103.107.219.17"
+    ]
+  },
+  {
+    "host" : "lives2.gifshow.com",
+    "ipList" : [
+      "103.102.200.1",
+      "103.107.219.1"
+    ]
+  },
+  {
+    "host" : "ulogs1.ksapisrv.com",
+    "ipList" : [
+      "103.107.217.65",
+      "103.107.219.7"
+    ]
+  },
+  {
+    "host" : "ulogs1.gifshow.com",
+    "ipList" : [
+      "103.107.219.7",
+      "103.107.217.65"
+    ]
+  },
+  {
+    "host" : "ulogs2.ksapisrv.com",
+    "ipList" : [
+      "103.107.217.65",
+      "103.107.219.7"
+    ]
+  },
+  {
+    "host" : "ulogs2.gifshow.com",
+    "ipList" : [
+      "103.107.219.7",
+      "103.107.217.65"
+    ]
+  },
+  {
+    "host" : "uploads1.ksapisrv.com",
+    "ipList" : [
+      "103.107.219.17",
+      "103.102.200.17"
+    ]
+  },
+  {
+    "host" : "uploads1.gifshow.com",
+    "ipList" : [
+      "103.107.219.1",
+      "103.102.200.1"
+    ]
+  },
+  {
+    "host" : "uploads2.ksapisrv.com",
+    "ipList" : [
+      "103.107.219.17",
+      "103.102.200.17"
+    ]
+  },
+  {
+    "host" : "uploads2.gifshow.com",
+    "ipList" : [
+      "103.102.200.1",
+      "103.107.219.1"
+    ]
+  },
+  {
+    "host" : "apiquic.ksapisrv.com",
+    "ipList" : [
+      "103.107.219.17",
+      "103.102.200.17"
+    ]
+  }
+]

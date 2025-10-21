@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <RelativeLayout n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060064" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060089"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060060" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:ellipsize="end" n1:id="@id/widget_subtitle" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:textFontWeight="900" />
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:ellipsize="end" n1:id="@id/widget_subtitle_unit" n1:paddingLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:layout_toRightOf="@id/widget_subtitle" n1:textFontWeight="600" />
+    </RelativeLayout>
+</merge>

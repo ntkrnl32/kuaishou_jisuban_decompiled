@@ -1,0 +1,109 @@
+.class public final Lcom/kwai/sdk/eve/internal/pack/download/IPackageDownloader$DownloadItem$takeIfValid$2;
+.super Lkotlin/jvm/internal/Lambda;
+.source "kSourceFile"
+
+# interfaces
+.implements Lqfk/a;
+
+
+# annotations
+.annotation runtime Lkotlin/e;
+.end annotation
+
+
+# instance fields
+.field public final synthetic $elseToDo:Lqfk/a;
+
+
+# direct methods
+.method public constructor <init>(Lqfk/a;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/kwai/sdk/eve/internal/pack/download/IPackageDownloader$DownloadItem$takeIfValid$2;->$elseToDo:Lqfk/a;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 0
+    invoke-virtual {p0}, Lcom/kwai/sdk/eve/internal/pack/download/IPackageDownloader$DownloadItem$takeIfValid$2;->invoke()Ljava/lang/Void;
+
+    .line 1
+    .line 2
+    .line 3
+    move-result-object v0
+
+    .line 4
+    return-object v0
+.end method
+
+.method public final invoke()Ljava/lang/Void;
+    .locals 2
+
+    .line 327680
+    const-class v0, Lcom/kwai/sdk/eve/internal/pack/download/IPackageDownloader$DownloadItem$takeIfValid$2;
+
+    .line 327681
+    .line 327682
+    const-string v1, "1"
+
+    .line 327683
+    .line 327684
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 327685
+    .line 327686
+    .line 327687
+    move-result-object v0
+
+    .line 327688
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 327689
+    .line 327690
+    if-eq v0, v1, :cond_0
+
+    .line 327691
+    .line 327692
+    check-cast v0, Ljava/lang/Void;
+
+    .line 327693
+    .line 327694
+    return-object v0
+
+    .line 327695
+    :cond_0
+    iget-object v0, p0, Lcom/kwai/sdk/eve/internal/pack/download/IPackageDownloader$DownloadItem$takeIfValid$2;->$elseToDo:Lqfk/a;
+
+    .line 327696
+    .line 327697
+    if-eqz v0, :cond_1
+
+    .line 327698
+    .line 327699
+    invoke-interface {v0}, Lqfk/a;->invoke()Ljava/lang/Object;
+
+    .line 327700
+    .line 327701
+    .line 327702
+    move-result-object v0
+
+    .line 327703
+    check-cast v0, Ltek/q1;
+
+    .line 327704
+    .line 327705
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 327706
+    return-object v0
+.end method

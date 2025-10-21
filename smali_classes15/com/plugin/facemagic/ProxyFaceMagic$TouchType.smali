@@ -1,0 +1,213 @@
+.class public final enum Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+.super Ljava/lang/Enum;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/plugin/facemagic/ProxyFaceMagic;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4019
+    name = "TouchType"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final synthetic $VALUES:[Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+.field public static final enum TouchBegin:Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+.field public static final enum TouchEnd:Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+.field public static final enum TouchMove:Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+.field public static final enum TouchUnknown:Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 9
+
+    .line 720896
+    new-instance v0, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 720897
+    .line 720898
+    const-string v1, "TouchUnknown"
+
+    .line 720899
+    .line 720900
+    const/4 v2, 0x0
+
+    .line 720901
+    invoke-direct {v0, v1, v2}, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;-><init>(Ljava/lang/String;I)V
+
+    .line 720902
+    .line 720903
+    .line 720904
+    sput-object v0, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;->TouchUnknown:Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 720905
+    .line 720906
+    new-instance v1, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 720907
+    .line 720908
+    const-string v3, "TouchBegin"
+
+    .line 720909
+    .line 720910
+    const/4 v4, 0x1
+
+    .line 720911
+    invoke-direct {v1, v3, v4}, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;-><init>(Ljava/lang/String;I)V
+
+    .line 720912
+    .line 720913
+    .line 720914
+    sput-object v1, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;->TouchBegin:Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 720915
+    .line 720916
+    new-instance v3, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 720917
+    .line 720918
+    const-string v5, "TouchMove"
+
+    .line 720919
+    .line 720920
+    const/4 v6, 0x2
+
+    .line 720921
+    invoke-direct {v3, v5, v6}, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;-><init>(Ljava/lang/String;I)V
+
+    .line 720922
+    .line 720923
+    .line 720924
+    sput-object v3, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;->TouchMove:Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 720925
+    .line 720926
+    new-instance v5, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 720927
+    .line 720928
+    const-string v7, "TouchEnd"
+
+    .line 720929
+    .line 720930
+    const/4 v8, 0x3
+
+    .line 720931
+    invoke-direct {v5, v7, v8}, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;-><init>(Ljava/lang/String;I)V
+
+    .line 720932
+    .line 720933
+    .line 720934
+    sput-object v5, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;->TouchEnd:Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 720935
+    .line 720936
+    const/4 v7, 0x4
+
+    .line 720937
+    new-array v7, v7, [Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 720938
+    .line 720939
+    aput-object v0, v7, v2
+
+    .line 720940
+    .line 720941
+    aput-object v1, v7, v4
+
+    .line 720942
+    .line 720943
+    aput-object v3, v7, v6
+
+    .line 720944
+    .line 720945
+    aput-object v5, v7, v8
+
+    .line 720946
+    .line 720947
+    sput-object v7, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;->$VALUES:[Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 720948
+    .line 720949
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 40239104
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 40239105
+    .line 40239106
+    .line 40239107
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+    .locals 1
+
+    .line 16842752
+    const-class v0, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 16842753
+    .line 16842754
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 16842755
+    .line 16842756
+    .line 16842757
+    move-result-object p0
+
+    .line 16842758
+    check-cast p0, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 16842759
+    .line 16842760
+    return-object p0
+.end method
+
+.method public static values()[Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+    .locals 1
+
+    .line 196608
+    sget-object v0, Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;->$VALUES:[Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 196609
+    .line 196610
+    invoke-virtual {v0}, [Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;->clone()Ljava/lang/Object;
+
+    .line 196611
+    .line 196612
+    .line 196613
+    move-result-object v0
+
+    .line 196614
+    check-cast v0, [Lcom/plugin/facemagic/ProxyFaceMagic$TouchType;
+
+    .line 196615
+    .line 196616
+    return-object v0
+.end method

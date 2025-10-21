@@ -1,0 +1,26 @@
+.class public final Lcn/vimfung/luascriptcore/BuildConfig;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# static fields
+.field public static final APPLICATION_ID:Ljava/lang/String; = "cn.vimfung.luascriptcore"
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
+
+.field public static final VERSION_NAME:Ljava/lang/String; = ""
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    return-void
+.end method

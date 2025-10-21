@@ -1,0 +1,74 @@
+.class public final synthetic Lkx8/a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/kwai/feature/post/api/music/widget/DragScrollContainerLayout;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/kwai/feature/post/api/music/widget/DragScrollContainerLayout;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lkx8/a;->a:Lcom/kwai/feature/post/api/music/widget/DragScrollContainerLayout;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 2
+
+    .line 17104896
+    iget-object v0, p0, Lkx8/a;->a:Lcom/kwai/feature/post/api/music/widget/DragScrollContainerLayout;
+
+    .line 17104897
+    .line 17104898
+    sget v1, Lcom/kwai/feature/post/api/music/widget/DragScrollContainerLayout;->j:I
+
+    .line 17104899
+    .line 17104900
+    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 17104901
+    .line 17104902
+    .line 17104903
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    .line 17104904
+    .line 17104905
+    .line 17104906
+    move-result-object p1
+
+    .line 17104907
+    check-cast p1, Ljava/lang/Integer;
+
+    .line 17104908
+    .line 17104909
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    .line 17104910
+    .line 17104911
+    .line 17104912
+    move-result p1
+
+    .line 17104913
+    invoke-virtual {v0, p1}, Lcom/kwai/feature/post/api/music/widget/DragScrollContainerLayout;->setCurrentOffset(I)V
+
+    .line 17104914
+    .line 17104915
+    .line 17104916
+    invoke-virtual {v0}, Landroid/widget/RelativeLayout;->invalidate()V
+
+    .line 17104917
+    .line 17104918
+    .line 17104919
+    return-void
+.end method

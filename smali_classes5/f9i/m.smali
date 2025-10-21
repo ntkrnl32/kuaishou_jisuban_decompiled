@@ -1,0 +1,65 @@
+.class public final synthetic Lf9i/m;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lhek/o;
+
+
+# static fields
+.field public static final synthetic b:Lf9i/m;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lf9i/m;
+
+    invoke-direct {v0}, Lf9i/m;-><init>()V
+
+    sput-object v0, Lf9i/m;->b:Lf9i/m;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 16908288
+    check-cast p1, Lcom/kwai/framework/model/user/User;
+
+    .line 16908289
+    .line 16908290
+    sget v0, Lf9i/n;->W:I
+
+    .line 16908291
+    .line 16908292
+    iget-object p1, p1, Lcom/kwai/framework/model/user/User;->mOwnerCount:Lcom/kwai/framework/model/user/UserOwnerCount;
+
+    .line 16908293
+    .line 16908294
+    iget p1, p1, Lcom/kwai/framework/model/user/UserOwnerCount;->mPublicPhoto:I
+
+    .line 16908295
+    .line 16908296
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 16908297
+    .line 16908298
+    .line 16908299
+    move-result-object p1
+
+    .line 16908300
+    return-object p1
+.end method

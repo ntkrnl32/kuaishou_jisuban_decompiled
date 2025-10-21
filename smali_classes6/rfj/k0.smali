@@ -1,0 +1,92 @@
+.class public final synthetic Lrfj/k0;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnFocusChangeListener;
+
+
+# instance fields
+.field public final synthetic b:Lrfj/p0;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lrfj/p0;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lrfj/k0;->b:Lrfj/p0;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onFocusChange(Landroid/view/View;Z)V
+    .locals 1
+
+    .line 33751040
+    iget-object p1, p0, Lrfj/k0;->b:Lrfj/p0;
+
+    .line 33751041
+    .line 33751042
+    iget-object v0, p1, Lrfj/p0;->E:Landroid/widget/EditText;
+
+    .line 33751043
+    .line 33751044
+    if-eqz v0, :cond_1
+
+    .line 33751045
+    .line 33751046
+    iget-object p1, p1, Lrfj/p0;->O:Landroid/view/View;
+
+    .line 33751047
+    .line 33751048
+    if-eqz p2, :cond_0
+
+    .line 33751049
+    .line 33751050
+    invoke-virtual {v0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 33751051
+    .line 33751052
+    .line 33751053
+    move-result-object p2
+
+    .line 33751054
+    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    .line 33751055
+    .line 33751056
+    .line 33751057
+    move-result p2
+
+    .line 33751058
+    if-nez p2, :cond_0
+
+    .line 33751059
+    .line 33751060
+    const/4 p2, 0x0
+
+    .line 33751061
+    goto :goto_0
+
+    .line 33751062
+    :cond_0
+    const/16 p2, 0x8
+
+    .line 33751063
+    .line 33751064
+    :goto_0
+    const/4 v0, 0x1
+
+    .line 33751065
+    invoke-static {p1, p2, v0}, Ly4k/n1;->c0(Landroid/view/View;IZ)V
+
+    .line 33751066
+    .line 33751067
+    .line 33751068
+    :cond_1
+    return-void
+.end method

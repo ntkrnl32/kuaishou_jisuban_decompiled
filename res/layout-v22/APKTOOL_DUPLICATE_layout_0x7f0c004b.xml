@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/root" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:layout_gravity="center_horizontal" n1:id="@id/widget_operation_shadow" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600ae" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600ae" n1:scaleType="fitCenter" />
+    <FrameLayout n1:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c0050" />
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050142" n1:id="@id/widget_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:textFontWeight="400" />
+        <RelativeLayout n1:layout_width="wrap_content" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060064" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060067">
+            <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005f" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:id="@id/widget_subtitle" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:textFontWeight="630" />
+            <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:id="@id/widget_subtitle_unit" n1:paddingLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006f" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:layout_toRightOf="@id/widget_subtitle" n1:textFontWeight="600" />
+        </RelativeLayout>
+    </FrameLayout>
+    <ImageView n1:layout_gravity="right|bottom" n1:id="@id/widget_operation_icon" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600ae" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060049" n1:scaleType="fitEnd" />
+</FrameLayout>

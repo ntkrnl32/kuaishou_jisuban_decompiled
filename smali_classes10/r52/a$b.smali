@@ -1,0 +1,346 @@
+.class public final Lr52/a$b;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lr52/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+
+# instance fields
+.field public final a:J
+
+.field public b:Ljava/lang/Long;
+
+.field public c:I
+
+
+# direct methods
+.method public constructor <init>(JLjava/lang/Long;I)V
+    .locals 6
+
+    .line 50659328
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 50659329
+    .line 50659330
+    .line 50659331
+    const-class p3, Lr52/a$b;
+
+    .line 50659332
+    .line 50659333
+    invoke-static {p3}, Lcom/kwai/robust/PatchProxy;->isSupport(Ljava/lang/Class;)Z
+
+    .line 50659334
+    .line 50659335
+    .line 50659336
+    move-result p3
+
+    .line 50659337
+    if-eqz p3, :cond_0
+
+    .line 50659338
+    .line 50659339
+    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 50659340
+    .line 50659341
+    .line 50659342
+    move-result-object v0
+
+    .line 50659343
+    invoke-static {p4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 50659344
+    .line 50659345
+    .line 50659346
+    move-result-object v2
+
+    .line 50659347
+    const-class v4, Lr52/a$b;
+
+    .line 50659348
+    .line 50659349
+    const/4 v1, 0x0
+
+    .line 50659350
+    const-string v5, "1"
+
+    .line 50659351
+    .line 50659352
+    move-object v3, p0
+
+    .line 50659353
+    invoke-static/range {v0 .. v5}, Lcom/kwai/robust/PatchProxy;->applyVoidThreeRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 50659354
+    .line 50659355
+    .line 50659356
+    move-result p3
+
+    .line 50659357
+    if-eqz p3, :cond_0
+
+    .line 50659358
+    .line 50659359
+    return-void
+
+    .line 50659360
+    :cond_0
+    iput-wide p1, p0, Lr52/a$b;->a:J
+
+    .line 50659361
+    .line 50659362
+    const/4 p1, 0x0
+
+    .line 50659363
+    iput-object p1, p0, Lr52/a$b;->b:Ljava/lang/Long;
+
+    .line 50659364
+    .line 50659365
+    iput p4, p0, Lr52/a$b;->c:I
+
+    .line 50659366
+    .line 50659367
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()I
+    .locals 1
+
+    .line 0
+    iget v0, p0, Lr52/a$b;->c:I
+
+    .line 1
+    .line 2
+    return v0
+.end method
+
+.method public final b()J
+    .locals 2
+
+    .line 0
+    iget-wide v0, p0, Lr52/a$b;->a:J
+
+    .line 1
+    .line 2
+    return-wide v0
+.end method
+
+.method public final c(I)V
+    .locals 0
+
+    .line 16842752
+    iput p1, p0, Lr52/a$b;->c:I
+
+    .line 16842753
+    .line 16842754
+    return-void
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 7
+
+    const-class v0, Lr52/a$b;
+
+    const-string v1, "6"
+
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    if-eq v0, v1, :cond_0
+
+    check-cast v0, Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_1
+
+    return v0
+
+    :cond_1
+    instance-of v1, p1, Lr52/a$b;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_2
+
+    return v2
+
+    :cond_2
+    check-cast p1, Lr52/a$b;
+
+    iget-wide v3, p0, Lr52/a$b;->a:J
+
+    iget-wide v5, p1, Lr52/a$b;->a:J
+
+    cmp-long v1, v3, v5
+
+    if-eqz v1, :cond_3
+
+    return v2
+
+    :cond_3
+    iget-object v1, p0, Lr52/a$b;->b:Ljava/lang/Long;
+
+    iget-object v3, p1, Lr52/a$b;->b:Ljava/lang/Long;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/a;->g(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_4
+
+    return v2
+
+    :cond_4
+    iget v1, p0, Lr52/a$b;->c:I
+
+    iget p1, p1, Lr52/a$b;->c:I
+
+    if-eq v1, p1, :cond_5
+
+    return v2
+
+    :cond_5
+    return v0
+.end method
+
+.method public hashCode()I
+    .locals 4
+
+    const-class v0, Lr52/a$b;
+
+    const-string v1, "5"
+
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    if-eq v0, v1, :cond_0
+
+    check-cast v0, Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result v0
+
+    return v0
+
+    :cond_0
+    iget-wide v0, p0, Lr52/a$b;->a:J
+
+    const/16 v2, 0x20
+
+    ushr-long v2, v0, v2
+
+    xor-long/2addr v0, v2
+
+    long-to-int v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-object v0, p0, Lr52/a$b;->b:Ljava/lang/Long;
+
+    if-nez v0, :cond_1
+
+    const/4 v0, 0x0
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    :goto_0
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget v0, p0, Lr52/a$b;->c:I
+
+    add-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 3
+
+    const-class v0, Lr52/a$b;
+
+    const-string v1, "4"
+
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    if-eq v0, v1, :cond_0
+
+    check-cast v0, Ljava/lang/String;
+
+    return-object v0
+
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "BizStatus(startTime="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, Lr52/a$b;->a:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ", stopTime="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lr52/a$b;->b:Ljava/lang/Long;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", startCount="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, Lr52/a$b;->c:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x29
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

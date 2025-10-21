@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_gravity="center_vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="1.5dip" n1:layout_marginBottom="1.5dip" n1:minHeight="24.0dip" n1:layout_weight="1.0" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/rank_widget_logo" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600ec" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005a" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070273" n1:layout_centerVertical="true" />
+    <ImageView n1:id="@id/ll_search_icon_root" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007c" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060060" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070274" n1:layout_alignParentRight="true" n1:layout_centerVertical="true" />
+</RelativeLayout>

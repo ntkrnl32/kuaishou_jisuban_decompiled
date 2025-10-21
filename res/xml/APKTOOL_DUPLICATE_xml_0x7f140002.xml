@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="root" path="." />
+    <files-path name="gdata" path="../app_gdata" />
+    <files-path name="/" path="files" />
+    <cache-path name="/" path="cache" />
+    <cache-path name="cache" path="/react_native/download" />
+    <cache-path name="files_cache" path="/.files" />
+    <external-files-path name="files_ex" path="/" />
+    <external-cache-path name="cache_ex" path="/" />
+    <external-path name="gifshow" path="/" />
+    <external-media-path name="media" path="." />
+    <cache-path name="ksshare_cache" path="/.KsShare" />
+    <external-cache-path name="ksshare_cache_ex" path="/.KsShare" />
+    <external-media-path name="ksshare_media_ex" path="/.KsShare" />
+</paths>

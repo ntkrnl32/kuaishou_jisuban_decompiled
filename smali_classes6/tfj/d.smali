@@ -1,0 +1,147 @@
+.class public final synthetic Ltfj/d;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lnhj/a;
+
+
+# instance fields
+.field public final synthetic b:Ltfj/v;
+
+.field public final synthetic c:Lwej/g;
+
+.field public final synthetic d:Lcom/kwai/feature/api/social/login/model/LoginParams;
+
+.field public final synthetic e:I
+
+.field public final synthetic f:Ljava/lang/String;
+
+.field public final synthetic g:Lcom/yxcorp/login/userlogin/params/LocalLoginParam;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ltfj/v;Lwej/g;Lcom/kwai/feature/api/social/login/model/LoginParams;ILjava/lang/String;Lcom/yxcorp/login/userlogin/params/LocalLoginParam;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ltfj/d;->b:Ltfj/v;
+
+    iput-object p2, p0, Ltfj/d;->c:Lwej/g;
+
+    iput-object p3, p0, Ltfj/d;->d:Lcom/kwai/feature/api/social/login/model/LoginParams;
+
+    iput p4, p0, Ltfj/d;->e:I
+
+    iput-object p5, p0, Ltfj/d;->f:Ljava/lang/String;
+
+    iput-object p6, p0, Ltfj/d;->g:Lcom/yxcorp/login/userlogin/params/LocalLoginParam;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onActivityCallback(IILandroid/content/Intent;)V
+    .locals 5
+
+    .line 52035584
+    iget-object p1, p0, Ltfj/d;->b:Ltfj/v;
+
+    .line 52035585
+    .line 52035586
+    iget-object p3, p0, Ltfj/d;->c:Lwej/g;
+
+    .line 52035587
+    .line 52035588
+    iget-object v0, p0, Ltfj/d;->d:Lcom/kwai/feature/api/social/login/model/LoginParams;
+
+    .line 52035589
+    .line 52035590
+    iget v1, p0, Ltfj/d;->e:I
+
+    .line 52035591
+    .line 52035592
+    iget-object v2, p0, Ltfj/d;->f:Ljava/lang/String;
+
+    .line 52035593
+    .line 52035594
+    iget-object v3, p0, Ltfj/d;->g:Lcom/yxcorp/login/userlogin/params/LocalLoginParam;
+
+    .line 52035595
+    .line 52035596
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 52035597
+    .line 52035598
+    .line 52035599
+    const/4 v4, -0x1
+
+    .line 52035600
+    if-ne p2, v4, :cond_1
+
+    .line 52035601
+    .line 52035602
+    invoke-static {}, Lcom/kwai/framework/model/user/QCurrentUser;->me()Lcom/kwai/framework/model/user/QCurrentUser;
+
+    .line 52035603
+    .line 52035604
+    .line 52035605
+    move-result-object p2
+
+    .line 52035606
+    invoke-virtual {p2}, Lcom/kwai/framework/model/user/QCurrentUser;->isLogined()Z
+
+    .line 52035607
+    .line 52035608
+    .line 52035609
+    move-result p2
+
+    .line 52035610
+    if-eqz p2, :cond_0
+
+    .line 52035611
+    .line 52035612
+    const/4 p1, 0x0
+
+    .line 52035613
+    invoke-interface {p3, p1}, Lwej/g;->a(Lcom/yxcorp/gifshow/model/response/login/LoginUserResponse;)V
+
+    .line 52035614
+    .line 52035615
+    .line 52035616
+    sget-object p1, Lafj/l;->a:Lafj/l;
+
+    .line 52035617
+    .line 52035618
+    invoke-virtual {p1, v0}, Lafj/l;->e(Lcom/kwai/feature/api/social/login/model/LoginParams;)V
+
+    .line 52035619
+    .line 52035620
+    .line 52035621
+    goto :goto_0
+
+    .line 52035622
+    :cond_0
+    sget-object p2, Lafj/l;->a:Lafj/l;
+
+    .line 52035623
+    .line 52035624
+    invoke-virtual {p2, v0, v1, v2}, Lafj/l;->c(Lcom/kwai/feature/api/social/login/model/LoginParams;ILjava/lang/String;)V
+
+    .line 52035625
+    .line 52035626
+    .line 52035627
+    const/4 p2, 0x0
+
+    .line 52035628
+    invoke-virtual {p1, p2, v3, v0, p3}, Ltfj/v;->Me(ZLcom/yxcorp/login/userlogin/params/LocalLoginParam;Lcom/kwai/feature/api/social/login/model/LoginParams;Lwej/g;)V
+
+    .line 52035629
+    .line 52035630
+    .line 52035631
+    :cond_1
+    :goto_0
+    return-void
+.end method

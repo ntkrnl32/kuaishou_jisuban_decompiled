@@ -1,0 +1,59 @@
+.class public final synthetic Lgo9/c0;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Ljava/util/concurrent/Callable;
+
+
+# instance fields
+.field public final synthetic b:Lcom/kwai/imsdk/internal/s;
+
+.field public final synthetic c:Lcom/kwai/imsdk/d;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/kwai/imsdk/internal/s;Lcom/kwai/imsdk/d;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lgo9/c0;->b:Lcom/kwai/imsdk/internal/s;
+
+    iput-object p2, p0, Lgo9/c0;->c:Lcom/kwai/imsdk/d;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final call()Ljava/lang/Object;
+    .locals 2
+
+    .line 65536
+    iget-object v0, p0, Lgo9/c0;->b:Lcom/kwai/imsdk/internal/s;
+
+    .line 65537
+    .line 65538
+    iget-object v1, p0, Lgo9/c0;->c:Lcom/kwai/imsdk/d;
+
+    .line 65539
+    .line 65540
+    invoke-virtual {v0, v1}, Lcom/kwai/imsdk/internal/s;->h(Lcom/kwai/imsdk/d;)Lcom/kwai/imsdk/msg/KwaiMsg;
+
+    .line 65541
+    .line 65542
+    .line 65543
+    move-result-object v0
+
+    .line 65544
+    invoke-static {v0}, Lcom/kwai/imsdk/internal/util/r;->c(Ljava/lang/Object;)Lcom/kwai/imsdk/internal/util/r;
+
+    .line 65545
+    .line 65546
+    .line 65547
+    move-result-object v0
+
+    .line 65548
+    return-object v0
+.end method

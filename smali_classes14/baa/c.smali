@@ -1,0 +1,39 @@
+.class public interface abstract Lbaa/c;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation runtime Lkotlin/e;
+.end annotation
+
+
+# virtual methods
+.method public abstract M(Z)V
+    .annotation runtime Lpfk/b;
+    .end annotation
+.end method
+
+.method public abstract V0(Lcom/kwai/video/wayne/player/main/PlayerState;)V
+    .annotation runtime Lkotlin/a;
+        message = "\u4e2d\u95f4\u4ef6\u91cd\u6784\u540e\uff0cstate\u4e3a\u4e00\u4e2a\u4e0d\u63a8\u8350\u7684\u4f7f\u7528\u63a5\u53e3\uff0c\u8bf7\u76f4\u63a5\u4f7f\u7528wayne player\u76f8\u5173\u63a8\u8350\u63a5\u53e3\uff0c\u76d1\u542c\u6b64\u63a5\u53e3\uff0c\u8c03\u7528\u64ad\u653e\u5668\u5176\u4ed6api\u9700\u8981\u6ce8\u610f\uff0c\u53ef\u80fd\u8ba9\u64ad\u653e\u5668\u72b6\u6001\u56de\u8c03\u9519\u4e71"
+    .end annotation
+
+    .annotation runtime Lpfk/b;
+    .end annotation
+.end method
+
+.method public abstract onInfo(Lcom/kwai/video/player/IMediaPlayer;II)V
+    .annotation runtime Lpfk/b;
+    .end annotation
+.end method
+
+.method public abstract onPrepared()V
+    .annotation runtime Lpfk/b;
+    .end annotation
+.end method
+
+.method public abstract onWayneError(Lcom/kwai/video/wayne/player/main/RetryInfo;)V
+    .annotation runtime Lpfk/b;
+    .end annotation
+.end method

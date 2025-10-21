@@ -1,0 +1,178 @@
+.class public final Lslb/e0$a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lslb/e0;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# instance fields
+.field public a:Ljava/lang/String;
+
+.field public b:Landroid/graphics/Typeface;
+
+.field public c:F
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/String;
+    .locals 2
+
+    .line 327680
+    const-class v0, Lslb/e0$a;
+
+    .line 327681
+    .line 327682
+    const-string v1, "1"
+
+    .line 327683
+    .line 327684
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 327685
+    .line 327686
+    .line 327687
+    move-result-object v0
+
+    .line 327688
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 327689
+    .line 327690
+    if-eq v0, v1, :cond_0
+
+    .line 327691
+    .line 327692
+    check-cast v0, Ljava/lang/String;
+
+    .line 327693
+    .line 327694
+    return-object v0
+
+    .line 327695
+    :cond_0
+    iget-object v0, p0, Lslb/e0$a;->a:Ljava/lang/String;
+
+    .line 327696
+    .line 327697
+    if-eqz v0, :cond_1
+
+    .line 327698
+    .line 327699
+    return-object v0
+
+    .line 327700
+    :cond_1
+    const-string v0, "forwardText"
+
+    .line 327701
+    .line 327702
+    invoke-static {v0}, Lkotlin/jvm/internal/a;->S(Ljava/lang/String;)V
+
+    .line 327703
+    .line 327704
+    .line 327705
+    const/4 v0, 0x0
+
+    .line 327706
+    return-object v0
+.end method
+
+.method public final b()F
+    .locals 1
+
+    .line 0
+    iget v0, p0, Lslb/e0$a;->c:F
+
+    .line 1
+    .line 2
+    return v0
+.end method
+
+.method public final c(Ljava/lang/String;)V
+    .locals 2
+
+    .line 24117248
+    const-class v0, Lslb/e0$a;
+
+    .line 24117249
+    .line 24117250
+    const-string v1, "2"
+
+    .line 24117251
+    .line 24117252
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 24117253
+    .line 24117254
+    .line 24117255
+    move-result v0
+
+    .line 24117256
+    if-eqz v0, :cond_0
+
+    .line 24117257
+    .line 24117258
+    return-void
+
+    .line 24117259
+    :cond_0
+    const-string v0, "<set-?>"
+
+    .line 24117260
+    .line 24117261
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 24117262
+    .line 24117263
+    .line 24117264
+    iput-object p1, p0, Lslb/e0$a;->a:Ljava/lang/String;
+
+    .line 24117265
+    .line 24117266
+    return-void
+.end method
+
+.method public final d(F)V
+    .locals 0
+
+    .line 16842752
+    iput p1, p0, Lslb/e0$a;->c:F
+
+    .line 16842753
+    .line 16842754
+    return-void
+.end method
+
+.method public final e(Landroid/graphics/Typeface;)V
+    .locals 0
+
+    .line 16842752
+    iput-object p1, p0, Lslb/e0$a;->b:Landroid/graphics/Typeface;
+
+    .line 16842753
+    .line 16842754
+    return-void
+.end method

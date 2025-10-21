@@ -1,0 +1,123 @@
+.class public final Lslb/m;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Landroidx/lifecycle/Observer;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Landroidx/lifecycle/Observer;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Lslb/b;
+
+
+# direct methods
+.method public constructor <init>(Lslb/b;)V
+    .locals 0
+
+    iput-object p1, p0, Lslb/m;->b:Lslb/b;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onChanged(Ljava/lang/Object;)V
+    .locals 2
+
+    .line 25034752
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 25034753
+    .line 25034754
+    const-class v0, Lslb/m;
+
+    .line 25034755
+    .line 25034756
+    const-string v1, "1"
+
+    .line 25034757
+    .line 25034758
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 25034759
+    .line 25034760
+    .line 25034761
+    move-result p1
+
+    .line 25034762
+    if-eqz p1, :cond_0
+
+    .line 25034763
+    .line 25034764
+    goto :goto_0
+
+    .line 25034765
+    :cond_0
+    iget-object p1, p0, Lslb/m;->b:Lslb/b;
+
+    .line 25034766
+    .line 25034767
+    iget-object p1, p1, Lslb/b;->s:Landroid/widget/TextView;
+
+    .line 25034768
+    .line 25034769
+    if-nez p1, :cond_1
+
+    .line 25034770
+    .line 25034771
+    const-string p1, "mShareCountTextView"
+
+    .line 25034772
+    .line 25034773
+    invoke-static {p1}, Lkotlin/jvm/internal/a;->S(Ljava/lang/String;)V
+
+    .line 25034774
+    .line 25034775
+    .line 25034776
+    const/4 p1, 0x0
+
+    .line 25034777
+    :cond_1
+    const v0, 0x7f051d98
+
+    .line 25034778
+    .line 25034779
+    .line 25034780
+    invoke-static {v0}, Lsvi/q1;->a(I)I
+
+    .line 25034781
+    .line 25034782
+    .line 25034783
+    move-result v0
+
+    .line 25034784
+    invoke-static {v0}, Lcom/kwai/component/uiconfig/burnin/BurnInOptUtils;->m(I)I
+
+    .line 25034785
+    .line 25034786
+    .line 25034787
+    move-result v0
+
+    .line 25034788
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    .line 25034789
+    .line 25034790
+    .line 25034791
+    :goto_0
+    return-void
+.end method

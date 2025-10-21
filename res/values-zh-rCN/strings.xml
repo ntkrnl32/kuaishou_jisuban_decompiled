@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="arg">更多选项</string>
+    <string name="APKTOOL_DUPLICATE_string_0x7f110001">完成</string>
+    <string name="APKTOOL_DUPLICATE_string_0x7f110002">关闭</string>
+    <string name="APKTOOL_DUPLICATE_string_0x7f110003">开启</string>
+    <string name="APKTOOL_DUPLICATE_string_0x7f110004">搜索…</string>
+    <string name="APKTOOL_DUPLICATE_string_0x7f110005">清除查询</string>
+    <string name="APKTOOL_DUPLICATE_string_0x7f110006">搜索</string>
+    <string name="APKTOOL_DUPLICATE_string_0x7f110007">提交查询</string>
+    <string name="APKTOOL_DUPLICATE_string_0x7f110008">语音搜索</string>
+    <string name="APKTOOL_DUPLICATE_string_0x7f110009">收起</string>
+</resources>

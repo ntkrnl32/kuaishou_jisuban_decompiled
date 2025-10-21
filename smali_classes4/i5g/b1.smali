@@ -1,0 +1,184 @@
+.class public final synthetic Li5g/b1;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic b:Lcom/yxcorp/gifshow/init/module/TKFaradayReplayInitModule;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yxcorp/gifshow/init/module/TKFaradayReplayInitModule;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Li5g/b1;->b:Lcom/yxcorp/gifshow/init/module/TKFaradayReplayInitModule;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 5
+
+    .line 851968
+    iget-object v0, p0, Li5g/b1;->b:Lcom/yxcorp/gifshow/init/module/TKFaradayReplayInitModule;
+
+    .line 851969
+    .line 851970
+    sget-object v1, Lcom/yxcorp/gifshow/init/module/TKFaradayReplayInitModule;->b:Ljava/lang/String;
+
+    .line 851971
+    .line 851972
+    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 851973
+    .line 851974
+    .line 851975
+    invoke-static {}, Lcom/kwai/sdk/switchconfig/a;->D()Lcom/kwai/sdk/switchconfig/a;
+
+    .line 851976
+    .line 851977
+    .line 851978
+    move-result-object v1
+
+    .line 851979
+    const/4 v2, 0x0
+
+    .line 851980
+    const-string v3, "TKFaradayMode"
+
+    .line 851981
+    .line 851982
+    invoke-interface {v1, v3, v2}, Liib/f;->getBooleanValue(Ljava/lang/String;Z)Z
+
+    .line 851983
+    .line 851984
+    .line 851985
+    move-result v1
+
+    .line 851986
+    if-eqz v1, :cond_2
+
+    .line 851987
+    .line 851988
+    const-class v1, Lcom/yxcorp/gifshow/init/module/TKFaradayReplayInitModule;
+
+    .line 851989
+    .line 851990
+    const-string v3, "3"
+
+    .line 851991
+    .line 851992
+    invoke-static {v0, v1, v3}, Lcom/kwai/robust/PatchProxy;->applyVoidWithListener(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 851993
+    .line 851994
+    .line 851995
+    move-result v0
+
+    .line 851996
+    if-eqz v0, :cond_0
+
+    .line 851997
+    .line 851998
+    goto :goto_0
+
+    .line 851999
+    :cond_0
+    new-array v0, v2, [Ljava/lang/Object;
+
+    .line 852000
+    .line 852001
+    const-string v1, "com.tachikoma.core.faraday.FaraDayDataManager"
+
+    .line 852002
+    .line 852003
+    const-string v4, "getInstance"
+
+    .line 852004
+    .line 852005
+    invoke-static {v1, v4, v0}, Lira/i;->b(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 852006
+    .line 852007
+    .line 852008
+    move-result-object v0
+
+    .line 852009
+    if-nez v0, :cond_1
+
+    .line 852010
+    .line 852011
+    sget-object v0, Lcom/yxcorp/gifshow/init/module/TKFaradayReplayInitModule;->b:Ljava/lang/String;
+
+    .line 852012
+    .line 852013
+    new-array v1, v2, [Ljava/lang/Object;
+
+    .line 852014
+    .line 852015
+    const-string v2, "JavaCalls.callStaticMethod(\"com.tachikoma.core.faraday.FaraDayDataManager\", \"getInstance\"); is null"
+
+    .line 852016
+    .line 852017
+    invoke-static {v0, v0, v2, v1}, Lcom/kwai/logger/KwaiLog;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 852018
+    .line 852019
+    .line 852020
+    const-class v0, Lcom/yxcorp/gifshow/init/module/TKFaradayReplayInitModule;
+
+    .line 852021
+    .line 852022
+    invoke-static {v0, v3}, Lcom/kwai/robust/PatchProxy;->onMethodExit(Ljava/lang/Class;Ljava/lang/String;)V
+
+    .line 852023
+    .line 852024
+    .line 852025
+    goto :goto_0
+
+    .line 852026
+    :cond_1
+    const/4 v1, 0x1
+
+    .line 852027
+    new-array v1, v1, [Ljava/lang/Object;
+
+    .line 852028
+    .line 852029
+    sget-object v4, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 852030
+    .line 852031
+    aput-object v4, v1, v2
+
+    .line 852032
+    .line 852033
+    const-string v2, "setRecord"
+
+    .line 852034
+    .line 852035
+    invoke-static {v0, v2, v1}, Lira/i;->a(Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 852036
+    .line 852037
+    .line 852038
+    const-class v0, Lcom/yxcorp/gifshow/init/module/TKFaradayReplayInitModule;
+
+    .line 852039
+    .line 852040
+    invoke-static {v0, v3}, Lcom/kwai/robust/PatchProxy;->onMethodExit(Ljava/lang/Class;Ljava/lang/String;)V
+
+    .line 852041
+    .line 852042
+    .line 852043
+    :cond_2
+    :goto_0
+    return-void
+.end method

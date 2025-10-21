@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="arg">24.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f060001">80.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f060002">64.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f060003">8.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f060004">8.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f060038">16.0dip</dimen>
+    <dimen name="APKTOOL_DUPLICATE_dimen_0x7f06003a">20.0dip</dimen>
+</resources>

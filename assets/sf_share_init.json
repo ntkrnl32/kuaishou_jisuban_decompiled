@@ -1,0 +1,74 @@
+{
+  "SF_COW_.*": {
+    "sharePanel": {
+      "ztShareSDKExtParams": "{\"sharePanelId\":\"24638840013\"}",
+      "bundle": [{
+        "area": [{
+          "id": "WECHAT",
+          "elementType": "button",
+          "camelName": "wechat",
+          "displayName": "微信好友",
+          "iconUrl": "https://static.yximgs.com/udata/pkg/ks-share-sdk/icon_share_panel_wechat_session.c06032ad.webp",
+          "bgColor": "",
+          "actionUrl": "kwaishare://shareAny/wechat",
+          "autoAdjustFontSize": false,
+          "autoHidePanelWhenClicked": true
+        }, {
+          "id": "WECHAT_MOMENTS",
+          "elementType": "button",
+          "camelName": "wechatMoments",
+          "displayName": "微信朋友圈",
+          "iconUrl": "https://static.yximgs.com/udata/pkg/ks-share-sdk/icon_share_panel_wechat_timeline.d4368aed.webp",
+          "bgColor": "",
+          "actionUrl": "kwaishare://shareAny/wechatMoments",
+          "autoAdjustFontSize": false,
+          "autoHidePanelWhenClicked": true
+        }, {
+          "id": "QQ",
+          "elementType": "button",
+          "camelName": "qq",
+          "displayName": "QQ好友",
+          "iconUrl": "https://static.yximgs.com/udata/pkg/ks-share-sdk/icon_share_panel_qq.b1aa8789.webp",
+          "bgColor": "",
+          "actionUrl": "kwaishare://shareAny/qq",
+          "autoAdjustFontSize": false,
+          "autoHidePanelWhenClicked": true
+        }, {
+          "id": "COPY_TOKEN",
+          "elementType": "button",
+          "camelName": "copyToken",
+          "displayName": "复制口令",
+          "iconUrl": "https://ali.static.yximgs.com/udata/pkg/nebula/share-copycode-icon.png",
+          "bgColor": "",
+          "actionUrl": "kwaishare://shareAny/copyLink",
+          "autoAdjustFontSize": false,
+          "autoHidePanelWhenClicked": true
+        }],
+        "title": "分享到"
+      }],
+      "theme": {
+        "area": {
+          "fontSize": 14,
+          "fontColor": "#222222"
+        },
+        "element": {
+          "fontSize": 11,
+          "fontColor": "#666666",
+          "minFontSize": 7
+        },
+        "cancelButton": {
+          "fontSize": 17,
+          "fontColor": "#222222",
+          "backgroundColor": "#FFFFFF",
+          "highlightedBackgroundColor": "#F8F8F8",
+          "cornerRadius": 12
+        },
+        "panel": {
+          "backgroundColor": "#FFFFFF",
+          "separatorColor": "#E0E0E0",
+          "cornerRadius": 12
+        }
+      }
+    }
+  }
+}

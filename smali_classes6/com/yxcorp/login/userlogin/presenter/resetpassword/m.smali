@@ -1,0 +1,229 @@
+.class public abstract Lcom/yxcorp/login/userlogin/presenter/resetpassword/m;
+.super Lcom/smile/gifmaker/mvps/presenter/PresenterV2;
+.source "kSourceFile"
+
+# interfaces
+.implements Leqc/g;
+
+
+# instance fields
+.field public t:Landroid/widget/TextView;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 65536
+    invoke-direct {p0}, Lcom/smile/gifmaker/mvps/presenter/PresenterV2;-><init>()V
+
+    .line 65537
+    .line 65538
+    .line 65539
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract Je()V
+.end method
+
+.method public abstract Ke()Z
+.end method
+
+.method public doBindView(Landroid/view/View;)V
+    .locals 2
+
+    .line 17235968
+    const-class v0, Lcom/yxcorp/login/userlogin/presenter/resetpassword/m;
+
+    .line 17235969
+    .line 17235970
+    const-string v1, "1"
+
+    .line 17235971
+    .line 17235972
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 17235973
+    .line 17235974
+    .line 17235975
+    move-result v0
+
+    .line 17235976
+    if-eqz v0, :cond_0
+
+    .line 17235977
+    .line 17235978
+    return-void
+
+    .line 17235979
+    :cond_0
+    const v0, 0x7f0906e8
+
+    .line 17235980
+    .line 17235981
+    .line 17235982
+    invoke-static {p1, v0}, Ly4k/l1;->f(Landroid/view/View;I)Landroid/view/View;
+
+    .line 17235983
+    .line 17235984
+    .line 17235985
+    move-result-object p1
+
+    .line 17235986
+    check-cast p1, Landroid/widget/TextView;
+
+    .line 17235987
+    .line 17235988
+    iput-object p1, p0, Lcom/yxcorp/login/userlogin/presenter/resetpassword/m;->t:Landroid/widget/TextView;
+
+    .line 17235989
+    .line 17235990
+    return-void
+.end method
+
+.method public getObjectByTag(Ljava/lang/String;)Ljava/lang/Object;
+    .locals 2
+
+    const-class v0, Lcom/yxcorp/login/userlogin/presenter/resetpassword/m;
+
+    const-string v1, "4"
+
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    if-eq v0, v1, :cond_0
+
+    return-object v0
+
+    :cond_0
+    const-string v0, "provider"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    new-instance p1, Lggj/u;
+
+    invoke-direct {p1}, Lggj/u;-><init>()V
+
+    return-object p1
+
+    :cond_1
+    const/4 p1, 0x0
+
+    return-object p1
+.end method
+
+.method public getObjectsByTag(Ljava/lang/String;)Ljava/util/Map;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            ")",
+            "Ljava/util/Map<",
+            "Ljava/lang/Class;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+
+    const-class v0, Lcom/yxcorp/login/userlogin/presenter/resetpassword/m;
+
+    const-string v1, "5"
+
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    const-class v2, Lcom/kwai/robust/PatchProxyResult;
+
+    if-eq v1, v2, :cond_0
+
+    check-cast v1, Ljava/util/Map;
+
+    return-object v1
+
+    :cond_0
+    new-instance v1, Ljava/util/HashMap;
+
+    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
+
+    const-string v2, "provider"
+
+    invoke-virtual {p1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    new-instance p1, Lggj/u;
+
+    invoke-direct {p1}, Lggj/u;-><init>()V
+
+    goto :goto_0
+
+    :cond_1
+    const/4 p1, 0x0
+
+    :goto_0
+    invoke-virtual {v1, v0, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-object v1
+.end method
+
+.method public xe()V
+    .locals 2
+
+    .line 327680
+    const-class v0, Lcom/yxcorp/login/userlogin/presenter/resetpassword/m;
+
+    .line 327681
+    .line 327682
+    const-string v1, "3"
+
+    .line 327683
+    .line 327684
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoid(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 327685
+    .line 327686
+    .line 327687
+    move-result v0
+
+    .line 327688
+    if-eqz v0, :cond_0
+
+    .line 327689
+    .line 327690
+    return-void
+
+    .line 327691
+    :cond_0
+    iget-object v0, p0, Lcom/yxcorp/login/userlogin/presenter/resetpassword/m;->t:Landroid/widget/TextView;
+
+    .line 327692
+    .line 327693
+    new-instance v1, Lggj/r;
+
+    .line 327694
+    .line 327695
+    invoke-direct {v1, p0}, Lggj/r;-><init>(Lcom/yxcorp/login/userlogin/presenter/resetpassword/m;)V
+
+    .line 327696
+    .line 327697
+    .line 327698
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 327699
+    .line 327700
+    .line 327701
+    return-void
+.end method

@@ -1,0 +1,16 @@
+{
+  "receiveUrlPath": "/rest/nebula/infra/push/ack/arrive",
+  "clickUrlPath": "/rest/nebula/infra/push/ack/click",
+  "registerUrlPath": "/rest/nebula/infra/push/token/bind/android",
+  "reportStateUrlPath": "/rest/infra/push/status/nebula/set",
+  "initiativePullUrlPath": "/rest/infra/push/pull",
+  "isSupportFirebase": false,
+  "stayBackgroundThreshold": 30000,
+  "delayInitMs": 100,
+  "flatUploadTokenDelayMs": 1000,
+  "maxDistinctId": 15,
+  "logger_report_ratio": 1,
+  "combine_barrier_mills": 0,
+  "combine_show_num": 3,
+  "config_version": "1"
+}

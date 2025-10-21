@@ -1,0 +1,1368 @@
+.class public abstract Lokhttp3/internal/huc/DelegatingHttpsURLConnection;
+.super Ljavax/net/ssl/HttpsURLConnection;
+.source "kSourceFile"
+
+
+# instance fields
+.field public final delegate:Ljava/net/HttpURLConnection;
+
+
+# direct methods
+.method public constructor <init>(Ljava/net/HttpURLConnection;)V
+    .locals 1
+
+    .line 17039360
+    invoke-virtual {p1}, Ljava/net/HttpURLConnection;->getURL()Ljava/net/URL;
+
+    .line 17039361
+    .line 17039362
+    .line 17039363
+    move-result-object v0
+
+    .line 17039364
+    invoke-direct {p0, v0}, Ljavax/net/ssl/HttpsURLConnection;-><init>(Ljava/net/URL;)V
+
+    .line 17039365
+    .line 17039366
+    .line 17039367
+    iput-object p1, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039368
+    .line 17039369
+    return-void
+.end method
+
+
+# virtual methods
+.method public addRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    .line 33619968
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 33619969
+    .line 33619970
+    invoke-virtual {v0, p1, p2}, Ljava/net/HttpURLConnection;->addRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 33619971
+    .line 33619972
+    .line 33619973
+    return-void
+.end method
+
+.method public connect()V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 0
+    const/4 v0, 0x1
+
+    .line 1
+    iput-boolean v0, p0, Ljavax/net/ssl/HttpsURLConnection;->connected:Z
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->connect()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public disconnect()V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public getAllowUserInteraction()Z
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getAllowUserInteraction()Z
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method
+
+.method public getCipherSuite()Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    invoke-virtual {p0}, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->handshake()Lokhttp3/Handshake;
+
+    .line 1
+    .line 2
+    .line 3
+    move-result-object v0
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    invoke-virtual {v0}, Lokhttp3/Handshake;->cipherSuite()Lokhttp3/CipherSuite;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    invoke-virtual {v0}, Lokhttp3/CipherSuite;->javaName()Ljava/lang/String;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    goto :goto_0
+
+    .line 15
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 16
+    :goto_0
+    return-object v0
+.end method
+
+.method public getConnectTimeout()I
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getConnectTimeout()I
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method
+
+.method public getContent()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getContent()Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public getContent([Ljava/lang/Class;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->getContent([Ljava/lang/Class;)Ljava/lang/Object;
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    move-result-object p1
+
+    .line 17039366
+    return-object p1
+.end method
+
+.method public getContentEncoding()Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getContentEncoding()Ljava/lang/String;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public getContentLength()I
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getContentLength()I
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method
+
+.method public getContentLengthLong()J
+    .locals 2
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getContentLengthLong()J
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-wide v0
+
+    .line 6
+    return-wide v0
+.end method
+
+.method public getContentType()Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getContentType()Ljava/lang/String;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public getDate()J
+    .locals 2
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getDate()J
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-wide v0
+
+    .line 6
+    return-wide v0
+.end method
+
+.method public getDefaultUseCaches()Z
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getDefaultUseCaches()Z
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method
+
+.method public getDoInput()Z
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getDoInput()Z
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method
+
+.method public getDoOutput()Z
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getDoOutput()Z
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method
+
+.method public getErrorStream()Ljava/io/InputStream;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getErrorStream()Ljava/io/InputStream;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public getExpiration()J
+    .locals 2
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getExpiration()J
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-wide v0
+
+    .line 6
+    return-wide v0
+.end method
+
+.method public getHeaderField(I)Ljava/lang/String;
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->getHeaderField(I)Ljava/lang/String;
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    move-result-object p1
+
+    .line 17039366
+    return-object p1
+.end method
+
+.method public getHeaderField(Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    .line 17235968
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17235969
+    .line 17235970
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->getHeaderField(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 17235971
+    .line 17235972
+    .line 17235973
+    move-result-object p1
+
+    .line 17235974
+    return-object p1
+.end method
+
+.method public getHeaderFieldDate(Ljava/lang/String;J)J
+    .locals 1
+
+    .line 33619968
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 33619969
+    .line 33619970
+    invoke-virtual {v0, p1, p2, p3}, Ljava/net/HttpURLConnection;->getHeaderFieldDate(Ljava/lang/String;J)J
+
+    .line 33619971
+    .line 33619972
+    .line 33619973
+    move-result-wide p1
+
+    .line 33619974
+    return-wide p1
+.end method
+
+.method public getHeaderFieldInt(Ljava/lang/String;I)I
+    .locals 1
+
+    .line 33619968
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 33619969
+    .line 33619970
+    invoke-virtual {v0, p1, p2}, Ljava/net/HttpURLConnection;->getHeaderFieldInt(Ljava/lang/String;I)I
+
+    .line 33619971
+    .line 33619972
+    .line 33619973
+    move-result p1
+
+    .line 33619974
+    return p1
+.end method
+
+.method public getHeaderFieldKey(I)Ljava/lang/String;
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->getHeaderFieldKey(I)Ljava/lang/String;
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    move-result-object p1
+
+    .line 17039366
+    return-object p1
+.end method
+
+.method public getHeaderFieldLong(Ljava/lang/String;J)J
+    .locals 1
+
+    .line 33619968
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 33619969
+    .line 33619970
+    invoke-virtual {v0, p1, p2, p3}, Ljava/net/HttpURLConnection;->getHeaderFieldLong(Ljava/lang/String;J)J
+
+    .line 33619971
+    .line 33619972
+    .line 33619973
+    move-result-wide p1
+
+    .line 33619974
+    return-wide p1
+.end method
+
+.method public getHeaderFields()Ljava/util/Map;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;>;"
+        }
+    .end annotation
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getHeaderFields()Ljava/util/Map;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public abstract getHostnameVerifier()Ljavax/net/ssl/HostnameVerifier;
+.end method
+
+.method public getIfModifiedSince()J
+    .locals 2
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getIfModifiedSince()J
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-wide v0
+
+    .line 6
+    return-wide v0
+.end method
+
+.method public getInputStream()Ljava/io/InputStream;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getInputStream()Ljava/io/InputStream;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public getInstanceFollowRedirects()Z
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getInstanceFollowRedirects()Z
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method
+
+.method public getLastModified()J
+    .locals 2
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getLastModified()J
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-wide v0
+
+    .line 6
+    return-wide v0
+.end method
+
+.method public getLocalCertificates()[Ljava/security/cert/Certificate;
+    .locals 3
+
+    .line 0
+    invoke-virtual {p0}, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->handshake()Lokhttp3/Handshake;
+
+    .line 1
+    .line 2
+    .line 3
+    move-result-object v0
+
+    .line 4
+    const/4 v1, 0x0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    return-object v1
+
+    .line 8
+    :cond_0
+    invoke-virtual {v0}, Lokhttp3/Handshake;->localCertificates()Ljava/util/List;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v2
+
+    .line 16
+    if-nez v2, :cond_1
+
+    .line 17
+    .line 18
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    new-array v1, v1, [Ljava/security/cert/Certificate;
+
+    .line 23
+    .line 24
+    invoke-interface {v0, v1}, Ljava/util/List;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    move-object v1, v0
+
+    .line 29
+    check-cast v1, [Ljava/security/cert/Certificate;
+
+    .line 30
+    .line 31
+    :cond_1
+    return-object v1
+.end method
+
+.method public getLocalPrincipal()Ljava/security/Principal;
+    .locals 1
+
+    .line 0
+    invoke-virtual {p0}, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->handshake()Lokhttp3/Handshake;
+
+    .line 1
+    .line 2
+    .line 3
+    move-result-object v0
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    invoke-virtual {v0}, Lokhttp3/Handshake;->localPrincipal()Ljava/security/Principal;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    goto :goto_0
+
+    .line 11
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 12
+    :goto_0
+    return-object v0
+.end method
+
+.method public getOutputStream()Ljava/io/OutputStream;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getOutputStream()Ljava/io/OutputStream;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public getPeerPrincipal()Ljava/security/Principal;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljavax/net/ssl/SSLPeerUnverifiedException;
+        }
+    .end annotation
+
+    .line 0
+    invoke-virtual {p0}, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->handshake()Lokhttp3/Handshake;
+
+    .line 1
+    .line 2
+    .line 3
+    move-result-object v0
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    invoke-virtual {v0}, Lokhttp3/Handshake;->peerPrincipal()Ljava/security/Principal;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    goto :goto_0
+
+    .line 11
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 12
+    :goto_0
+    return-object v0
+.end method
+
+.method public getPermission()Ljava/security/Permission;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getPermission()Ljava/security/Permission;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public getReadTimeout()I
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getReadTimeout()I
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method
+
+.method public getRequestMethod()Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getRequestMethod()Ljava/lang/String;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public getRequestProperties()Ljava/util/Map;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;>;"
+        }
+    .end annotation
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getRequestProperties()Ljava/util/Map;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public getRequestProperty(Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->getRequestProperty(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    move-result-object p1
+
+    .line 17039366
+    return-object p1
+.end method
+
+.method public getResponseCode()I
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getResponseCode()I
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method
+
+.method public getResponseMessage()Ljava/lang/String;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getResponseMessage()Ljava/lang/String;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public abstract getSSLSocketFactory()Ljavax/net/ssl/SSLSocketFactory;
+.end method
+
+.method public getServerCertificates()[Ljava/security/cert/Certificate;
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljavax/net/ssl/SSLPeerUnverifiedException;
+        }
+    .end annotation
+
+    .line 0
+    invoke-virtual {p0}, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->handshake()Lokhttp3/Handshake;
+
+    .line 1
+    .line 2
+    .line 3
+    move-result-object v0
+
+    .line 4
+    const/4 v1, 0x0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    return-object v1
+
+    .line 8
+    :cond_0
+    invoke-virtual {v0}, Lokhttp3/Handshake;->peerCertificates()Ljava/util/List;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v2
+
+    .line 16
+    if-nez v2, :cond_1
+
+    .line 17
+    .line 18
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    new-array v1, v1, [Ljava/security/cert/Certificate;
+
+    .line 23
+    .line 24
+    invoke-interface {v0, v1}, Ljava/util/List;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    move-object v1, v0
+
+    .line 29
+    check-cast v1, [Ljava/security/cert/Certificate;
+
+    .line 30
+    .line 31
+    :cond_1
+    return-object v1
+.end method
+
+.method public getURL()Ljava/net/URL;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getURL()Ljava/net/URL;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public getUseCaches()Z
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->getUseCaches()Z
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method
+
+.method public abstract handshake()Lokhttp3/Handshake;
+.end method
+
+.method public setAllowUserInteraction(Z)V
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setAllowUserInteraction(Z)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public setChunkedStreamingMode(I)V
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setChunkedStreamingMode(I)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public setConnectTimeout(I)V
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setConnectTimeout(I)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public setDefaultUseCaches(Z)V
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setDefaultUseCaches(Z)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public setDoInput(Z)V
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setDoInput(Z)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public setDoOutput(Z)V
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setDoOutput(Z)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public setFixedLengthStreamingMode(I)V
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setFixedLengthStreamingMode(I)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public setFixedLengthStreamingMode(J)V
+    .locals 1
+
+    .line 17235968
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17235969
+    .line 17235970
+    invoke-virtual {v0, p1, p2}, Ljava/net/HttpURLConnection;->setFixedLengthStreamingMode(J)V
+
+    .line 17235971
+    .line 17235972
+    .line 17235973
+    return-void
+.end method
+
+.method public abstract setHostnameVerifier(Ljavax/net/ssl/HostnameVerifier;)V
+.end method
+
+.method public setIfModifiedSince(J)V
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1, p2}, Ljava/net/HttpURLConnection;->setIfModifiedSince(J)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public setInstanceFollowRedirects(Z)V
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setInstanceFollowRedirects(Z)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public setReadTimeout(I)V
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public setRequestMethod(Ljava/lang/String;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/net/ProtocolException;
+        }
+    .end annotation
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setRequestMethod(Ljava/lang/String;)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    .line 33619968
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 33619969
+    .line 33619970
+    invoke-virtual {v0, p1, p2}, Ljava/net/HttpURLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 33619971
+    .line 33619972
+    .line 33619973
+    return-void
+.end method
+
+.method public abstract setSSLSocketFactory(Ljavax/net/ssl/SSLSocketFactory;)V
+.end method
+
+.method public setUseCaches(Z)V
+    .locals 1
+
+    .line 17039360
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 17039361
+    .line 17039362
+    invoke-virtual {v0, p1}, Ljava/net/HttpURLConnection;->setUseCaches(Z)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->toString()Ljava/lang/String;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    return-object v0
+.end method
+
+.method public usingProxy()Z
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lokhttp3/internal/huc/DelegatingHttpsURLConnection;->delegate:Ljava/net/HttpURLConnection;
+
+    .line 1
+    .line 2
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->usingProxy()Z
+
+    .line 3
+    .line 4
+    .line 5
+    move-result v0
+
+    .line 6
+    return v0
+.end method

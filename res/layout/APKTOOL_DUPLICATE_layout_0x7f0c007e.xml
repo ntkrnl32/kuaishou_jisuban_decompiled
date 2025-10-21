@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:id="@id/rootview" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/iv_app_icon" n1:layout_width="24.0dip" n1:layout_height="24.0dip" n1:src="@drawable/notification_small_icon" n1:layout_alignParentStart="true" />
+    <LinearLayout n1:orientation="vertical" n1:id="@id/pay_content" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginStart="12.0dip" n1:layout_marginEnd="12.0dip" n1:layout_toStartOf="@id/iv_product" n1:layout_toEndOf="@id/iv_app_icon">
+        <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <TextView n1:textSize="12.0sp" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0501c9" n1:id="@id/tv_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="快手" />
+            <TextView n1:textSize="12.0sp" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0501c9" n1:id="@id/tv_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="· 19:29" n1:layout_marginStart="4.0dip" />
+        </LinearLayout>
+        <TextView n1:textSize="16.0sp" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0501c9" n1:id="@id/tv_content_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:text="你有订单待支付" />
+    </LinearLayout>
+    <ImageView n1:id="@id/iv_product" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:scaleType="centerCrop" n1:layout_alignParentEnd="true" />
+    <TextView n1:textSize="14.0sp" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0501ca" n1:id="@id/tv_countdown" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060077" n1:text="支付信息，请注意查收" n1:layout_below="@id/pay_content" n1:layout_alignStart="@id/pay_content" n1:layout_alignEnd="@id/iv_product" />
+    <TextView n1:textSize="14.0sp" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0501ca" n1:id="@id/tv_pay_des" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="10.0dip" n1:text="立即付款锁定优惠，错过不再有！" n1:layout_below="@id/tv_countdown" n1:layout_alignStart="@id/pay_content" n1:layout_alignEnd="@id/iv_product" />
+    <TextView n1:textSize="14.0sp" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:gravity="center" n1:id="@id/btn_pay" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070241" n1:layout_width="fill_parent" n1:layout_height="40.0dip" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:text="立即支付" n1:layout_below="@id/tv_pay_des" />
+</RelativeLayout>

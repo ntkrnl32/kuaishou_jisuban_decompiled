@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700ce" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060086" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/layout_search_area" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700d3" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006d" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085" n1:paddingStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:paddingEnd="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085" n1:layout_marginEnd="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085">
+        <ImageView n1:id="@id/search_icon" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005a" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005a" n1:src="@drawable/common_base_search_24" n1:layout_centerVertical="true" />
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f05003d" n1:ellipsize="end" n1:id="@id/search_content" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="来快手，搜你想看的" n1:maxLines="1" n1:layout_centerVertical="true" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060077" n1:layout_toStartOf="@id/ll_get_coin_root" n1:layout_toEndOf="@id/search_icon" />
+        <ImageView n1:id="@id/kwai_icon" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005e" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005e" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701af" n1:layout_centerVertical="true" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085" n1:layout_alignParentEnd="true" />
+        <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c0032" />
+    </RelativeLayout>
+    <LinearLayout n1:orientation="vertical" n1:id="@id/search_hint_area" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0">
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+        <LinearLayout n1:gravity="center" n1:layout_gravity="center_horizontal" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006e" n1:paddingEnd="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006e">
+            <FrameLayout n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007a" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051">
+                <ImageView n1:id="@id/title_kwai_hot_rank" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700b4" n1:tint="@color/APKTOOL_DUPLICATE_color_0x7f050052" />
+                <ImageView n1:id="@id/title_kwai_search_rise" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701ac" n1:tint="@color/APKTOOL_DUPLICATE_color_0x7f050052" />
+            </FrameLayout>
+            <FrameLayout n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700d1" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005c" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060081" n1:layout_marginEnd="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085" />
+            <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f05003d" n1:ellipsize="end" n1:id="@id/search_hint" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="看每日实时热点" n1:maxLines="1" n1:includeFontPadding="false" />
+        </LinearLayout>
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

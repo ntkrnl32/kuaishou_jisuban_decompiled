@@ -1,0 +1,101 @@
+{
+    "kswitch": [
+        {
+            "rule": [
+                {
+                    "matchType": 1,
+                    "keywords": [
+                        "UG_LOCAL_DP_CATRGORY_DISABLE"
+                    ]
+                }
+            ],
+            "dpTag": "DISABLE"
+        },
+        {
+            "rule": [
+                {
+                    "matchType": 1,
+                    "keywords": [
+                        "dptype2=duanju"
+                    ]
+                },
+                {
+                    "matchType": 1,
+                    "keywords": [
+                        "dptype1=neirongwaitou"
+                    ]
+                }
+            ],
+            "dpTag": "TUBE_FEATURE"
+        },
+        {
+            "rule": [
+                {
+                    "matchType": 1,
+                    "keywords": [
+                        "//tube/square?"
+                    ]
+                }
+            ],
+            "dpTag": "TUBE_AGGREGATION"
+        },
+        {
+            "rule": [
+                {
+                    "matchType": 1,
+                    "keywords": [
+                        "subBiz=UG_DISTRIBUTION"
+                    ]
+                }
+            ],
+            "dpTag": "DISTRIBUTE"
+        }
+    ],
+    "abTest": [
+        {
+            "dpTag": [
+                "TUBE_AGGREGATION",
+                "TUBE_FEATURE"
+            ],
+            "configId": "1"
+        },
+        {
+            "dpTag": [
+                "DISTRIBUTE"
+            ],
+            "configId": "1"
+        }
+    ],
+    "kconfig": [
+        {
+            "configId": "1",
+            "config": {
+                "undertakeType": 1,
+                "undertakeId": 1,
+                "deeplinkType": [
+                    "WORK",
+                    "TASK",
+                    "MERCHANT_H5",
+                    "MERCHANT_NATIVE",
+                    "TUBE_AGGREGATION",
+                    "TUBE_FEATURE",
+                    "RTB_JILI",
+                    "YIYE_TYPE1",
+                    "YIYE_TYPE2",
+                    "KWAI_FEATURE",
+                    "KSNEBULA_HOT",
+                    "OTHER",
+                    "OTHER_H5",
+                    "DISTRIBUTE",
+                    "REGIONAL_ACTIVITY",
+                    "REGIONAL_PASSWORD",
+                    "CHANG_SHANG",
+                    "NEW_TASK"
+                ],
+                "backupType": 1,
+                "kwaiNewDeeplink": "kwai://home/feature",
+                "nebulaNewDeeplink": "ksnebula://home/slideHot"
+            }
+        }
+    ]
+}

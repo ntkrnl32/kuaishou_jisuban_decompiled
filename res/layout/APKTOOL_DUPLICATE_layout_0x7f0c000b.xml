@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:id="@id/widget_root" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07018c" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060053" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/iv_widget_logo" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070186" n1:scaleType="fitXY" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" />
+    <ImageView n1:layout_gravity="center" n1:id="@id/iv_widget_tip_icon" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060078" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060078" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007b" />
+    <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050029" n1:layout_gravity="center_horizontal" n1:id="@id/tv_widget_content" n1:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="" n1:drawableRight="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070087" />
+</LinearLayout>

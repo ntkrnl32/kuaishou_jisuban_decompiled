@@ -1,0 +1,129 @@
+.class public Lcom/xiaomi/push/service/t$a;
+.super Lcom/xiaomi/push/service/XMPushService$a0;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/xiaomi/push/service/t;->g(Lcom/xiaomi/push/service/XMPushService;Lcom/xiaomi/push/ha;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic c:Lcom/xiaomi/push/service/XMPushService;
+
+.field public final synthetic d:Lcom/xiaomi/push/ha;
+
+
+# direct methods
+.method public constructor <init>(ILcom/xiaomi/push/service/XMPushService;Lcom/xiaomi/push/ha;)V
+    .locals 0
+
+    .line 50659328
+    iput-object p2, p0, Lcom/xiaomi/push/service/t$a;->c:Lcom/xiaomi/push/service/XMPushService;
+
+    .line 50659329
+    .line 50659330
+    iput-object p3, p0, Lcom/xiaomi/push/service/t$a;->d:Lcom/xiaomi/push/ha;
+
+    .line 50659331
+    .line 50659332
+    invoke-direct {p0, p1}, Lcom/xiaomi/push/service/XMPushService$a0;-><init>(I)V
+
+    .line 50659333
+    .line 50659334
+    .line 50659335
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "send app absent message."
+
+    return-object v0
+.end method
+
+.method public b()V
+    .locals 3
+
+    .line 262144
+    :try_start_0
+    iget-object v0, p0, Lcom/xiaomi/push/service/t$a;->c:Lcom/xiaomi/push/service/XMPushService;
+
+    .line 262145
+    .line 262146
+    iget-object v1, p0, Lcom/xiaomi/push/service/t$a;->d:Lcom/xiaomi/push/ha;
+
+    .line 262147
+    .line 262148
+    invoke-virtual {v1}, Lcom/xiaomi/push/ha;->b()Ljava/lang/String;
+
+    .line 262149
+    .line 262150
+    .line 262151
+    move-result-object v1
+
+    .line 262152
+    iget-object v2, p0, Lcom/xiaomi/push/service/t$a;->d:Lcom/xiaomi/push/ha;
+
+    .line 262153
+    .line 262154
+    invoke-virtual {v2}, Lcom/xiaomi/push/ha;->a()Ljava/lang/String;
+
+    .line 262155
+    .line 262156
+    .line 262157
+    move-result-object v2
+
+    .line 262158
+    invoke-static {v1, v2}, Lcom/xiaomi/push/service/u;->a(Ljava/lang/String;Ljava/lang/String;)Lcom/xiaomi/push/ha;
+
+    .line 262159
+    .line 262160
+    .line 262161
+    move-result-object v1
+
+    .line 262162
+    invoke-static {v0, v1}, Lcom/xiaomi/push/service/u;->i(Lcom/xiaomi/push/service/XMPushService;Lcom/xiaomi/push/ha;)V
+    :try_end_0
+    .catch Lcom/xiaomi/push/fh; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 262163
+    .line 262164
+    .line 262165
+    goto :goto_0
+
+    .line 262166
+    :catch_0
+    move-exception v0
+
+    .line 262167
+    invoke-static {v0}, Lfxc/c;->r(Ljava/lang/Throwable;)V
+
+    .line 262168
+    .line 262169
+    .line 262170
+    iget-object v1, p0, Lcom/xiaomi/push/service/t$a;->c:Lcom/xiaomi/push/service/XMPushService;
+
+    .line 262171
+    .line 262172
+    const/16 v2, 0xa
+
+    .line 262173
+    .line 262174
+    invoke-virtual {v1, v2, v0}, Lcom/xiaomi/push/service/XMPushService;->a(ILjava/lang/Exception;)V
+
+    .line 262175
+    .line 262176
+    .line 262177
+    :goto_0
+    return-void
+.end method

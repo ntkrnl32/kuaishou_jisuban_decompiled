@@ -1,0 +1,280 @@
+.class public final Lpri/g;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lhek/g;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lhek/g;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final b:Lpri/g;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lpri/g<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lpri/g;
+
+    invoke-direct {v0}, Lpri/g;-><init>()V
+
+    sput-object v0, Lpri/g;->b:Lpri/g;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public accept(Ljava/lang/Object;)V
+    .locals 8
+
+    .line 16973824
+    check-cast p1, Lpri/b;
+
+    .line 16973825
+    .line 16973826
+    const-class v0, Lpri/g;
+
+    .line 16973827
+    .line 16973828
+    const-string v1, "1"
+
+    .line 16973829
+    .line 16973830
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 16973831
+    .line 16973832
+    .line 16973833
+    move-result p1
+
+    .line 16973834
+    if-eqz p1, :cond_0
+
+    .line 16973835
+    .line 16973836
+    goto :goto_0
+
+    .line 16973837
+    :cond_0
+    sget-object p1, Lpri/j;->a:Lpri/j;
+
+    .line 16973838
+    .line 16973839
+    invoke-static {}, Ljz8/a;->b()Landroid/app/Application;
+
+    .line 16973840
+    .line 16973841
+    .line 16973842
+    move-result-object v0
+
+    .line 16973843
+    const-string v1, "getAppContext()"
+
+    .line 16973844
+    .line 16973845
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/a;->o(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16973846
+    .line 16973847
+    .line 16973848
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16973849
+    .line 16973850
+    .line 16973851
+    const-class v1, Lpri/j;
+
+    .line 16973852
+    .line 16973853
+    const-string v2, "12"
+
+    .line 16973854
+    .line 16973855
+    invoke-static {v0, p1, v1, v2}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 16973856
+    .line 16973857
+    .line 16973858
+    move-result v1
+
+    .line 16973859
+    if-eqz v1, :cond_1
+
+    .line 16973860
+    .line 16973861
+    goto :goto_0
+
+    .line 16973862
+    :cond_1
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    .line 16973863
+    .line 16973864
+    .line 16973865
+    move-result-wide v1
+
+    .line 16973866
+    sget-wide v3, Lpri/j;->d:J
+
+    .line 16973867
+    .line 16973868
+    const-wide/16 v5, -0x1
+
+    .line 16973869
+    .line 16973870
+    cmp-long v7, v3, v5
+
+    .line 16973871
+    .line 16973872
+    if-nez v7, :cond_2
+
+    .line 16973873
+    .line 16973874
+    invoke-virtual {p1}, Lpri/j;->f()Landroid/content/SharedPreferences;
+
+    .line 16973875
+    .line 16973876
+    .line 16973877
+    move-result-object v3
+
+    .line 16973878
+    const-wide/16 v4, 0x0
+
+    .line 16973879
+    .line 16973880
+    const-string v6, "trigger_request_interval_ms"
+
+    .line 16973881
+    .line 16973882
+    invoke-interface {v3, v6, v4, v5}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+
+    .line 16973883
+    .line 16973884
+    .line 16973885
+    move-result-wide v3
+
+    .line 16973886
+    sput-wide v3, Lpri/j;->d:J
+
+    .line 16973887
+    .line 16973888
+    :cond_2
+    sget-wide v3, Lpri/j;->c:J
+
+    .line 16973889
+    .line 16973890
+    sub-long v3, v1, v3
+
+    .line 16973891
+    .line 16973892
+    invoke-static {v3, v4}, Ljava/lang/Math;->abs(J)J
+
+    .line 16973893
+    .line 16973894
+    .line 16973895
+    move-result-wide v3
+
+    .line 16973896
+    sget-wide v5, Lpri/j;->d:J
+
+    .line 16973897
+    .line 16973898
+    cmp-long v7, v3, v5
+
+    .line 16973899
+    .line 16973900
+    if-ltz v7, :cond_3
+
+    .line 16973901
+    .line 16973902
+    const v3, -0xc7e1388
+
+    .line 16973903
+    .line 16973904
+    .line 16973905
+    invoke-static {v3}, Ls5k/b;->b(I)Ljava/lang/Object;
+
+    .line 16973906
+    .line 16973907
+    .line 16973908
+    move-result-object v3
+
+    .line 16973909
+    check-cast v3, Lpri/c;
+
+    .line 16973910
+    .line 16973911
+    invoke-virtual {v3}, Lpri/c;->a()Lpri/d;
+
+    .line 16973912
+    .line 16973913
+    .line 16973914
+    move-result-object v3
+
+    .line 16973915
+    invoke-virtual {p1, v0}, Lpri/j;->g(Landroid/content/Context;)Ljava/util/Map;
+
+    .line 16973916
+    .line 16973917
+    .line 16973918
+    move-result-object p1
+
+    .line 16973919
+    invoke-interface {v3, p1}, Lpri/d;->a(Ljava/util/Map;)Lio/reactivex/Observable;
+
+    .line 16973920
+    .line 16973921
+    .line 16973922
+    move-result-object p1
+
+    .line 16973923
+    new-instance v0, Lpri/h;
+
+    .line 16973924
+    .line 16973925
+    invoke-direct {v0, v1, v2}, Lpri/h;-><init>(J)V
+
+    .line 16973926
+    .line 16973927
+    .line 16973928
+    sget-object v1, Lpri/i;->b:Lpri/i;
+
+    .line 16973929
+    .line 16973930
+    invoke-virtual {p1, v0, v1}, Lio/reactivex/Observable;->subscribe(Lhek/g;Lhek/g;)Lfek/b;
+
+    .line 16973931
+    .line 16973932
+    .line 16973933
+    :cond_3
+    :goto_0
+    return-void
+.end method

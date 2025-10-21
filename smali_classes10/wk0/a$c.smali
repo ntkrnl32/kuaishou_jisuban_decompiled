@@ -1,0 +1,19 @@
+.class public interface abstract Lwk0/a$c;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lwk0/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "c"
+.end annotation
+
+
+# virtual methods
+.method public abstract a(Lcom/kuaishou/socket/nano/SocketMessages$SocketMessage;)V
+.end method

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f12002c" parent="@style/APKTOOL_DUPLICATE_style_0x7f120040" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f12002e" parent="@style/APKTOOL_DUPLICATE_style_0x7f120041" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f12007c" parent="@style/APKTOOL_DUPLICATE_style_0x7f120042" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f120040" parent="@style/APKTOOL_DUPLICATE_style_0x7f12003e">
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0300c8">?android:colorError</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f120041" parent="@style/APKTOOL_DUPLICATE_style_0x7f12003f">
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0300c8">?android:colorError</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f120042" parent="@style/APKTOOL_DUPLICATE_style_0x7f12004a">
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+</resources>

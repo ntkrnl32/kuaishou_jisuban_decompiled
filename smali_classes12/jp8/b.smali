@@ -1,0 +1,79 @@
+.class public final Ljp8/b;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:Ljava/lang/String;
+
+.field public final c:I
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;I)V
+    .locals 1
+
+    .line 51052544
+    const-string v0, "folderId"
+
+    .line 51052545
+    .line 51052546
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 51052547
+    .line 51052548
+    .line 51052549
+    const-string v0, "creatorId"
+
+    .line 51052550
+    .line 51052551
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 51052552
+    .line 51052553
+    .line 51052554
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 51052555
+    .line 51052556
+    .line 51052557
+    iput-object p1, p0, Ljp8/b;->a:Ljava/lang/String;
+
+    .line 51052558
+    .line 51052559
+    iput-object p2, p0, Ljp8/b;->b:Ljava/lang/String;
+
+    .line 51052560
+    .line 51052561
+    iput p3, p0, Ljp8/b;->c:I
+
+    .line 51052562
+    .line 51052563
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/lang/String;
+    .locals 1
+
+    .line 65536
+    iget-object v0, p0, Ljp8/b;->a:Ljava/lang/String;
+
+    .line 65537
+    .line 65538
+    return-object v0
+.end method
+
+.method public final b()I
+    .locals 1
+
+    .line 65536
+    iget v0, p0, Ljp8/b;->c:I
+
+    .line 65537
+    .line 65538
+    return v0
+.end method

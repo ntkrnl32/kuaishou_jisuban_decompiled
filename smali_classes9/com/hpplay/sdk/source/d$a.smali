@@ -1,0 +1,52 @@
+.class public Lcom/hpplay/sdk/source/d$a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lcom/hpplay/sdk/source/d;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/hpplay/sdk/source/d;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "a"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 262144
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 262145
+    .line 262146
+    .line 262147
+    return-void
+.end method
+
+
+# virtual methods
+.method public asBinder()Landroid/os/IBinder;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public onCompleted()V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    return-void
+.end method

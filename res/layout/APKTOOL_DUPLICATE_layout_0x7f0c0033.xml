@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/intimate_widget_view" n1:layout_width="wrap_content" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:id="@id/empty_widget_view" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <ImageView n1:id="@id/empty_back_image" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    </RelativeLayout>
+    <RelativeLayout n1:id="@id/feed_widget_view" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <ImageView n1:id="@id/background_image" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+        <ImageView n1:id="@id/foreground_image" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005b" n1:layout_alignLeft="@id/background_image" n1:layout_alignTop="@id/background_image" />
+        <TextView n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f05013e" n1:ellipsize="end" n1:id="@id/publisher_name" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:singleLine="true" n1:layout_above="@id/publish_time" style="@style/APKTOOL_DUPLICATE_style_0x7f120195" />
+        <TextView n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f05013e" n1:gravity="center" n1:id="@id/publish_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_marginBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005a" n1:singleLine="true" n1:layout_alignBottom="@id/background_image" style="@style/APKTOOL_DUPLICATE_style_0x7f120191" />
+        <ImageView n1:id="@id/kwai_icon" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701db" n1:layout_alignRight="@id/background_image" n1:layout_alignParentTop="true" />
+    </RelativeLayout>
+</FrameLayout>

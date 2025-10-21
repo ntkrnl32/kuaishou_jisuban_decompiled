@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/root" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701f2" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:orientation="vertical" n1:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="14.0" />
+        <ImageView n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070267" n1:layout_weight="56.0" />
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="10.0" />
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0500c7" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/text_view" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="常看的人有内容更新啦" />
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="10.0" />
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:id="@id/button" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701f3" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060069" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f11005d" n1:layout_alignParentBottom="true" n1:textFontWeight="500" />
+    </LinearLayout>
+</FrameLayout>

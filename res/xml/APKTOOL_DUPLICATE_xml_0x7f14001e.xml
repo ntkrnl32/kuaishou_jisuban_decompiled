@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:minWidth="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004c" android:minHeight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004c" android:updatePeriodMillis="0" android:initialLayout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c0037" android:previewImage="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070119" android:resizeMode="none" android:widgetCategory="home_screen" app:targetCellHeight="2" app:targetCellWidth="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

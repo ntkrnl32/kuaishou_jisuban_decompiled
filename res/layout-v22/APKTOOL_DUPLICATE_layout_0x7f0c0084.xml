@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/notification_custom_root" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <RelativeLayout n1:layout_gravity="center" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:orientation="horizontal" n1:id="@id/notification_custom_middle_line_container" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005d" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060081">
+            <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0501de" n1:gravity="center" n1:id="@id/notification_custom_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+            <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f05013d" n1:gravity="center" n1:id="@id/notification_custom_title_reward" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007b" n1:textFontWeight="500" />
+        </LinearLayout>
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0501dd" n1:id="@id/notification_custom_subtitle" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060066" n1:layout_below="@id/notification_custom_middle_line_container" />
+        <ImageView n1:id="@id/notification_custom_bottom_line" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005c" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060066" n1:layout_below="@id/notification_custom_subtitle" />
+        <ImageView n1:id="@id/notification_custom_image" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060081" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070243" n1:scaleType="fitEnd" n1:layout_above="@id/notification_custom_bottom_line" n1:layout_alignParentRight="true" />
+    </RelativeLayout>
+</FrameLayout>

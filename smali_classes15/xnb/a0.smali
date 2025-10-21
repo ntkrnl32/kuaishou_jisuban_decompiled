@@ -1,0 +1,84 @@
+.class public Lxnb/a0;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# instance fields
+.field public mRecentDayThreshold:I
+    .annotation runtime Lxs/c;
+        value = "recentDayThreshold"
+    .end annotation
+.end field
+
+.field public mRecentSessionCount:I
+    .annotation runtime Lxs/c;
+        value = "recentSessionCount"
+    .end annotation
+.end field
+
+.field public mShareCountThreshold:I
+    .annotation runtime Lxs/c;
+        value = "shareCountThreshold"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    .line 327680
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 327681
+    .line 327682
+    .line 327683
+    const-class v0, Lxnb/a0;
+
+    .line 327684
+    .line 327685
+    const-string v1, "1"
+
+    .line 327686
+    .line 327687
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoid(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 327688
+    .line 327689
+    .line 327690
+    move-result v0
+
+    .line 327691
+    if-eqz v0, :cond_0
+
+    .line 327692
+    .line 327693
+    return-void
+
+    .line 327694
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 327695
+    iput v0, p0, Lxnb/a0;->mShareCountThreshold:I
+
+    .line 327696
+    .line 327697
+    const/16 v0, 0xf
+
+    .line 327698
+    .line 327699
+    iput v0, p0, Lxnb/a0;->mRecentDayThreshold:I
+
+    .line 327700
+    .line 327701
+    const/16 v0, 0x64
+
+    .line 327702
+    .line 327703
+    iput v0, p0, Lxnb/a0;->mRecentSessionCount:I
+
+    .line 327704
+    .line 327705
+    return-void
+.end method

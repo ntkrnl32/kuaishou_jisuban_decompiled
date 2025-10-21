@@ -1,0 +1,179 @@
+.class public final Lmk/f1;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lhek/g;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lhek/g;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Lvk7/h;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lvk7/h<",
+            "Ljava/io/Serializable;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lvk7/h;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lvk7/h<",
+            "Ljava/io/Serializable;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lmk/f1;->b:Lvk7/h;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public accept(Ljava/lang/Object;)V
+    .locals 4
+
+    .line 21889024
+    check-cast p1, Ljava/lang/String;
+
+    .line 21889025
+    .line 21889026
+    invoke-static {}, Lpk/l;->j()Lpk/l;
+
+    .line 21889027
+    .line 21889028
+    .line 21889029
+    move-result-object v0
+
+    .line 21889030
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 21889031
+    .line 21889032
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 21889033
+    .line 21889034
+    .line 21889035
+    const-string v2, "processCurrentDraftFile() zip="
+
+    .line 21889036
+    .line 21889037
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 21889038
+    .line 21889039
+    .line 21889040
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 21889041
+    .line 21889042
+    .line 21889043
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 21889044
+    .line 21889045
+    .line 21889046
+    move-result-object v1
+
+    .line 21889047
+    const/4 v2, 0x0
+
+    .line 21889048
+    new-array v2, v2, [Ljava/lang/Object;
+
+    .line 21889049
+    .line 21889050
+    const-string v3, "JsGrowthBridgeFuns"
+
+    .line 21889051
+    .line 21889052
+    invoke-virtual {v0, v3, v1, v2}, Lona/c;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 21889053
+    .line 21889054
+    .line 21889055
+    new-instance v0, Ljava/util/HashMap;
+
+    .line 21889056
+    .line 21889057
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    .line 21889058
+    .line 21889059
+    .line 21889060
+    const/4 v1, 0x1
+
+    .line 21889061
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 21889062
+    .line 21889063
+    .line 21889064
+    move-result-object v1
+
+    .line 21889065
+    const-string v2, "result"
+
+    .line 21889066
+    .line 21889067
+    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 21889068
+    .line 21889069
+    .line 21889070
+    const-string v1, "it"
+
+    .line 21889071
+    .line 21889072
+    invoke-static {p1, v1}, Lkotlin/jvm/internal/a;->o(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 21889073
+    .line 21889074
+    .line 21889075
+    const-string v1, "uploadKey"
+
+    .line 21889076
+    .line 21889077
+    invoke-virtual {v0, v1, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 21889078
+    .line 21889079
+    .line 21889080
+    iget-object p1, p0, Lmk/f1;->b:Lvk7/h;
+
+    .line 21889081
+    .line 21889082
+    if-eqz p1, :cond_0
+
+    .line 21889083
+    .line 21889084
+    invoke-interface {p1, v0}, Lvk7/h;->onSuccess(Ljava/lang/Object;)V
+
+    .line 21889085
+    .line 21889086
+    .line 21889087
+    :cond_0
+    return-void
+.end method

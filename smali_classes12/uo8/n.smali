@@ -1,0 +1,142 @@
+.class public final Luo8/n;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Liqc/b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Liqc/b<",
+        "Lcom/kwai/feature/api/social/moment/model/MomentModel;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 65536
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 65537
+    .line 65538
+    .line 65539
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/smile/gifshow/annotation/provider/v2/a;Ljava/lang/Object;)V
+    .locals 2
+
+    .line 33816576
+    check-cast p2, Lcom/kwai/feature/api/social/moment/model/MomentModel;
+
+    .line 33816577
+    .line 33816578
+    const-class v0, Lcom/kwai/feature/api/social/moment/model/MomentForwardObject;
+
+    .line 33816579
+    .line 33816580
+    new-instance v1, Luo8/l;
+
+    .line 33816581
+    .line 33816582
+    invoke-direct {v1, p0, p2}, Luo8/l;-><init>(Luo8/n;Lcom/kwai/feature/api/social/moment/model/MomentModel;)V
+
+    .line 33816583
+    .line 33816584
+    .line 33816585
+    invoke-virtual {p1, v0, v1}, Lcom/smile/gifshow/annotation/provider/v2/a;->h(Ljava/lang/Class;Lcom/smile/gifshow/annotation/provider/v2/Accessor;)Lcom/smile/gifshow/annotation/provider/v2/a;
+
+    .line 33816586
+    .line 33816587
+    .line 33816588
+    iget-object v0, p2, Lcom/kwai/feature/api/social/moment/model/MomentModel;->mMomentForwardObject:Lcom/kwai/feature/api/social/moment/model/MomentForwardObject;
+
+    .line 33816589
+    .line 33816590
+    if-eqz v0, :cond_0
+
+    .line 33816591
+    .line 33816592
+    invoke-static {}, Lcom/smile/gifshow/annotation/provider/v2/Accessors;->d()Lcom/smile/gifshow/annotation/provider/v2/Accessors;
+
+    .line 33816593
+    .line 33816594
+    .line 33816595
+    move-result-object v0
+
+    .line 33816596
+    iget-object v1, p2, Lcom/kwai/feature/api/social/moment/model/MomentModel;->mMomentForwardObject:Lcom/kwai/feature/api/social/moment/model/MomentForwardObject;
+
+    .line 33816597
+    .line 33816598
+    invoke-virtual {v0, v1}, Lcom/smile/gifshow/annotation/provider/v2/Accessors;->b(Ljava/lang/Object;)Liqc/b;
+
+    .line 33816599
+    .line 33816600
+    .line 33816601
+    move-result-object v0
+
+    .line 33816602
+    iget-object v1, p2, Lcom/kwai/feature/api/social/moment/model/MomentModel;->mMomentForwardObject:Lcom/kwai/feature/api/social/moment/model/MomentForwardObject;
+
+    .line 33816603
+    .line 33816604
+    invoke-interface {v0, p1, v1}, Liqc/b;->a(Lcom/smile/gifshow/annotation/provider/v2/a;Ljava/lang/Object;)V
+
+    .line 33816605
+    .line 33816606
+    .line 33816607
+    :cond_0
+    :try_start_0
+    const-class v0, Lcom/kwai/feature/api/social/moment/model/MomentModel;
+
+    .line 33816608
+    .line 33816609
+    new-instance v1, Luo8/m;
+
+    .line 33816610
+    .line 33816611
+    invoke-direct {v1, p0, p2}, Luo8/m;-><init>(Luo8/n;Lcom/kwai/feature/api/social/moment/model/MomentModel;)V
+
+    .line 33816612
+    .line 33816613
+    .line 33816614
+    invoke-virtual {p1, v0, v1}, Lcom/smile/gifshow/annotation/provider/v2/a;->h(Ljava/lang/Class;Lcom/smile/gifshow/annotation/provider/v2/Accessor;)Lcom/smile/gifshow/annotation/provider/v2/a;
+    :try_end_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 33816615
+    .line 33816616
+    .line 33816617
+    :catch_0
+    return-void
+.end method
+
+.method public synthetic b(Ljava/lang/Object;)Lcom/smile/gifshow/annotation/provider/v2/a;
+    .locals 0
+
+    invoke-static {p0, p1}, Liqc/a;->a(Liqc/b;Ljava/lang/Object;)Lcom/smile/gifshow/annotation/provider/v2/a;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public synthetic init()Liqc/b;
+    .locals 1
+
+    invoke-static {p0}, Liqc/a;->b(Liqc/b;)Liqc/b;
+
+    move-result-object v0
+
+    return-object v0
+.end method

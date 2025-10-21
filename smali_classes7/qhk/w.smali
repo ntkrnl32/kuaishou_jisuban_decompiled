@@ -1,0 +1,206 @@
+.class public final Lqhk/w;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lmhk/g;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lmhk/g<",
+        "Lhgk/d;",
+        ">;"
+    }
+.end annotation
+
+.annotation build Ltek/m0;
+.end annotation
+
+
+# static fields
+.field public static final a:Lqhk/w;
+
+.field public static final b:Lkotlinx/serialization/descriptors/c;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    .line 0
+    new-instance v0, Lqhk/w;
+
+    .line 1
+    .line 2
+    invoke-direct {v0}, Lqhk/w;-><init>()V
+
+    .line 3
+    .line 4
+    .line 5
+    sput-object v0, Lqhk/w;->a:Lqhk/w;
+
+    .line 6
+    .line 7
+    new-instance v0, Lqhk/f1;
+
+    .line 8
+    .line 9
+    sget-object v1, Lohk/c$i;->a:Lohk/c$i;
+
+    .line 10
+    .line 11
+    const-string v2, "kotlin.time.Duration"
+
+    .line 12
+    .line 13
+    invoke-direct {v0, v2, v1}, Lqhk/f1;-><init>(Ljava/lang/String;Lohk/c;)V
+
+    .line 14
+    .line 15
+    .line 16
+    sput-object v0, Lqhk/w;->b:Lkotlinx/serialization/descriptors/c;
+
+    .line 17
+    .line 18
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic a(Lphk/h;Ljava/lang/Object;)V
+    .locals 2
+
+    .line 33619968
+    check-cast p2, Lhgk/d;
+
+    .line 33619969
+    .line 33619970
+    invoke-virtual {p2}, Lhgk/d;->u1()J
+
+    .line 33619971
+    .line 33619972
+    .line 33619973
+    move-result-wide v0
+
+    .line 33619974
+    invoke-virtual {p0, p1, v0, v1}, Lqhk/w;->f(Lphk/h;J)V
+
+    .line 33619975
+    .line 33619976
+    .line 33619977
+    return-void
+.end method
+
+.method public bridge synthetic d(Lphk/f;)Ljava/lang/Object;
+    .locals 2
+
+    .line 17039360
+    invoke-virtual {p0, p1}, Lqhk/w;->e(Lphk/f;)J
+
+    .line 17039361
+    .line 17039362
+    .line 17039363
+    move-result-wide v0
+
+    .line 17039364
+    invoke-static {v0, v1}, Lhgk/d;->c(J)Lhgk/d;
+
+    .line 17039365
+    .line 17039366
+    .line 17039367
+    move-result-object p1
+
+    .line 17039368
+    return-object p1
+.end method
+
+.method public e(Lphk/f;)J
+    .locals 2
+
+    .line 17039360
+    const-string v0, "decoder"
+
+    .line 17039361
+    .line 17039362
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    sget-object v0, Lhgk/d;->c:Lhgk/d$a;
+
+    .line 17039366
+    .line 17039367
+    invoke-interface {p1}, Lphk/f;->u()Ljava/lang/String;
+
+    .line 17039368
+    .line 17039369
+    .line 17039370
+    move-result-object p1
+
+    .line 17039371
+    invoke-virtual {v0, p1}, Lhgk/d$a;->n0(Ljava/lang/String;)J
+
+    .line 17039372
+    .line 17039373
+    .line 17039374
+    move-result-wide v0
+
+    .line 17039375
+    return-wide v0
+.end method
+
+.method public f(Lphk/h;J)V
+    .locals 1
+
+    .line 33619968
+    const-string v0, "encoder"
+
+    .line 33619969
+    .line 33619970
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 33619971
+    .line 33619972
+    .line 33619973
+    invoke-static {p2, p3}, Lhgk/d;->i1(J)Ljava/lang/String;
+
+    .line 33619974
+    .line 33619975
+    .line 33619976
+    move-result-object p2
+
+    .line 33619977
+    invoke-interface {p1, p2}, Lphk/h;->m(Ljava/lang/String;)V
+
+    .line 33619978
+    .line 33619979
+    .line 33619980
+    return-void
+.end method
+
+.method public getDescriptor()Lkotlinx/serialization/descriptors/c;
+    .locals 1
+
+    .line 0
+    sget-object v0, Lqhk/w;->b:Lkotlinx/serialization/descriptors/c;
+
+    .line 1
+    .line 2
+    return-object v0
+.end method

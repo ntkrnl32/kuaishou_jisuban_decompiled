@@ -1,0 +1,90 @@
+.class public final synthetic Lvqf/h;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lqfk/a;
+
+
+# instance fields
+.field public final synthetic b:Luw/b;
+
+
+# direct methods
+.method public synthetic constructor <init>(Luw/b;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lvqf/h;->b:Luw/b;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 5
+
+    .line 0
+    iget-object v0, p0, Lvqf/h;->b:Luw/b;
+
+    .line 1
+    .line 2
+    const-class v1, Lvqf/m;
+
+    .line 3
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    const-string v3, "14"
+
+    .line 6
+    .line 7
+    invoke-static {v0, v2, v1, v3}, Lcom/kwai/robust/PatchProxy;->applyOneRefsWithListener(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v2
+
+    .line 11
+    const-class v4, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 12
+    .line 13
+    if-eq v2, v4, :cond_0
+
+    .line 14
+    .line 15
+    check-cast v2, Ltek/q1;
+
+    .line 16
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :cond_0
+    if-eqz v0, :cond_1
+
+    .line 19
+    .line 20
+    invoke-interface {v0}, Luw/b;->show()Z
+
+    .line 21
+    .line 22
+    .line 23
+    :cond_1
+    sget-object v2, Ltek/q1;->a:Ltek/q1;
+
+    .line 24
+    .line 25
+    invoke-static {v1, v3}, Lcom/kwai/robust/PatchProxy;->onMethodExit(Ljava/lang/Class;Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    :goto_0
+    return-object v2
+.end method

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="account_icon" />
+    <item type="drawable" name="account_small_icon" />
+    <item type="drawable" name="kwai_icon" />
+    <item type="drawable" name="APKTOOL_DUPLICATE_drawable_0x7f07011c" />
+    <item type="drawable" name="notification_small_icon" />
+    <item type="drawable" name="APKTOOL_DUPLICATE_drawable_0x7f07020c" />
+</resources>

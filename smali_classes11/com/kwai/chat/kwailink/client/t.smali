@@ -1,0 +1,78 @@
+.class public final synthetic Lcom/kwai/chat/kwailink/client/t;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# static fields
+.field public static final synthetic b:Lcom/kwai/chat/kwailink/client/t;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/kwai/chat/kwailink/client/t;
+
+    invoke-direct {v0}, Lcom/kwai/chat/kwailink/client/t;-><init>()V
+
+    sput-object v0, Lcom/kwai/chat/kwailink/client/t;->b:Lcom/kwai/chat/kwailink/client/t;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    .line 0
+    sget-object v0, Lcom/kwai/chat/kwailink/client/d0;->a:Lcom/kwai/chat/kwailink/client/d0;
+
+    .line 1
+    .line 2
+    const-string v0, "KwaiLinkClient"
+
+    .line 3
+    .line 4
+    const-string v1, "onLinkEventGetServiceToken"
+
+    .line 5
+    .line 6
+    invoke-static {v0, v1}, Lcom/kwai/chat/kwailink/log/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 7
+    .line 8
+    .line 9
+    const/4 v0, 0x0
+
+    .line 10
+    sput-boolean v0, Lcom/kwai/chat/kwailink/client/d0;->s:Z
+
+    .line 11
+    .line 12
+    invoke-static {}, Lcom/kwai/chat/kwailink/client/d0;->k()Lcom/kwai/chat/kwailink/IService;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    invoke-static {v0}, Lcom/kwai/chat/kwailink/client/d0;->q(Lcom/kwai/chat/kwailink/IService;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+.end method

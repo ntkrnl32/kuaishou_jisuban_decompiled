@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/kwai/video/player/AbstractNativeMediaPlayer$OnMediaCodecSelectListener;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/kwai/video/player/AbstractNativeMediaPlayer;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "OnMediaCodecSelectListener"
+.end annotation
+
+
+# virtual methods
+.method public abstract onMediaCodecSelect(Lcom/kwai/video/player/IMediaPlayer;Ljava/lang/String;II)Ljava/lang/String;
+.end method

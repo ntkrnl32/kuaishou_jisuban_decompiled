@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1200ca" parent="@style/APKTOOL_DUPLICATE_style_0x7f1200c8">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:background">@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701de</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:navigationBarColor">@color/APKTOOL_DUPLICATE_color_0x7f050022</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1200db" parent="@style/APKTOOL_DUPLICATE_style_0x7f120131">
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1200dc" parent="@style/APKTOOL_DUPLICATE_style_0x7f120131">
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1200f2" parent="@style/APKTOOL_DUPLICATE_style_0x7f120131">
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1201a3" parent="@style/APKTOOL_DUPLICATE_style_0x7f1201a6">
+        <item name="android:windowAnimationStyle">@style/APKTOOL_DUPLICATE_style_0x7f1201a2</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1201a4" parent="@style/APKTOOL_DUPLICATE_style_0x7f1201a7">
+        <item name="android:windowAnimationStyle">@style/APKTOOL_DUPLICATE_style_0x7f1201a1</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

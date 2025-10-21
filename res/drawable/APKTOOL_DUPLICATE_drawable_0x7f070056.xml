@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="0.5dip" android:color="@color/APKTOOL_DUPLICATE_color_0x7f050117" />
+    <size android:height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006c" android:width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006c" />
+</shape>

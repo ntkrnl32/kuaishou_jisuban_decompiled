@@ -1,0 +1,124 @@
+.class public final Lcke/t0;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic b:Lcke/q0;
+
+
+# direct methods
+.method public constructor <init>(Lcke/q0;)V
+    .locals 0
+
+    iput-object p1, p0, Lcke/t0;->b:Lcke/q0;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 10
+
+    .line 786432
+    const-class v0, Lcke/t0;
+
+    .line 786433
+    .line 786434
+    const-string v1, "1"
+
+    .line 786435
+    .line 786436
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoid(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 786437
+    .line 786438
+    .line 786439
+    move-result v0
+
+    .line 786440
+    if-eqz v0, :cond_0
+
+    .line 786441
+    .line 786442
+    return-void
+
+    .line 786443
+    :cond_0
+    sget-object v1, Lyse/q;->a:Lyse/q;
+
+    .line 786444
+    .line 786445
+    iget-object v0, p0, Lcke/t0;->b:Lcke/q0;
+
+    .line 786446
+    .line 786447
+    iget-object v0, v0, Lcke/q0;->A:Lcom/yxcorp/gifshow/entity/QPhoto;
+
+    .line 786448
+    .line 786449
+    invoke-static {v0}, Lkotlin/jvm/internal/a;->m(Ljava/lang/Object;)V
+
+    .line 786450
+    .line 786451
+    .line 786452
+    invoke-virtual {v0}, Lcom/yxcorp/gifshow/entity/QPhoto;->getPhotoId()Ljava/lang/String;
+
+    .line 786453
+    .line 786454
+    .line 786455
+    move-result-object v2
+
+    .line 786456
+    iget-object v0, p0, Lcke/t0;->b:Lcke/q0;
+
+    .line 786457
+    .line 786458
+    iget v3, v0, Lcke/q0;->K:I
+
+    .line 786459
+    .line 786460
+    iget-object v0, v0, Lcke/q0;->A:Lcom/yxcorp/gifshow/entity/QPhoto;
+
+    .line 786461
+    .line 786462
+    invoke-static {v0}, Lkotlin/jvm/internal/a;->m(Ljava/lang/Object;)V
+
+    .line 786463
+    .line 786464
+    .line 786465
+    invoke-virtual {v0}, Lcom/yxcorp/gifshow/entity/QPhoto;->getPlcEntryStyleInfo()Lcom/kuaishou/android/model/mix/PlcEntryStyleInfo;
+
+    .line 786466
+    .line 786467
+    .line 786468
+    move-result-object v4
+
+    .line 786469
+    const/4 v5, 0x4
+
+    .line 786470
+    const-wide/16 v6, 0x0
+
+    .line 786471
+    .line 786472
+    const/16 v8, 0x10
+
+    .line 786473
+    .line 786474
+    const/4 v9, 0x0
+
+    .line 786475
+    invoke-static/range {v1 .. v9}, Lyse/q;->c(Lyse/q;Ljava/lang/String;ILcom/kuaishou/android/model/mix/PlcEntryStyleInfo;IJILjava/lang/Object;)V
+
+    .line 786476
+    .line 786477
+    .line 786478
+    return-void
+.end method

@@ -1,0 +1,117 @@
+.class public final Ll9d/a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lmpc/f;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lmpc/f;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Ll9d/c;
+
+
+# direct methods
+.method public constructor <init>(Ll9d/c;)V
+    .locals 0
+
+    iput-object p1, p0, Ll9d/a;->a:Ll9d/c;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public apply(Ljava/lang/Object;)V
+    .locals 2
+
+    .line 22282240
+    check-cast p1, Lcom/kuaishou/client/log/content/packages/nano/ClientContent$ContentPackage;
+
+    .line 22282241
+    .line 22282242
+    const-class v0, Ll9d/a;
+
+    .line 22282243
+    .line 22282244
+    const-string v1, "1"
+
+    .line 22282245
+    .line 22282246
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 22282247
+    .line 22282248
+    .line 22282249
+    move-result v0
+
+    .line 22282250
+    if-eqz v0, :cond_0
+
+    .line 22282251
+    .line 22282252
+    goto :goto_0
+
+    .line 22282253
+    :cond_0
+    iget-object v0, p0, Ll9d/a;->a:Ll9d/c;
+
+    .line 22282254
+    .line 22282255
+    iget-object v0, v0, Ll9d/c;->x:Lcom/yxcorp/gifshow/entity/QPhoto;
+
+    .line 22282256
+    .line 22282257
+    if-nez v0, :cond_1
+
+    .line 22282258
+    .line 22282259
+    const-string v0, "mPhoto"
+
+    .line 22282260
+    .line 22282261
+    invoke-static {v0}, Lkotlin/jvm/internal/a;->S(Ljava/lang/String;)V
+
+    .line 22282262
+    .line 22282263
+    .line 22282264
+    const/4 v0, 0x0
+
+    .line 22282265
+    :cond_1
+    invoke-virtual {v0}, Lcom/yxcorp/gifshow/entity/QPhoto;->getEntity()Lcom/kwai/framework/model/feed/BaseFeed;
+
+    .line 22282266
+    .line 22282267
+    .line 22282268
+    move-result-object v0
+
+    .line 22282269
+    invoke-static {v0}, Luy/u4;->f(Lcom/kwai/framework/model/feed/BaseFeed;)Lcom/kuaishou/client/log/content/packages/nano/ClientContent$PhotoPackage;
+
+    .line 22282270
+    .line 22282271
+    .line 22282272
+    move-result-object v0
+
+    .line 22282273
+    iput-object v0, p1, Lcom/kuaishou/client/log/content/packages/nano/ClientContent$ContentPackage;->photoPackage:Lcom/kuaishou/client/log/content/packages/nano/ClientContent$PhotoPackage;
+
+    .line 22282274
+    .line 22282275
+    :goto_0
+    return-void
+.end method

@@ -1,0 +1,102 @@
+.class public final Lgkb/x;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# instance fields
+.field public a:Lqfk/a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lqfk/a<",
+            "+",
+            "Lgkb/y;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final b:Lgkb/e0;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    .line 327680
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 327681
+    .line 327682
+    .line 327683
+    const-class v0, Lgkb/x;
+
+    .line 327684
+    .line 327685
+    const-string v1, "1"
+
+    .line 327686
+    .line 327687
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoid(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 327688
+    .line 327689
+    .line 327690
+    move-result v0
+
+    .line 327691
+    if-eqz v0, :cond_0
+
+    .line 327692
+    .line 327693
+    return-void
+
+    .line 327694
+    :cond_0
+    new-instance v0, Lgkb/e0;
+
+    .line 327695
+    .line 327696
+    invoke-direct {v0}, Lgkb/e0;-><init>()V
+
+    .line 327697
+    .line 327698
+    .line 327699
+    iput-object v0, p0, Lgkb/x;->b:Lgkb/e0;
+
+    .line 327700
+    .line 327701
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Lgkb/e0;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lgkb/x;->b:Lgkb/e0;
+
+    .line 1
+    .line 2
+    return-object v0
+.end method
+
+.method public final b(Lqfk/a;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lqfk/a<",
+            "+",
+            "Lgkb/y;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 16842752
+    iput-object p1, p0, Lgkb/x;->a:Lqfk/a;
+
+    .line 16842753
+    .line 16842754
+    return-void
+.end method

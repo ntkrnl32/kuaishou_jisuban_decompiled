@@ -1,0 +1,69 @@
+.class public final Ll2/b;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# static fields
+.field public static final a:I = 0x80
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
+
+.field public static final b:I = 0x100
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
+
+.field public static final c:I = 0x200
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
+
+.field public static final d:I = 0x400
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
+
+.field public static final e:I = 0x800
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
+
+.field public static final f:I = 0x1000
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
+
+.field public static final g:I = 0x2000
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static a(Landroid/view/accessibility/AccessibilityEvent;)I
+    .locals 0
+
+    .line 17170432
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityEvent;->getContentChangeTypes()I
+
+    .line 17170433
+    .line 17170434
+    .line 17170435
+    move-result p0
+
+    .line 17170436
+    return p0
+.end method
+
+.method public static b(Landroid/view/accessibility/AccessibilityEvent;I)V
+    .locals 0
+
+    .line 34340864
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityEvent;->setContentChangeTypes(I)V
+
+    .line 34340865
+    .line 34340866
+    .line 34340867
+    return-void
+.end method

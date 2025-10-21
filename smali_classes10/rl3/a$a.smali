@@ -1,0 +1,81 @@
+.class public Lrl3/a$a;
+.super Landroid/os/Handler;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lrl3/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lrl3/a;
+
+
+# direct methods
+.method public constructor <init>(Lrl3/a;Landroid/os/Looper;)V
+    .locals 0
+
+    .line 34013184
+    iput-object p1, p0, Lrl3/a$a;->a:Lrl3/a;
+
+    .line 34013185
+    .line 34013186
+    invoke-direct {p0, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 34013187
+    .line 34013188
+    .line 34013189
+    return-void
+.end method
+
+
+# virtual methods
+.method public handleMessage(Landroid/os/Message;)V
+    .locals 2
+
+    .line 16908288
+    const-class v0, Lrl3/a$a;
+
+    .line 16908289
+    .line 16908290
+    const-string v1, "1"
+
+    .line 16908291
+    .line 16908292
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 16908293
+    .line 16908294
+    .line 16908295
+    move-result v0
+
+    .line 16908296
+    if-eqz v0, :cond_0
+
+    .line 16908297
+    .line 16908298
+    return-void
+
+    .line 16908299
+    :cond_0
+    iget-object v0, p0, Lrl3/a$a;->a:Lrl3/a;
+
+    .line 16908300
+    .line 16908301
+    const/4 v1, 0x0
+
+    .line 16908302
+    invoke-virtual {v0, p1, v1}, Lrl3/a;->i(Landroid/os/Message;Z)V
+
+    .line 16908303
+    .line 16908304
+    .line 16908305
+    return-void
+.end method

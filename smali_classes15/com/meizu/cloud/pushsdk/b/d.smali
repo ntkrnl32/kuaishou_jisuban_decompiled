@@ -1,0 +1,258 @@
+.class public Lcom/meizu/cloud/pushsdk/b/d;
+.super Lcom/meizu/cloud/pushsdk/b/a;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/meizu/cloud/pushsdk/b/a<",
+        "Lcom/meizu/cloud/pushsdk/platform/message/SubAliasStatus;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public c:Ljava/lang/String;
+
+.field public d:I
+
+.field public e:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/meizu/cloud/pushsdk/b/a;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic a()Lcom/meizu/cloud/pushsdk/platform/message/BasicStatus;
+    .locals 1
+
+    invoke-virtual {p0}, Lcom/meizu/cloud/pushsdk/b/d;->d()Lcom/meizu/cloud/pushsdk/platform/message/SubAliasStatus;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic a(Lcom/meizu/cloud/pushsdk/platform/message/BasicStatus;)Ljava/lang/String;
+    .locals 0
+
+    check-cast p1, Lcom/meizu/cloud/pushsdk/platform/message/SubAliasStatus;
+
+    invoke-virtual {p0, p1}, Lcom/meizu/cloud/pushsdk/b/d;->a(Lcom/meizu/cloud/pushsdk/platform/message/SubAliasStatus;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public a(Lcom/meizu/cloud/pushsdk/platform/message/SubAliasStatus;)Ljava/lang/String;
+    .locals 0
+
+    invoke-static {p1}, Lcom/meizu/cloud/pushsdk/platform/message/SubAliasStatus;->subAliasStatusToString(Lcom/meizu/cloud/pushsdk/platform/message/SubAliasStatus;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public a(I)V
+    .locals 0
+
+    iput p1, p0, Lcom/meizu/cloud/pushsdk/b/d;->d:I
+
+    return-void
+.end method
+
+.method public b()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "sub_alias_status"
+
+    return-object v0
+.end method
+
+.method public b(Landroid/content/Context;)[Landroid/content/Intent;
+    .locals 3
+
+    new-instance v0, Landroid/content/Intent;
+
+    invoke-direct {v0}, Landroid/content/Intent;-><init>()V
+
+    iget-object v1, p0, Lcom/meizu/cloud/pushsdk/b/a;->a:Ljava/lang/String;
+
+    const-string v2, "app_id"
+
+    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    iget-object v1, p0, Lcom/meizu/cloud/pushsdk/b/a;->b:Ljava/lang/String;
+
+    const-string v2, "app_key"
+
+    invoke-virtual {v0, v2, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v1, "strategy_package_name"
+
+    invoke-virtual {v0, v1, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    iget-object p1, p0, Lcom/meizu/cloud/pushsdk/b/d;->c:Ljava/lang/String;
+
+    const-string v1, "push_id"
+
+    invoke-virtual {v0, v1, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    const-string p1, "strategy_type"
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, p1, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
+
+    iget p1, p0, Lcom/meizu/cloud/pushsdk/b/d;->d:I
+
+    const-string v1, "strategy_child_type"
+
+    invoke-virtual {v0, v1, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
+
+    iget-object p1, p0, Lcom/meizu/cloud/pushsdk/b/d;->e:Ljava/lang/String;
+
+    const-string v1, "strategy_params"
+
+    invoke-virtual {v0, v1, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    const/4 p1, 0x1
+
+    new-array p1, p1, [Landroid/content/Intent;
+
+    const/4 v1, 0x0
+
+    aput-object v0, p1, v1
+
+    return-object p1
+.end method
+
+.method public c(Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/meizu/cloud/pushsdk/b/d;->e:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public c()Z
+    .locals 1
+
+    iget-object v0, p0, Lcom/meizu/cloud/pushsdk/b/a;->a:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, Lcom/meizu/cloud/pushsdk/b/a;->b:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, Lcom/meizu/cloud/pushsdk/b/d;->c:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    return v0
+.end method
+
+.method public d()Lcom/meizu/cloud/pushsdk/platform/message/SubAliasStatus;
+    .locals 2
+
+    new-instance v0, Lcom/meizu/cloud/pushsdk/platform/message/SubAliasStatus;
+
+    invoke-direct {v0}, Lcom/meizu/cloud/pushsdk/platform/message/SubAliasStatus;-><init>()V
+
+    iget-object v1, p0, Lcom/meizu/cloud/pushsdk/b/a;->a:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Lcom/meizu/cloud/pushsdk/platform/message/BasicStatus;->setAppId(Ljava/lang/String;)V
+
+    const-string v1, "20001"
+
+    invoke-virtual {v0, v1}, Lcom/meizu/cloud/pushsdk/platform/message/BasicStatus;->setCode(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lcom/meizu/cloud/pushsdk/b/a;->a:Ljava/lang/String;
+
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    const-string v1, "appId is empty"
+
+    :goto_0
+    invoke-virtual {v0, v1}, Lcom/meizu/cloud/pushsdk/platform/message/BasicStatus;->setMessage(Ljava/lang/String;)V
+
+    goto :goto_1
+
+    :cond_0
+    iget-object v1, p0, Lcom/meizu/cloud/pushsdk/b/a;->b:Ljava/lang/String;
+
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    const-string v1, "appKey is empty"
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v1, p0, Lcom/meizu/cloud/pushsdk/b/d;->c:Ljava/lang/String;
+
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    const-string v1, "pushId is empty"
+
+    goto :goto_0
+
+    :cond_2
+    :goto_1
+    return-object v0
+.end method
+
+.method public d(Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/meizu/cloud/pushsdk/b/d;->c:Ljava/lang/String;
+
+    return-void
+.end method

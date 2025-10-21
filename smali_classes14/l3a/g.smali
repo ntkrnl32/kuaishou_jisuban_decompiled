@@ -1,0 +1,212 @@
+.class public final Ll3a/g;
+.super Lx2a/e;
+.source "kSourceFile"
+
+
+# instance fields
+.field public final a:J
+
+.field public final b:J
+
+
+# direct methods
+.method public constructor <init>(JJ)V
+    .locals 7
+
+    .line 33882112
+    invoke-direct {p0}, Lx2a/e;-><init>()V
+
+    .line 33882113
+    .line 33882114
+    .line 33882115
+    const-class v0, Ll3a/g;
+
+    .line 33882116
+    .line 33882117
+    const-string v1, "1"
+
+    .line 33882118
+    .line 33882119
+    move-object v2, p0
+
+    .line 33882120
+    move-wide v3, p1
+
+    .line 33882121
+    move-wide v5, p3
+
+    .line 33882122
+    invoke-static/range {v0 .. v6}, Lcom/kwai/robust/PatchProxy;->applyVoidLongLong(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Object;JJ)Z
+
+    .line 33882123
+    .line 33882124
+    .line 33882125
+    move-result v0
+
+    .line 33882126
+    if-eqz v0, :cond_0
+
+    .line 33882127
+    .line 33882128
+    return-void
+
+    .line 33882129
+    :cond_0
+    iput-wide p1, p0, Ll3a/g;->a:J
+
+    .line 33882130
+    .line 33882131
+    iput-wide p3, p0, Ll3a/g;->b:J
+
+    .line 33882132
+    .line 33882133
+    return-void
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 7
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Ll3a/g;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, Ll3a/g;
+
+    iget-wide v3, p0, Ll3a/g;->a:J
+
+    iget-wide v5, p1, Ll3a/g;->a:J
+
+    cmp-long v1, v3, v5
+
+    if-eqz v1, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-wide v3, p0, Ll3a/g;->b:J
+
+    iget-wide v5, p1, Ll3a/g;->b:J
+
+    cmp-long p1, v3, v5
+
+    if-eqz p1, :cond_3
+
+    return v2
+
+    :cond_3
+    return v0
+.end method
+
+.method public hashCode()I
+    .locals 7
+
+    const-class v0, Ll3a/g;
+
+    const-string v1, "5"
+
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    if-eq v0, v1, :cond_0
+
+    check-cast v0, Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result v0
+
+    return v0
+
+    :cond_0
+    iget-wide v0, p0, Ll3a/g;->a:J
+
+    const/16 v2, 0x20
+
+    ushr-long v3, v0, v2
+
+    xor-long/2addr v0, v3
+
+    long-to-int v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-wide v3, p0, Ll3a/g;->b:J
+
+    ushr-long v5, v3, v2
+
+    xor-long v2, v3, v5
+
+    long-to-int v0, v2
+
+    add-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 3
+
+    const-class v0, Ll3a/g;
+
+    const-string v1, "4"
+
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    if-eq v0, v1, :cond_0
+
+    check-cast v0, Ljava/lang/String;
+
+    return-object v0
+
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "SlideLongImageIndexChangeEvent(index="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, Ll3a/g;->a:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ", count="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, Ll3a/g;->b:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x29
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

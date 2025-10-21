@@ -1,0 +1,70 @@
+.class public final Lio/reactivex/internal/operators/observable/j1;
+.super Lio/reactivex/internal/operators/observable/a;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lio/reactivex/internal/operators/observable/a<",
+        "TT;TT;>;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Lio/reactivex/Observable;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lio/reactivex/Observable<",
+            "TT;>;)V"
+        }
+    .end annotation
+
+    .line 17039360
+    invoke-direct {p0, p1}, Lio/reactivex/internal/operators/observable/a;-><init>(Leek/v;)V
+
+    .line 17039361
+    .line 17039362
+    .line 17039363
+    return-void
+.end method
+
+
+# virtual methods
+.method public subscribeActual(Leek/x;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Leek/x<",
+            "-TT;>;)V"
+        }
+    .end annotation
+
+    .line 17039360
+    iget-object v0, p0, Lio/reactivex/internal/operators/observable/a;->b:Leek/v;
+
+    .line 17039361
+    .line 17039362
+    new-instance v1, Ljek/g;
+
+    .line 17039363
+    .line 17039364
+    invoke-direct {v1, p1}, Ljek/g;-><init>(Leek/x;)V
+
+    .line 17039365
+    .line 17039366
+    .line 17039367
+    invoke-interface {v0, v1}, Leek/v;->subscribe(Leek/x;)V
+
+    .line 17039368
+    .line 17039369
+    .line 17039370
+    return-void
+.end method

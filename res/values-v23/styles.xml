@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f12001d" parent="@android:style/TextAppearance.Material.Widget.ActionBar.Menu" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f12002c" parent="@style/APKTOOL_DUPLICATE_style_0x7f12003e" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f12002e" parent="@style/APKTOOL_DUPLICATE_style_0x7f12003f" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f120052" parent="@android:style/Widget.Material.ActionButton.Overflow" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f120058" parent="@android:style/Widget.Material.Button.Borderless.Colored" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f120063" parent="@android:style/Widget.Material.EditText">
+        <item name="android:breakStrategy">simple</item>
+        <item name="android:hyphenationFrequency">none</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f120074" parent="@android:style/Widget.Material.RatingBar.Indicator" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f120075" parent="@android:style/Widget.Material.RatingBar.Small" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f12007a" parent="@android:style/Widget.Material.TextView">
+        <item name="android:breakStrategy">high_quality</item>
+        <item name="android:hyphenationFrequency">none</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1200bb" parent="@style/APKTOOL_DUPLICATE_style_0x7f120092">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowTranslucentStatus">true</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1200c8" parent="@style/APKTOOL_DUPLICATE_style_0x7f1200c5">
+        <item name="android:windowBackground">@color/APKTOOL_DUPLICATE_color_0x7f050154</item>
+        <item name="android:background">@null</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowClipToOutline">false</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1200ca" parent="@style/APKTOOL_DUPLICATE_style_0x7f1200c8">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:background">@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701de</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:navigationBarColor">@color/APKTOOL_DUPLICATE_color_0x7f050022</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f1200cc" parent="@style/APKTOOL_DUPLICATE_style_0x7f1200c5">
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:windowClipToOutline">false</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f03009d">@android:color/transparent</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f12003e" parent="@style/APKTOOL_DUPLICATE_style_0x7f12003c">
+        <item name="APKTOOL_DUPLICATE_attr_0x7f030083">?android:actionBarItemBackground</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f03008f">?android:actionMenuTextAppearance</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f030090">?android:actionMenuTextColor</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f03009b">?android:actionOverflowButtonStyle</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0300d4">@drawable/APKTOOL_DUPLICATE_drawable_0x7f07000f</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f03011f">?android:ratingBarStyleIndicator</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f030120">?android:ratingBarStyleSmall</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f12003f" parent="@style/APKTOOL_DUPLICATE_style_0x7f12003d">
+        <item name="APKTOOL_DUPLICATE_attr_0x7f030083">?android:actionBarItemBackground</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f03008f">?android:actionMenuTextAppearance</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f030090">?android:actionMenuTextColor</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f03009b">?android:actionOverflowButtonStyle</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0300d4">@drawable/APKTOOL_DUPLICATE_drawable_0x7f07000f</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f03011f">?android:ratingBarStyleIndicator</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f030120">?android:ratingBarStyleSmall</item>
+    </style>
+</resources>

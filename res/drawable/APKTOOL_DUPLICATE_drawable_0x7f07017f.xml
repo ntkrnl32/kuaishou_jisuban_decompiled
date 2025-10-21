@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/background">
+        <shape>
+            <solid android:color="@color/APKTOOL_DUPLICATE_color_0x7f0501c0" />
+            <corners android:radius="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600a2" />
+        </shape>
+    </item>
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/secondaryProgress">
+        <scale android:scaleWidth="100%">
+            <shape
+              xmlns:android="http://schemas.android.com/apk/res/android">
+                <gradient android:startColor="@color/APKTOOL_DUPLICATE_color_0x7f0501b1" android:endColor="@color/APKTOOL_DUPLICATE_color_0x7f05014c" android:angle="180.0" android:type="linear" android:centerColor="@color/APKTOOL_DUPLICATE_color_0x7f0501a8" />
+                <corners android:radius="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600a2" />
+            </shape>
+        </scale>
+    </item>
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/progress">
+        <scale android:scaleWidth="100%">
+            <shape
+              xmlns:android="http://schemas.android.com/apk/res/android">
+                <gradient android:startColor="@color/APKTOOL_DUPLICATE_color_0x7f0501b1" android:endColor="@color/APKTOOL_DUPLICATE_color_0x7f05014c" android:angle="180.0" android:type="linear" android:centerColor="@color/APKTOOL_DUPLICATE_color_0x7f0501a8" />
+                <corners android:radius="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600a2" />
+            </shape>
+        </scale>
+    </item>
+</layer-list>

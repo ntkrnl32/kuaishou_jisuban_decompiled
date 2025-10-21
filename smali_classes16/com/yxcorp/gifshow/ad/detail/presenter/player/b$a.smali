@@ -1,0 +1,90 @@
+.class public Lcom/yxcorp/gifshow/ad/detail/presenter/player/b$a;
+.super Lpf/a;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yxcorp/gifshow/ad/detail/presenter/player/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Lcom/yxcorp/gifshow/ad/detail/presenter/player/b;
+
+
+# direct methods
+.method public constructor <init>(Lcom/yxcorp/gifshow/ad/detail/presenter/player/b;)V
+    .locals 0
+
+    .line 22020096
+    iput-object p1, p0, Lcom/yxcorp/gifshow/ad/detail/presenter/player/b$a;->b:Lcom/yxcorp/gifshow/ad/detail/presenter/player/b;
+
+    .line 22020097
+    .line 22020098
+    invoke-direct {p0}, Lpf/a;-><init>()V
+
+    .line 22020099
+    .line 22020100
+    .line 22020101
+    return-void
+.end method
+
+
+# virtual methods
+.method public onFinalImageSet(Ljava/lang/String;Ljava/lang/Object;Landroid/graphics/drawable/Animatable;)V
+    .locals 6
+
+    .line 50659328
+    const-class v4, Lcom/yxcorp/gifshow/ad/detail/presenter/player/b$a;
+
+    .line 50659329
+    .line 50659330
+    const-string v5, "1"
+
+    .line 50659331
+    .line 50659332
+    move-object v0, p1
+
+    .line 50659333
+    move-object v1, p2
+
+    .line 50659334
+    move-object v2, p3
+
+    .line 50659335
+    move-object v3, p0
+
+    .line 50659336
+    invoke-static/range {v0 .. v5}, Lcom/kwai/robust/PatchProxy;->applyVoidThreeRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 50659337
+    .line 50659338
+    .line 50659339
+    move-result p1
+
+    .line 50659340
+    if-eqz p1, :cond_0
+
+    .line 50659341
+    .line 50659342
+    return-void
+
+    .line 50659343
+    :cond_0
+    iget-object p1, p0, Lcom/yxcorp/gifshow/ad/detail/presenter/player/b$a;->b:Lcom/yxcorp/gifshow/ad/detail/presenter/player/b;
+
+    .line 50659344
+    .line 50659345
+    invoke-virtual {p1}, Lcom/yxcorp/gifshow/ad/detail/presenter/player/b;->Ne()V
+
+    .line 50659346
+    .line 50659347
+    .line 50659348
+    return-void
+.end method

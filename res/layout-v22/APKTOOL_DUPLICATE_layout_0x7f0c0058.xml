@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/root" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600e8" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600e8" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/encourage_new_bg_im" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07017e" n1:scaleType="fitCenter" />
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060077">
+        <ImageView n1:id="@id/widget_operation_icon" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060079" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060071" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:scaleType="centerCrop" n1:minHeight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006d" />
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0501b7" n1:gravity="center" n1:id="@id/widget_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:layout_marginTop="-2.0dip" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:lines="1" />
+        <LinearLayout n1:orientation="horizontal" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070180" n1:paddingLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:paddingRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:paddingHorizontal="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050">
+            <ImageView n1:layout_gravity="center" n1:id="@id/widget_reward_1" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007f" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007f" n1:scaleType="centerInside" />
+            <LinearLayout n1:layout_gravity="center" n1:orientation="vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06008a" n1:layout_weight="1.0">
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050022" n1:ellipsize="end" n1:gravity="center" n1:id="@id/widget_subtitle" n1:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:lines="1" n1:textFontWeight="600" />
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f05005d" n1:ellipsize="end" n1:gravity="center" n1:id="@id/widget_btn" n1:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060066" n1:paddingBottom="2.0dip" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxWidth="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060086" n1:minWidth="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007c" n1:maxLines="1" n1:textFontWeight="650" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

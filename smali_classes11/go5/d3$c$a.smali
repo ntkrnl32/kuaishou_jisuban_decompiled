@@ -1,0 +1,193 @@
+.class public final Lgo5/d3$c$a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lgo5/d3$c;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+
+# static fields
+.field public static final synthetic a:Lgo5/d3$c$a;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lgo5/d3$c$a;
+
+    invoke-direct {v0}, Lgo5/d3$c$a;-><init>()V
+
+    sput-object v0, Lgo5/d3$c$a;->a:Lgo5/d3$c$a;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    return-void
+.end method
+
+
+# virtual methods
+.method public final serializer()Lmhk/g;
+    .locals 8
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lmhk/g<",
+            "Lgo5/d3$c;",
+            ">;"
+        }
+    .end annotation
+
+    .line 0
+    const-class v0, Lgo5/d3$c$a;
+
+    .line 1
+    .line 2
+    const-string v1, "1"
+
+    .line 3
+    .line 4
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v0
+
+    .line 8
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 9
+    .line 10
+    if-eq v0, v1, :cond_0
+
+    .line 11
+    .line 12
+    check-cast v0, Lmhk/g;
+
+    .line 13
+    .line 14
+    return-object v0
+
+    .line 15
+    :cond_0
+    new-instance v0, Lkotlinx/serialization/SealedClassSerializer;
+
+    .line 16
+    .line 17
+    const-class v1, Lgo5/d3$c;
+
+    .line 18
+    .line 19
+    invoke-static {v1}, Lrfk/m0;->d(Ljava/lang/Class;)Lbgk/d;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v3
+
+    .line 23
+    const/4 v1, 0x2
+
+    .line 24
+    new-array v4, v1, [Lbgk/d;
+
+    .line 25
+    .line 26
+    const-class v2, Lgo5/d3$c$b;
+
+    .line 27
+    .line 28
+    invoke-static {v2}, Lrfk/m0;->d(Ljava/lang/Class;)Lbgk/d;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v2
+
+    .line 32
+    const/4 v5, 0x0
+
+    .line 33
+    aput-object v2, v4, v5
+
+    .line 34
+    .line 35
+    const-class v2, Lgo5/d3$c$c;
+
+    .line 36
+    .line 37
+    invoke-static {v2}, Lrfk/m0;->d(Ljava/lang/Class;)Lbgk/d;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v2
+
+    .line 41
+    const/4 v6, 0x1
+
+    .line 42
+    aput-object v2, v4, v6
+
+    .line 43
+    .line 44
+    new-array v7, v1, [Lmhk/g;
+
+    .line 45
+    .line 46
+    sget-object v1, Lgo5/d3$c$b$a;->a:Lgo5/d3$c$b$a;
+
+    .line 47
+    .line 48
+    aput-object v1, v7, v5
+
+    .line 49
+    .line 50
+    sget-object v1, Lgo5/d3$c$c$a;->a:Lgo5/d3$c$c$a;
+
+    .line 51
+    .line 52
+    aput-object v1, v7, v6
+
+    .line 53
+    .line 54
+    new-array v6, v5, [Ljava/lang/annotation/Annotation;
+
+    .line 55
+    .line 56
+    const-string v2, "com.kuaishou.livestream.message.UserAtCommentSegment.Segment"
+
+    .line 57
+    .line 58
+    move-object v1, v0
+
+    .line 59
+    move-object v5, v7
+
+    .line 60
+    invoke-direct/range {v1 .. v6}, Lkotlinx/serialization/SealedClassSerializer;-><init>(Ljava/lang/String;Lbgk/d;[Lbgk/d;[Lmhk/g;[Ljava/lang/annotation/Annotation;)V
+
+    .line 61
+    .line 62
+    .line 63
+    return-object v0
+.end method

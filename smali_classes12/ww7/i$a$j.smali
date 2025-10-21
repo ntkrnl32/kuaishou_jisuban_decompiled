@@ -1,0 +1,39 @@
+.class public final Lww7/i$a$j;
+.super Lww7/i$a;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lww7/i$a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "j"
+.end annotation
+
+
+# instance fields
+.field public final a:I
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .locals 1
+
+    .line 17104896
+    const/4 v0, 0x0
+
+    .line 17104897
+    invoke-direct {p0, v0}, Lww7/i$a;-><init>(Lrfk/u;)V
+
+    .line 17104898
+    .line 17104899
+    .line 17104900
+    iput p1, p0, Lww7/i$a$j;->a:I
+
+    .line 17104901
+    .line 17104902
+    return-void
+.end method

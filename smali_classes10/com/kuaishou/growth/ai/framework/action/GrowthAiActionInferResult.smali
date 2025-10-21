@@ -1,0 +1,507 @@
+.class public final Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult$a;
+    }
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult$a;
+
+.field public static final DEFAULT:Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+.field public static final serialVersionUID:J
+
+
+# instance fields
+.field public abParams:Ljava/lang/String;
+    .annotation build Lpfk/e;
+    .end annotation
+
+    .annotation runtime Lxs/c;
+        value = "abParams"
+    .end annotation
+.end field
+
+.field public actionEvent:Lcom/yxcorp/gifshow/growth/event/GrowthAiActionEvent;
+    .annotation build Lpfk/e;
+    .end annotation
+
+    .annotation runtime Lxs/c;
+        value = "actionEvent"
+    .end annotation
+.end field
+
+.field public inferMd5:Ljava/lang/String;
+    .annotation build Lpfk/e;
+    .end annotation
+
+    .annotation runtime Lxs/c;
+        value = "inferMd5"
+    .end annotation
+.end field
+
+.field public inferResultMap:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lpfk/e;
+    .end annotation
+
+    .annotation runtime Lxs/c;
+        value = "inferResultMap"
+    .end annotation
+.end field
+
+.field public inferTimestamp:J
+    .annotation build Lpfk/e;
+    .end annotation
+
+    .annotation runtime Lxs/c;
+        value = "inferTimestamp"
+    .end annotation
+.end field
+
+.field public modelId:Ljava/lang/String;
+    .annotation build Lpfk/e;
+    .end annotation
+
+    .annotation runtime Lxs/c;
+        value = "modelId"
+    .end annotation
+.end field
+
+.field public trigger:Ljava/lang/String;
+    .annotation build Lpfk/e;
+    .end annotation
+
+    .annotation runtime Lxs/c;
+        value = "trigger"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    .line 262144
+    new-instance v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult$a;
+
+    .line 262145
+    .line 262146
+    const/4 v1, 0x0
+
+    .line 262147
+    invoke-direct {v0, v1}, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult$a;-><init>(Lrfk/u;)V
+
+    .line 262148
+    .line 262149
+    .line 262150
+    sput-object v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->Companion:Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult$a;
+
+    .line 262151
+    .line 262152
+    new-instance v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    .line 262153
+    .line 262154
+    invoke-direct {v0}, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;-><init>()V
+
+    .line 262155
+    .line 262156
+    .line 262157
+    sput-object v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->DEFAULT:Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    .line 262158
+    .line 262159
+    const-wide/32 v0, -0x48862eea
+
+    .line 262160
+    .line 262161
+    .line 262162
+    sput-wide v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->serialVersionUID:J
+
+    .line 262163
+    .line 262164
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 2
+
+    .line 262144
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 262145
+    .line 262146
+    .line 262147
+    const-class v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    .line 262148
+    .line 262149
+    const-string v1, "1"
+
+    .line 262150
+    .line 262151
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoid(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 262152
+    .line 262153
+    .line 262154
+    move-result v0
+
+    .line 262155
+    if-eqz v0, :cond_0
+
+    .line 262156
+    .line 262157
+    return-void
+
+    .line 262158
+    :cond_0
+    const-string v0, ""
+
+    .line 262159
+    .line 262160
+    iput-object v0, p0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->trigger:Ljava/lang/String;
+
+    .line 262161
+    .line 262162
+    iput-object v0, p0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->modelId:Ljava/lang/String;
+
+    .line 262163
+    .line 262164
+    iput-object v0, p0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->abParams:Ljava/lang/String;
+
+    .line 262165
+    .line 262166
+    iput-object v0, p0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->inferMd5:Ljava/lang/String;
+
+    .line 262167
+    .line 262168
+    const-wide/16 v0, -0x1
+
+    .line 262169
+    .line 262170
+    iput-wide v0, p0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->inferTimestamp:J
+
+    .line 262171
+    .line 262172
+    return-void
+.end method
+
+.method public static final fromInferAction(Ljava/lang/String;Lcom/yxcorp/gifshow/growth/event/GrowthAiActionEvent;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JLjava/util/Map;)Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+    .locals 11
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Lcom/yxcorp/gifshow/growth/event/GrowthAiActionEvent;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "J",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;)",
+            "Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;"
+        }
+    .end annotation
+
+    .annotation runtime Lpfk/l;
+    .end annotation
+
+    const-class v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    invoke-static {v0}, Lcom/kwai/robust/PatchProxy;->isSupport(Ljava/lang/Class;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x7
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const/4 v1, 0x0
+
+    aput-object p0, v0, v1
+
+    const/4 v1, 0x1
+
+    aput-object p1, v0, v1
+
+    const/4 v1, 0x2
+
+    aput-object p2, v0, v1
+
+    const/4 v1, 0x3
+
+    aput-object p3, v0, v1
+
+    const/4 v1, 0x4
+
+    aput-object p4, v0, v1
+
+    const/4 v1, 0x5
+
+    invoke-static/range {p5 .. p6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v2
+
+    aput-object v2, v0, v1
+
+    const/4 v1, 0x6
+
+    aput-object p7, v0, v1
+
+    const/4 v1, 0x0
+
+    const-class v2, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    const-string v3, "3"
+
+    invoke-static {v0, v1, v2, v3}, Lcom/kwai/robust/PatchProxy;->apply([Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    if-eq v0, v1, :cond_0
+
+    check-cast v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    return-object v0
+
+    :cond_0
+    sget-object v2, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->Companion:Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult$a;
+
+    move-object v3, p0
+
+    move-object v4, p1
+
+    move-object v5, p2
+
+    move-object v6, p3
+
+    move-object v7, p4
+
+    move-wide/from16 v8, p5
+
+    move-object/from16 v10, p7
+
+    invoke-virtual/range {v2 .. v10}, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult$a;->a(Ljava/lang/String;Lcom/yxcorp/gifshow/growth/event/GrowthAiActionEvent;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JLjava/util/Map;)Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static final getDEFAULT()Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+    .locals 3
+
+    .line 262144
+    const-class v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    .line 262145
+    .line 262146
+    const/4 v1, 0x0
+
+    .line 262147
+    const-string v2, "4"
+
+    .line 262148
+    .line 262149
+    invoke-static {v1, v0, v2}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 262150
+    .line 262151
+    .line 262152
+    move-result-object v0
+
+    .line 262153
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 262154
+    .line 262155
+    if-eq v0, v1, :cond_0
+
+    .line 262156
+    .line 262157
+    check-cast v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    .line 262158
+    .line 262159
+    return-object v0
+
+    .line 262160
+    :cond_0
+    sget-object v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->Companion:Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult$a;
+
+    .line 262161
+    .line 262162
+    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 262163
+    .line 262164
+    .line 262165
+    sget-object v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->DEFAULT:Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    .line 262166
+    .line 262167
+    return-object v0
+.end method
+
+.method public static final getSerialVersionUID()J
+    .locals 3
+
+    .line 262144
+    const-class v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    .line 262145
+    .line 262146
+    const/4 v1, 0x0
+
+    .line 262147
+    const-string v2, "5"
+
+    .line 262148
+    .line 262149
+    invoke-static {v1, v0, v2}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 262150
+    .line 262151
+    .line 262152
+    move-result-object v0
+
+    .line 262153
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 262154
+    .line 262155
+    if-eq v0, v1, :cond_0
+
+    .line 262156
+    .line 262157
+    check-cast v0, Ljava/lang/Number;
+
+    .line 262158
+    .line 262159
+    invoke-virtual {v0}, Ljava/lang/Number;->longValue()J
+
+    .line 262160
+    .line 262161
+    .line 262162
+    move-result-wide v0
+
+    .line 262163
+    return-wide v0
+
+    .line 262164
+    :cond_0
+    sget-object v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->Companion:Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult$a;
+
+    .line 262165
+    .line 262166
+    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 262167
+    .line 262168
+    .line 262169
+    sget-wide v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;->serialVersionUID:J
+
+    .line 262170
+    .line 262171
+    return-wide v0
+.end method
+
+
+# virtual methods
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    .line 262144
+    const-class v0, Lcom/kuaishou/growth/ai/framework/action/GrowthAiActionInferResult;
+
+    .line 262145
+    .line 262146
+    const-string v1, "2"
+
+    .line 262147
+    .line 262148
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 262149
+    .line 262150
+    .line 262151
+    move-result-object v0
+
+    .line 262152
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 262153
+    .line 262154
+    if-eq v0, v1, :cond_0
+
+    .line 262155
+    .line 262156
+    check-cast v0, Ljava/lang/String;
+
+    .line 262157
+    .line 262158
+    return-object v0
+
+    .line 262159
+    :cond_0
+    :try_start_0
+    sget-object v0, Lbf9/a;->a:Lcom/google/gson/Gson;
+
+    .line 262160
+    .line 262161
+    invoke-virtual {v0, p0}, Lcom/google/gson/Gson;->q(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 262162
+    .line 262163
+    .line 262164
+    move-result-object v0
+
+    .line 262165
+    const-string v1, "{\n    Gsons.KWAI_GSON.toJson(this)\n  }"
+
+    .line 262166
+    .line 262167
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/a;->o(Ljava/lang/Object;Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 262168
+    .line 262169
+    .line 262170
+    goto :goto_0
+
+    .line 262171
+    :catch_0
+    const-string v0, "{}"
+
+    .line 262172
+    .line 262173
+    :goto_0
+    return-object v0
+.end method

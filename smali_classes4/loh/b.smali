@@ -1,0 +1,31 @@
+.class public interface abstract Lloh/b;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/String;)Lio/reactivex/Observable;
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lopk/c;
+            value = "version"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            ")",
+            "Lio/reactivex/Observable<",
+            "Lb4k/d<",
+            "Lloh/c;",
+            ">;>;"
+        }
+    .end annotation
+
+    .annotation runtime Lopk/e;
+    .end annotation
+
+    .annotation runtime Lopk/o;
+        value = "n/nearby/roaming/cityNameMapping"
+    .end annotation
+.end method

@@ -1,0 +1,123 @@
+.class public Lcom/kwai/imsdk/n;
+.super Lcom/kwai/imsdk/internal/util/m;
+.source "kSourceFile"
+
+
+# instance fields
+.field public final synthetic b:Ltn9/h1;
+
+.field public final synthetic c:Lcom/kwai/imsdk/m;
+
+
+# direct methods
+.method public constructor <init>(Lcom/kwai/imsdk/m;Ltn9/h1;)V
+    .locals 0
+
+    .line 33554432
+    iput-object p1, p0, Lcom/kwai/imsdk/n;->c:Lcom/kwai/imsdk/m;
+
+    .line 33554433
+    .line 33554434
+    iput-object p2, p0, Lcom/kwai/imsdk/n;->b:Ltn9/h1;
+
+    .line 33554435
+    .line 33554436
+    invoke-direct {p0}, Lcom/kwai/imsdk/internal/util/m;-><init>()V
+
+    .line 33554437
+    .line 33554438
+    .line 33554439
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Ljava/lang/Throwable;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 17039360
+    const-class v0, Lcom/kwai/imsdk/n;
+
+    .line 17039361
+    .line 17039362
+    const-string v1, "1"
+
+    .line 17039363
+    .line 17039364
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 17039365
+    .line 17039366
+    .line 17039367
+    move-result v0
+
+    .line 17039368
+    if-eqz v0, :cond_0
+
+    .line 17039369
+    .line 17039370
+    return-void
+
+    .line 17039371
+    :cond_0
+    invoke-super {p0, p1}, Lcom/kwai/imsdk/internal/util/m;->a(Ljava/lang/Throwable;)V
+
+    .line 17039372
+    .line 17039373
+    .line 17039374
+    iget-object v0, p0, Lcom/kwai/imsdk/n;->b:Ltn9/h1;
+
+    .line 17039375
+    .line 17039376
+    if-eqz v0, :cond_1
+
+    .line 17039377
+    .line 17039378
+    const/4 v1, -0x2
+
+    .line 17039379
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    .line 17039380
+    .line 17039381
+    .line 17039382
+    move-result-object p1
+
+    .line 17039383
+    const/4 v2, 0x0
+
+    .line 17039384
+    invoke-interface {v0, v1, p1, v2}, Ltn9/h1;->a(ILjava/lang/String;Lrp9/b;)V
+
+    .line 17039385
+    .line 17039386
+    .line 17039387
+    :cond_1
+    return-void
+.end method
+
+.method public bridge synthetic accept(Ljava/lang/Object;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 18612224
+    check-cast p1, Ljava/lang/Throwable;
+
+    .line 18612225
+    .line 18612226
+    invoke-virtual {p0, p1}, Lcom/kwai/imsdk/n;->a(Ljava/lang/Throwable;)V
+
+    .line 18612227
+    .line 18612228
+    .line 18612229
+    return-void
+.end method

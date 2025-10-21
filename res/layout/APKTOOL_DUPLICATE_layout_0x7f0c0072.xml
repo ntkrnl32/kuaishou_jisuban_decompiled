@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/root" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07025d" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ImageView n1:layout_gravity="right|top" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701b0" />
+    <LinearLayout n1:gravity="center" n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:layout_gravity="center" n1:layout_width="1.0dip" n1:layout_height="0.0dip" n1:layout_weight="10.0" />
+        <ImageView n1:layout_gravity="center" n1:id="@id/widget_background" n1:layout_width="wrap_content" n1:layout_height="0.0dip" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070228" n1:adjustViewBounds="true" n1:layout_weight="96.0" />
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textStyle="bold" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0500c7" n1:gravity="center" n1:id="@id/widget_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="-13.0dip" n1:text="查看我收藏的视频" />
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701f3" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060069" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f11005d" />
+        <FrameLayout n1:layout_gravity="center" n1:layout_width="1.0dip" n1:layout_height="0.0dip" n1:layout_weight="1.0" />
+    </LinearLayout>
+</FrameLayout>

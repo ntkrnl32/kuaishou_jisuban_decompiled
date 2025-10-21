@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUPLICATE_style_0x7f12002c" parent="@style/APKTOOL_DUPLICATE_style_0x7f12003c" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f12002e" parent="@style/APKTOOL_DUPLICATE_style_0x7f12003d" />
+    <style name="APKTOOL_DUPLICATE_style_0x7f12003c" parent="@style/APKTOOL_DUPLICATE_style_0x7f120039">
+        <item name="APKTOOL_DUPLICATE_attr_0x7f030098">?android:actionModeShareDrawable</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0300ec">?android:editTextBackground</item>
+    </style>
+    <style name="APKTOOL_DUPLICATE_style_0x7f12003d" parent="@style/APKTOOL_DUPLICATE_style_0x7f12003a">
+        <item name="APKTOOL_DUPLICATE_attr_0x7f030098">?android:actionModeShareDrawable</item>
+        <item name="APKTOOL_DUPLICATE_attr_0x7f0300ec">?android:editTextBackground</item>
+    </style>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07026f" android:top="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600b0" android:bottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600b0" android:start="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600b0" android:end="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600b0" />
+</layer-list>

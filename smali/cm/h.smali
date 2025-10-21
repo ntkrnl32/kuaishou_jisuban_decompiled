@@ -1,0 +1,77 @@
+.class public Lcm/h;
+.super Lcom/smile/gifshow/annotation/provider/v2/Accessor;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/smile/gifshow/annotation/provider/v2/Accessor<",
+        "Lg5k/b;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic c:Lcm/d;
+
+.field public final synthetic d:Lcm/j;
+
+
+# direct methods
+.method public constructor <init>(Lcm/j;Lcm/d;)V
+    .locals 0
+
+    .line 34340864
+    iput-object p1, p0, Lcm/h;->d:Lcm/j;
+
+    .line 34340865
+    .line 34340866
+    iput-object p2, p0, Lcm/h;->c:Lcm/d;
+
+    .line 34340867
+    .line 34340868
+    invoke-direct {p0}, Lcom/smile/gifshow/annotation/provider/v2/Accessor;-><init>()V
+
+    .line 34340869
+    .line 34340870
+    .line 34340871
+    return-void
+.end method
+
+
+# virtual methods
+.method public get()Ljava/lang/Object;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lcm/h;->c:Lcm/d;
+
+    .line 1
+    .line 2
+    iget-object v0, v0, Lcm/d;->d:Lg5k/b;
+
+    .line 3
+    .line 4
+    return-object v0
+.end method
+
+.method public set(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 17170432
+    check-cast p1, Lg5k/b;
+
+    .line 17170433
+    .line 17170434
+    iget-object v0, p0, Lcm/h;->c:Lcm/d;
+
+    .line 17170435
+    .line 17170436
+    iput-object p1, v0, Lcm/d;->d:Lg5k/b;
+
+    .line 17170437
+    .line 17170438
+    return-void
+.end method

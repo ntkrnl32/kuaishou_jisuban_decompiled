@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/root" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070080" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:scaleType="fitCenter" />
+    <ImageView n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070217" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <ImageView n1:layout_gravity="right|bottom" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070218" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+    <RelativeLayout n1:padding="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_centerInParent="true">
+            <ImageView n1:layout_gravity="center_horizontal" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070216" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060075" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060075" />
+            <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:gravity="center_horizontal" n1:paddingLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060081" n1:paddingRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:text="添加快手朋友到桌面" n1:lineSpacingExtra="2.0dip" />
+        </LinearLayout>
+        <ImageView n1:layout_gravity="right|bottom" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070215" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_alignParentRight="true" n1:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</FrameLayout>

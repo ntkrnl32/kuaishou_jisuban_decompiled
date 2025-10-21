@@ -1,0 +1,90 @@
+.class public final synthetic Lh8i/g1;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lhek/g;
+
+
+# instance fields
+.field public final synthetic b:Lcom/yxcorp/gifshow/profile/presenter/profile/x0;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yxcorp/gifshow/profile/presenter/profile/x0;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lh8i/g1;->b:Lcom/yxcorp/gifshow/profile/presenter/profile/x0;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 3
+
+    .line 16908288
+    iget-object v0, p0, Lh8i/g1;->b:Lcom/yxcorp/gifshow/profile/presenter/profile/x0;
+
+    .line 16908289
+    .line 16908290
+    check-cast p1, Lr5i/e;
+
+    .line 16908291
+    .line 16908292
+    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16908293
+    .line 16908294
+    .line 16908295
+    const-class v1, Lcom/yxcorp/gifshow/profile/presenter/profile/x0;
+
+    .line 16908296
+    .line 16908297
+    const-string v2, "4"
+
+    .line 16908298
+    .line 16908299
+    invoke-static {p1, v0, v1, v2}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 16908300
+    .line 16908301
+    .line 16908302
+    move-result p1
+
+    .line 16908303
+    if-eqz p1, :cond_0
+
+    .line 16908304
+    .line 16908305
+    goto :goto_0
+
+    .line 16908306
+    :cond_0
+    invoke-virtual {v0}, Lcom/yxcorp/gifshow/profile/presenter/profile/x0;->Oe()Z
+
+    .line 16908307
+    .line 16908308
+    .line 16908309
+    move-result p1
+
+    .line 16908310
+    if-eqz p1, :cond_1
+
+    .line 16908311
+    .line 16908312
+    goto :goto_0
+
+    .line 16908313
+    :cond_1
+    invoke-virtual {v0}, Luai/f;->Je()V
+
+    .line 16908314
+    .line 16908315
+    .line 16908316
+    :goto_0
+    return-void
+.end method

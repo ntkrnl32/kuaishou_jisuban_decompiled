@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_alignParentBottom="true" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/live_anchor_playing_bottom_mask" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600f4" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07024f" n1:layout_alignParentBottom="true" />
+    <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0501c6" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/live_playing_anchor_name" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:singleLine="true" n1:layout_above="@id/live_playing_anchor_info" n1:fontFamily="PingFang SC" />
+    <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005f" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:ellipsize="end" n1:gravity="center_vertical" n1:id="@id/live_playing_anchor_info" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_marginBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06008a" n1:singleLine="true" n1:layout_above="@id/live_anchor_playing_bottom_text_container" n1:fontFamily="PingFang SC" />
+    <FrameLayout n1:id="@id/live_anchor_playing_bottom_text_container" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07024e" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006b" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_marginBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:layout_alignParentBottom="true">
+        <ImageView n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07024d" />
+        <LinearLayout n1:layout_gravity="center" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <ImageView n1:layout_gravity="center_vertical" n1:id="@id/live_anchor_playing_bottom_text_icon" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005b" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005b" />
+            <FrameLayout n1:id="@id/live_anchor_playing_bottom_text_interval" n1:layout_width="4.0dip" n1:layout_height="wrap_content" />
+            <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:textStyle="bold" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0501e0" n1:gravity="center_vertical" n1:id="@id/live_anchor_playing_bottom_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_centerVertical="true" n1:layout_toEndOf="@id/live_anchor_playing_bottom_text_icon" />
+        </LinearLayout>
+    </FrameLayout>
+</RelativeLayout>

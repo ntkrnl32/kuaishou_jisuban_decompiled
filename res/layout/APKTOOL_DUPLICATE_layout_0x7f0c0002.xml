@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AlertDialogLayout n1:gravity="start|top" n1:orientation="vertical" n1:id="@id/parentPanel" n1:layout_width="fill_parent" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c0003" />
+    <FrameLayout n1:id="@id/contentPanel" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="48.0dip">
+        <View n1:layout_gravity="top" n1:id="@id/scrollIndicatorUp" n1:background="?APKTOOL_DUPLICATE_attr_0x7f0300c6" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+        <androidx.core.widget.NestedScrollView n1:id="@id/scrollView" n1:clipToPadding="false" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <android.widget.Space n1:id="@id/textSpacerNoTitle" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06001e" />
+                <TextView n1:id="@android:id/message" n1:paddingLeft="?APKTOOL_DUPLICATE_attr_0x7f0300df" n1:paddingRight="?APKTOOL_DUPLICATE_attr_0x7f0300df" n1:layout_width="fill_parent" n1:layout_height="wrap_content" style="@style/APKTOOL_DUPLICATE_style_0x7f120115" />
+                <android.widget.Space n1:id="@id/textSpacerNoButtons" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06001e" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <View n1:layout_gravity="bottom" n1:id="@id/scrollIndicatorDown" n1:background="?APKTOOL_DUPLICATE_attr_0x7f0300c6" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="1.0dip" />
+    </FrameLayout>
+    <FrameLayout n1:id="@id/customPanel" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="48.0dip">
+        <FrameLayout n1:id="@id/custom" n1:layout_width="fill_parent" n1:layout_height="wrap_content" />
+    </FrameLayout>
+    <include n1:layout_width="fill_parent" n1:layout_height="wrap_content" layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c0001" />
+</androidx.appcompat.widget.AlertDialogLayout>

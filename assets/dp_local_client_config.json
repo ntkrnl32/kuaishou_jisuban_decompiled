@@ -1,0 +1,237 @@
+{
+    "dpWhiteList": {
+        "util": [
+            {
+                "keywords": [
+                    "callback_mixed_bm_ba_yyhzhl_nset_ks_alipay_antforest"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "callback_mixed_bm_ba_yyhzhl_nset_jsb_alipay_antforest"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "callback_mixed_bm_ba_xxlsjwt_nset_jsb_alipay_myhy"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "callback_mixed_bm_ba_yyhzhl_nset_ks_alipay_myhy"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "://webview?",
+                    "shuqiduanjuzhuanxiang"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "://webview?",
+                    "haojuzhuibuting"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "://webview?",
+                    "XCoAzNSBQGAV"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "://webview?",
+                    "zYbsaMPkZeRW"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "://webview?",
+                    "cool-plan"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "://webview?",
+                    "outside.yuncheapp.cn%2Fpull-download"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "://webview?",
+                    "app.kwaixiaodian.com%2Fmerchant%2Fshop%2Fdetail%3Fid%3D",
+                    "callback"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "://webview?",
+                    "app.kwaixiaodian.com%2Fpage%2Fkwaishop-goods-detail-h5-vue%2Fdetail%3Fid%3D",
+                    "callback"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "://merchant/selfdetail",
+                    "fid=1815060338",
+                    "callback"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "://merchanthome?subpage=buyer",
+                    "inner_cid"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "kwaiWidget://"
+                ],
+                "matchType": 2
+            },
+            {
+                "keywords": [
+                    "ksnebula://kuaishou.today"
+                ],
+                "matchType": 2
+            }
+        ]
+    },
+    "dpForceRequest": {
+        "util": []
+    },
+    "dpRecognize": {
+        "util": [
+            {
+                "matchType": 3,
+                "regex": "(kwai|ksnebula)://.+[?&]growth_channel_id=.+"
+            },
+            {
+                "matchType": 2,
+                "keywords": [
+                    "openFrom=reflux_mixed_bm_ba_qy_nset"
+                ]
+            },
+            {
+                "matchType": 2,
+                "keywords": [
+                    "growth_channel_id=qy_password"
+                ]
+            },
+            {
+                "matchType": 2,
+                "keywords": [
+                    "subBiz=UG_DISTRIBUTION"
+                ]
+            },
+            {
+                "matchType": 2,
+                "keywords": [
+                    "growth_channel_id=ug_exchange"
+                ]
+            }
+        ]
+    },
+    "dpExp": {
+        "util": [
+            {
+                "match": [
+                    "growth_channel_id=qy_password"
+                ],
+                "ab": "regional_client",
+                "abBaseValue": "false"
+            },
+            {
+                "match": [
+                    "kwaishop-pub-dapaidabu-h5",
+                    "inner_cid",
+                    "growth_channel_id"
+                ],
+                "ab": "merchant_new_user_card_client",
+                "abBaseValue": "false"
+            },
+            {
+                "match": [
+                    "reflux_mixed_bm_ba_qy_nset"
+                ],
+                "ab": "qycj_is_request",
+                "abBaseValue": "false"
+            },
+            {
+                "match": [
+                    "://search",
+                    "growth_channel_id=",
+                    "keyword="
+                ],
+                "ab": "The_client_jumps_directly_to_search_cards_two",
+                "abBaseValue": "true"
+            },
+            {
+                "match": [
+                    "://webview",
+                    "subBiz=UG_DISTRIBUTION"
+                ],
+                "ab": "fenxiao_Client_jumps_directly_two",
+                "abBaseValue": "true"
+            },
+            {
+                "match": [
+                    "growth_channel_id=ug_exchange"
+                ],
+                "ab": "yiye_Jump_directly_to_the_secondary_page_three",
+                "abBaseValue": "true"
+            },
+            {
+                "match": [
+                    "://tube/square"
+                ],
+                "ab": "Short_play_client_reading_experiment_two",
+                "abBaseValue": "true"
+            },
+            {
+                "match": [
+                    "dptype1=neirongwaitou",
+                    "dptype2=duanju"
+                ],
+                "ab": "Short_play_client_reading_experiment_two",
+                "abBaseValue": "true"
+            },
+            {
+                "match": [
+                    "://home/slideHot"
+                ],
+                "ab": "Direct_jump_parameters_for_works_and_selected_works",
+                "abBaseValue": "true"
+            },
+            {
+                "match": [
+                    "://featured"
+                ],
+                "ab": "Direct_jump_parameters_for_works_and_selected_works",
+                "abBaseValue": "true"
+            },
+            {
+                "match": [
+                    "growth_channel_id"
+                ],
+                "ab": "half_screen_client_reading_experiment",
+                "abBaseValue": "true"
+            }
+        ]
+    }
+}

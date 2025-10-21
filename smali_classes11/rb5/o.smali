@@ -1,0 +1,54 @@
+.class public Lrb5/o;
+.super Lcom/smile/gifshow/annotation/provider/v2/Accessor;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/smile/gifshow/annotation/provider/v2/Accessor<",
+        "Lcom/kuaishou/live/preview/item/presenter/ad/e;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic c:Lcom/kuaishou/live/preview/item/presenter/ad/e;
+
+.field public final synthetic d:Lrb5/p;
+
+
+# direct methods
+.method public constructor <init>(Lrb5/p;Lcom/kuaishou/live/preview/item/presenter/ad/e;)V
+    .locals 0
+
+    .line 33882112
+    iput-object p1, p0, Lrb5/o;->d:Lrb5/p;
+
+    .line 33882113
+    .line 33882114
+    iput-object p2, p0, Lrb5/o;->c:Lcom/kuaishou/live/preview/item/presenter/ad/e;
+
+    .line 33882115
+    .line 33882116
+    invoke-direct {p0}, Lcom/smile/gifshow/annotation/provider/v2/Accessor;-><init>()V
+
+    .line 33882117
+    .line 33882118
+    .line 33882119
+    return-void
+.end method
+
+
+# virtual methods
+.method public get()Ljava/lang/Object;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lrb5/o;->c:Lcom/kuaishou/live/preview/item/presenter/ad/e;
+
+    .line 1
+    .line 2
+    return-object v0
+.end method

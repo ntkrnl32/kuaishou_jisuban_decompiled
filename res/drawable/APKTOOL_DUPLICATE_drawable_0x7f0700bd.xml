@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <color android:color="#ffffffff" />
+    </item>
+    <item android:bottom="15.0dip">
+        <bitmap android:gravity="bottom" android:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701dd" />
+    </item>
+</layer-list>

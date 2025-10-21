@@ -1,0 +1,48 @@
+.class public final synthetic Lfli/u;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lhek/g;
+
+
+# instance fields
+.field public final synthetic b:Lfli/x;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lfli/x;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lfli/u;->b:Lfli/x;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 16908288
+    iget-object v0, p0, Lfli/u;->b:Lfli/x;
+
+    .line 16908289
+    .line 16908290
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 16908291
+    .line 16908292
+    iget-object p1, v0, Lfli/x;->t:Lcom/yxcorp/gifshow/reminder/mix/ReminderMixFragment;
+
+    .line 16908293
+    .line 16908294
+    invoke-virtual {p1}, Lcom/yxcorp/gifshow/reminder/mix/ReminderMixFragment;->refresh()V
+
+    .line 16908295
+    .line 16908296
+    .line 16908297
+    return-void
+.end method

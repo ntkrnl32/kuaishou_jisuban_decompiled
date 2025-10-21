@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/root" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600e8" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600e8" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07011a" n1:scaleType="fitCenter" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <ImageView n1:layout_gravity="center_horizontal" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070223" />
+    </LinearLayout>
+    <FrameLayout n1:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050142" n1:ellipsize="end" n1:id="@id/widget_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060067" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f11005f" n1:lines="1" />
+    </FrameLayout>
+    <include layout="@layout/APKTOOL_DUPLICATE_layout_0x7f0c0050" />
+</FrameLayout>

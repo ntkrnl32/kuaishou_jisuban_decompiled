@@ -1,0 +1,132 @@
+.class public final Lkme/s;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic b:Lkme/r;
+
+
+# direct methods
+.method public constructor <init>(Lkme/r;)V
+    .locals 0
+
+    iput-object p1, p0, Lkme/s;->b:Lkme/r;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 3
+
+    .line 18022400
+    const-class v0, Lkme/s;
+
+    .line 18022401
+    .line 18022402
+    const-string v1, "1"
+
+    .line 18022403
+    .line 18022404
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 18022405
+    .line 18022406
+    .line 18022407
+    move-result p1
+
+    .line 18022408
+    if-eqz p1, :cond_0
+
+    .line 18022409
+    .line 18022410
+    return-void
+
+    .line 18022411
+    :cond_0
+    invoke-static {}, Ltfe/r;->h()Ltfe/r;
+
+    .line 18022412
+    .line 18022413
+    .line 18022414
+    move-result-object p1
+
+    .line 18022415
+    const/4 v0, 0x0
+
+    .line 18022416
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 18022417
+    .line 18022418
+    const-string v1, "MoreCommentPermissionPresenter"
+
+    .line 18022419
+    .line 18022420
+    const-string v2, "click anyone"
+
+    .line 18022421
+    .line 18022422
+    invoke-virtual {p1, v1, v2, v0}, Lona/c;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 18022423
+    .line 18022424
+    .line 18022425
+    iget-object p1, p0, Lkme/s;->b:Lkme/r;
+
+    .line 18022426
+    .line 18022427
+    const/4 v0, 0x1
+
+    .line 18022428
+    invoke-virtual {p1, v0}, Lkme/r;->Je(I)V
+
+    .line 18022429
+    .line 18022430
+    .line 18022431
+    sget-object p1, Lkme/q;->a:Lkme/q;
+
+    .line 18022432
+    .line 18022433
+    iget-object v0, p0, Lkme/s;->b:Lkme/r;
+
+    .line 18022434
+    .line 18022435
+    iget-object v0, v0, Lkme/r;->u:Lcom/yxcorp/gifshow/recycler/fragment/BaseFragment;
+
+    .line 18022436
+    .line 18022437
+    if-nez v0, :cond_1
+
+    .line 18022438
+    .line 18022439
+    const-string v0, "mFragment"
+
+    .line 18022440
+    .line 18022441
+    invoke-static {v0}, Lkotlin/jvm/internal/a;->S(Ljava/lang/String;)V
+
+    .line 18022442
+    .line 18022443
+    .line 18022444
+    const/4 v0, 0x0
+
+    .line 18022445
+    :cond_1
+    const/4 v1, 0x6
+
+    .line 18022446
+    invoke-virtual {p1, v0, v1}, Lkme/q;->a(Lkbg/o0;I)V
+
+    .line 18022447
+    .line 18022448
+    .line 18022449
+    return-void
+.end method

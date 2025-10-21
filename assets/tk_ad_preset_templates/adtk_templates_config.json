@@ -1,0 +1,22 @@
+[
+  {
+    "templateId": "adtk-action-bar-ad-v11",
+    "versionCode": 140,
+    "fileName": "adtk-action-bar-ad-v11.140.js"
+  },
+  {
+    "templateId": "adtk-action-bar-ad-v11-brand",
+    "versionCode": 109,
+    "fileName": "adtk-action-bar-ad-v11-brand.109.js"
+  },
+  {
+    "templateId": "adtk-actionbar-live-fans-increase",
+    "versionCode": 107,
+    "fileName": "adtk-actionbar-live-fans-increase.107.js"
+  },
+  {
+    "templateId": "adtk-card-animate-image",
+    "versionCode": 117,
+    "fileName": "adtk-card-animate-image.117.js"
+  }
+]

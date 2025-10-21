@@ -1,0 +1,134 @@
+.class public final enum Lcom/yxcorp/gifshow/util/resource/Category$17;
+.super Lcom/yxcorp/gifshow/util/resource/Category;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yxcorp/gifshow/util/resource/Category;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4011
+    name = null
+.end annotation
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+    .locals 6
+
+    .line 67764224
+    const/4 v5, 0x0
+
+    .line 67764225
+    move-object v0, p0
+
+    .line 67764226
+    move-object v1, p1
+
+    .line 67764227
+    move v2, p2
+
+    .line 67764228
+    move-object v3, p3
+
+    .line 67764229
+    move-object v4, p4
+
+    .line 67764230
+    invoke-direct/range {v0 .. v5}, Lcom/yxcorp/gifshow/util/resource/Category;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Lcom/yxcorp/gifshow/util/resource/Category$1;)V
+
+    .line 67764231
+    .line 67764232
+    .line 67764233
+    return-void
+.end method
+
+
+# virtual methods
+.method public getDownloadUrlSuffix(Lcom/kuaishou/android/model/response/ConfigResponse;)Ljava/lang/String;
+    .locals 0
+
+    .line 17039360
+    iget-object p1, p1, Lcom/kuaishou/android/model/response/ConfigResponse;->mMessageEmojiResource:Ljava/lang/String;
+
+    .line 17039361
+    .line 17039362
+    return-object p1
+.end method
+
+.method public getUnzipDir()Ljava/lang/String;
+    .locals 3
+
+    .line 327680
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 327681
+    .line 327682
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 327683
+    .line 327684
+    .line 327685
+    const v1, -0x59aa2887
+
+    .line 327686
+    .line 327687
+    .line 327688
+    invoke-static {v1}, Ls5k/b;->b(I)Ljava/lang/Object;
+
+    .line 327689
+    .line 327690
+    .line 327691
+    move-result-object v1
+
+    .line 327692
+    check-cast v1, Lcom/kuaishou/gifshow/files/FileManager;
+
+    .line 327693
+    .line 327694
+    const-string v2, ".emotion_images"
+
+    .line 327695
+    .line 327696
+    invoke-virtual {v1, v2}, Lrv0/c;->g(Ljava/lang/String;)Ljava/io/File;
+
+    .line 327697
+    .line 327698
+    .line 327699
+    move-result-object v1
+
+    .line 327700
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 327701
+    .line 327702
+    .line 327703
+    sget-object v1, Ljava/io/File;->separator:Ljava/lang/String;
+
+    .line 327704
+    .line 327705
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 327706
+    .line 327707
+    .line 327708
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 327709
+    .line 327710
+    .line 327711
+    move-result-object v0
+
+    .line 327712
+    return-object v0
+.end method
+
+.method public needRename()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method

@@ -1,0 +1,146 @@
+.class public abstract Lrg/c;
+.super Lff/b;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lff/b<",
+        "Lcom/facebook/common/references/a<",
+        "Lcom/facebook/imagepipeline/image/a;",
+        ">;>;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Lff/b;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract onNewResultImpl(Landroid/graphics/Bitmap;)V
+.end method
+
+.method public onNewResultImpl(Lff/c;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lff/c<",
+            "Lcom/facebook/common/references/a<",
+            "Lcom/facebook/imagepipeline/image/a;",
+            ">;>;)V"
+        }
+    .end annotation
+
+    .line 19070976
+    invoke-interface {p1}, Lff/c;->a()Z
+
+    .line 19070977
+    .line 19070978
+    .line 19070979
+    move-result v0
+
+    .line 19070980
+    if-nez v0, :cond_0
+
+    .line 19070981
+    .line 19070982
+    return-void
+
+    .line 19070983
+    :cond_0
+    invoke-interface {p1}, Lff/c;->getResult()Ljava/lang/Object;
+
+    .line 19070984
+    .line 19070985
+    .line 19070986
+    move-result-object p1
+
+    .line 19070987
+    check-cast p1, Lcom/facebook/common/references/a;
+
+    .line 19070988
+    .line 19070989
+    const/4 v0, 0x0
+
+    .line 19070990
+    if-eqz p1, :cond_1
+
+    .line 19070991
+    .line 19070992
+    invoke-virtual {p1}, Lcom/facebook/common/references/a;->j()Ljava/lang/Object;
+
+    .line 19070993
+    .line 19070994
+    .line 19070995
+    move-result-object v1
+
+    .line 19070996
+    instance-of v1, v1, Lvg/b;
+
+    .line 19070997
+    .line 19070998
+    if-eqz v1, :cond_1
+
+    .line 19070999
+    .line 19071000
+    invoke-virtual {p1}, Lcom/facebook/common/references/a;->j()Ljava/lang/Object;
+
+    .line 19071001
+    .line 19071002
+    .line 19071003
+    move-result-object v0
+
+    .line 19071004
+    check-cast v0, Lvg/b;
+
+    .line 19071005
+    .line 19071006
+    invoke-virtual {v0}, Lvg/b;->h()Landroid/graphics/Bitmap;
+
+    .line 19071007
+    .line 19071008
+    .line 19071009
+    move-result-object v0
+
+    .line 19071010
+    :cond_1
+    :try_start_0
+    invoke-virtual {p0, v0}, Lrg/c;->onNewResultImpl(Landroid/graphics/Bitmap;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 19071011
+    .line 19071012
+    .line 19071013
+    invoke-static {p1}, Lcom/facebook/common/references/a;->h(Lcom/facebook/common/references/a;)V
+
+    .line 19071014
+    .line 19071015
+    .line 19071016
+    return-void
+
+    .line 19071017
+    :catchall_0
+    move-exception v0
+
+    .line 19071018
+    invoke-static {p1}, Lcom/facebook/common/references/a;->h(Lcom/facebook/common/references/a;)V
+
+    .line 19071019
+    .line 19071020
+    .line 19071021
+    throw v0
+.end method

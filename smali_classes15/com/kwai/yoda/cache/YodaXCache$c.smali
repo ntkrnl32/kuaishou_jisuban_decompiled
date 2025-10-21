@@ -1,0 +1,60 @@
+.class public final Lcom/kwai/yoda/cache/YodaXCache$c;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lera/f;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/kwai/yoda/cache/YodaXCache;->a(Lcom/kwai/yoda/bridge/YodaBaseWebView;Ljava/util/List;)Lyub/d;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lera/f<",
+        "Ljava/util/List<",
+        "+",
+        "Ljava/lang/String;",
+        ">;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/List;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/kwai/yoda/cache/YodaXCache$c;->a:Ljava/util/List;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public get()Ljava/lang/Object;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lcom/kwai/yoda/cache/YodaXCache$c;->a:Ljava/util/List;
+
+    .line 1
+    .line 2
+    return-object v0
+.end method

@@ -1,0 +1,98 @@
+.class public final synthetic Lnoi/h;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lqfk/l;
+
+
+# instance fields
+.field public final synthetic b:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lnoi/h;->b:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+
+    .line 16908288
+    iget v0, p0, Lnoi/h;->b:I
+
+    .line 16908289
+    .line 16908290
+    check-cast p1, Lnoi/b;
+
+    .line 16908291
+    .line 16908292
+    const-class v1, Lcom/yxcorp/gifshow/share/im/c$a;
+
+    .line 16908293
+    .line 16908294
+    const-string v2, "2"
+
+    .line 16908295
+    .line 16908296
+    const/4 v3, 0x0
+
+    .line 16908297
+    invoke-static {v1, v2, v3, v0, p1}, Lcom/kwai/robust/PatchProxy;->applyIntObjectWithListener(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Object;ILjava/lang/Object;)Ljava/lang/Object;
+
+    .line 16908298
+    .line 16908299
+    .line 16908300
+    move-result-object v3
+
+    .line 16908301
+    const-class v4, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 16908302
+    .line 16908303
+    if-eq v3, v4, :cond_0
+
+    .line 16908304
+    .line 16908305
+    check-cast v3, Lqni/u1;
+
+    .line 16908306
+    .line 16908307
+    goto :goto_0
+
+    .line 16908308
+    :cond_0
+    const-string v3, "it"
+
+    .line 16908309
+    .line 16908310
+    invoke-static {p1, v3}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16908311
+    .line 16908312
+    .line 16908313
+    new-instance v3, Lcom/yxcorp/gifshow/share/im/c;
+
+    .line 16908314
+    .line 16908315
+    invoke-direct {v3, p1, v0}, Lcom/yxcorp/gifshow/share/im/c;-><init>(Lnoi/b;I)V
+
+    .line 16908316
+    .line 16908317
+    .line 16908318
+    invoke-static {v1, v2}, Lcom/kwai/robust/PatchProxy;->onMethodExit(Ljava/lang/Class;Ljava/lang/String;)V
+
+    .line 16908319
+    .line 16908320
+    .line 16908321
+    :goto_0
+    return-object v3
+.end method

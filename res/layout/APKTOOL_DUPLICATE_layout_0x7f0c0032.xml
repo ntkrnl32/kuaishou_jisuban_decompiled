@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns="">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/ll_get_coin_root" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700d5" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005f" n1:layout_centerVertical="true" n1:paddingStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060077" n1:paddingEnd="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060077" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085" n1:layout_toStartOf="@id/kwai_icon"
+      xmlns:n1="http://schemas.android.com/apk/res/android">
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004e" n1:textStyle="bold" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050052" n1:id="@id/tv_get_coin_left" n1:layout_width="wrap_content" n1:layout_height="wrap_content" />
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004e" n1:textStyle="bold" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050052" n1:id="@id/tv_get_coin_right" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:paddingStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060066" n1:paddingEnd="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006f" />
+        <ImageView n1:layout_gravity="center_vertical" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701ad" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" />
+    </LinearLayout>
+</merge>

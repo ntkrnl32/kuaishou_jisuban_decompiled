@@ -1,0 +1,32 @@
+.class public interface abstract Ljai/o7;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/String;)Lio/reactivex/Observable;
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lopk/a;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            ")",
+            "Lio/reactivex/Observable<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation runtime Lopk/k;
+        value = {
+            "Content-Type: application/json"
+        }
+    .end annotation
+
+    .annotation runtime Lopk/o;
+        value = "/rest/n/user/profile/report/visitor/path"
+    .end annotation
+.end method

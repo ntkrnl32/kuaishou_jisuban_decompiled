@@ -1,0 +1,7 @@
+.class public final Lrt8/a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# static fields
+.field public static final a:Ljava/lang/String;

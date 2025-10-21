@@ -1,0 +1,418 @@
+{
+  "result": 1,
+  "appConfig": {
+    "enableWebviewPool": false,
+    "httpDnsWhiteList": [
+      "csc.m.kuaishou.com"
+    ],
+    "jsBridgeApi": {
+      "10010.com": [
+        "Kwai\\.exitWebView|tool\\.getApiList|KwaiAdThird\\.callAdBridge"
+      ],
+      "ac1.iac8i8z0d4.com": [
+        ".*"
+      ],
+      "ac19.awrzuqiekom68z.com": [
+        ".*"
+      ],
+      "acfun.cn": [
+        ".*"
+      ],
+      "api.l.whereask.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity|Kwai\\.exitWebView|Kwai\\.getLocation|Kwai\\.requestLocationPermission|Kwai.hasLocationPermission"
+      ],
+      "aveyxaszd42m.com": [
+        ".*"
+      ],
+      "avkgi57x8h42.com": [
+        ".*"
+      ],
+      "awu3zc9ifpxb.com": [
+        ".*"
+      ],
+      "beta-plogin.m.jd.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity"
+      ],
+      "ccko7wxst4ekif.com": [
+        ".*"
+      ],
+      "chenzhongkj.com": [
+        ".*"
+      ],
+      "chenzhongtech.com": [
+        ".*"
+      ],
+      "click.k.jd.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity"
+      ],
+      "cpa1.jd.com": [
+        "Kwai.setPageTitle|Kwai.exitWebView|Kwai.loadUrlOnNewPage"
+      ],
+      "cs.creditcard.ecitic.com": [
+        "KwaiAdThird\\.callAdBridge"
+      ],
+      "cz7px49cy51pv8.com": [
+        ".*"
+      ],
+      "d.2dfire-pre.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity|Kwai\\.exitWebView|Kwai\\.getLocation|Kwai\\.requestLocationPermission|Kwai.hasLocationPermission"
+      ],
+      "d.2dfire.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity|Kwai\\.exitWebView|Kwai\\.getLocation|Kwai\\.requestLocationPermission|Kwai.hasLocationPermission"
+      ],
+      "ele.me": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity|Kwai\\.exitWebView|Kwai\\.getLocation|Kwai\\.requestLocationPermission|Kwai.hasLocationPermission"
+      ],
+      "etoote.com": [
+        ".*"
+      ],
+      "fast666ie6zotw4a1x4h.com": [
+        ".*"
+      ],
+      "fast666swqpxeau3h5ai.com": [
+        ".*"
+      ],
+      "fegsports.com": [
+        "game\\.openWechatMiniProgram|game\\.obtainOpenId"
+      ],
+      "game.e.kuaishou.com": [
+        "Kwai\\.getDeviceInfo|Kwai\\.getData|Kwai\\.config|Kwai\\.popBack"
+      ],
+      "get666bjroqzvm5dmxe.com": [
+        ".*"
+      ],
+      "get666bjrqu985xvp14v.com": [
+        ".*"
+      ],
+      "get666bjt6ao7kxyiv8t.com": [
+        ".*"
+      ],
+      "get666bjw6svyrx8exc7.com": [
+        ".*"
+      ],
+      "getkwai.com": [
+        ".*"
+      ],
+      "gifshow.com": [
+        ".*"
+      ],
+      "igo5q36ivt234.com": [
+        ".*"
+      ],
+      "isk6tmw3prvrpc.com": [
+        ".*"
+      ],
+      "item.jd.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity"
+      ],
+      "itunes.apple.com": [
+        ".*"
+      ],
+      "k9q35kyxgmdr2t.com": [
+        ".*"
+      ],
+      "keruyun.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity"
+      ],
+      "kortatb.com": [
+        ".*"
+      ],
+      "kstegw9vo7615.com": [
+        ".*"
+      ],
+      "kstv.com": [
+        ".*"
+      ],
+      "ksurl.cn": [
+        ".*"
+      ],
+      "kuai666bj7tu65rkdz82.com": [
+        ".*"
+      ],
+      "kuai666bjyc7rzoge9a69ec.com": [
+        ".*"
+      ],
+      "kuai666ogv754urmpb4.com": [
+        ".*"
+      ],
+      "kuaijinniu.com": [
+        ".*"
+      ],
+      "kuaishou.com": [
+        ".*"
+      ],
+      "kuaishouapp.com": [
+        ".*"
+      ],
+      "kuaishoupay.com": [
+        ".*"
+      ],
+      "kuaishouzt.com": [
+        ".*"
+      ],
+      "kwai666.com": [
+        ".*"
+      ],
+      "kwaie65eu4gvs1943.com": [
+        ".*"
+      ],
+      "kwaishop.com": [
+        ".*"
+      ],
+      "kwaiww7t3qi8x217.com": [
+        ".*"
+      ],
+      "kwaixiaodian.com": [
+        ".*"
+      ],
+      "kwaiying.com": [
+        ".*"
+      ],
+      "kwaizt.com": [
+        ".*"
+      ],
+      "live.v.wo.cn": [
+        "Kwai\\.unionPhoneNumber|Kwai\\.emitFreeTrafficUpdate"
+      ],
+      "mimuzgctpv24ih.com": [
+        ".*"
+      ],
+      "mockuai.com": [
+        "Kwai\\.startAuthActivity|Kwai\\.saveImage|social\\.startAuthActivity|merchant\\.saveImage"
+      ],
+      "mok8uptsmk19.com": [
+        ".*"
+      ],
+      "ms7caryw5i48t.com": [
+        ".*"
+      ],
+      "otqyzk7mx2t8.com": [
+        ".*"
+      ],
+      "pay.qq.com": [
+        "game\\.obtainOpenId|game\\.openWechatMiniProgram"
+      ],
+      "plogin.m.jd.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity"
+      ],
+      "pre-wormhole.tmall.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity|Kwai\\.exitWebView|Kwai\\.getLocation|Kwai\\.requestLocationPermission|Kwai.hasLocationPermission"
+      ],
+      "qae3orq9we9t7.com": [
+        ".*"
+      ],
+      "qq.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity|game\\.obtainOpenId|game\\.openWechatMiniProgram"
+      ],
+      "qunar.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity"
+      ],
+      "r9myq4awgd95k.com": [
+        ".*"
+      ],
+      "rmug8cyxh5m8.com": [
+        ".*"
+      ],
+      "ro8qwpaikd4kx.com": [
+        ".*"
+      ],
+      "rsa3uk4qzf135.com": [
+        ".*"
+      ],
+      "sm38g9v4orxkd2.com": [
+        ".*"
+      ],
+      "txwk.10010.com": [
+        "Kwai\\.commonShare|social\\.commonShare|Kwai\\.gete2|Kwai\\.popBack|social\\.popBack"
+      ],
+      "ugqs8mo3e79gr1.com": [
+        ".*"
+      ],
+      "uqiomtryg642h5.com": [
+        ".*"
+      ],
+      "urq7wvyumzfdi5.com": [
+        ".*"
+      ],
+      "uw36gicu5xav.com": [
+        ".*"
+      ],
+      "v9kax8tsovbzr.com": [
+        ".*"
+      ],
+      "viviv.com": [
+        ".*"
+      ],
+      "w3rs5mizb6hk.com": [
+        ".*"
+      ],
+      "wipxygamdr1z.com": [
+        ".*"
+      ],
+      "wpukmigz6k3p.com": [
+        ".*"
+      ],
+      "x9gc3siwevbpc.com": [
+        ".*"
+      ],
+      "xc6az7usrq15p9.com": [
+        ".*"
+      ],
+      "xurcpq85avgcbd.com": [
+        ".*"
+      ],
+      "xxitkyco4mrftx.com": [
+        ".*"
+      ],
+      "xyzwsg5u7kkv5z.com": [
+        ".*"
+      ],
+      "youzan.com": [
+        "Kwai\\.startAuthActivity|social\\.startAuthActivity|Kwai\\.saveImage|merchant\\.saveImage|Kwai\\.loadUrlOnNewPage|Kwai\\.on"
+      ],
+      "yuncheapp.cn": [
+        ".*"
+      ],
+      "yximgs.com": [
+        ".*(?<!(getSidToken))$"
+      ],
+      "zz8i95vp739hv.com": [
+        ".*"
+      ],
+      "sx3i65zvgw3g8k.com": [
+        ".*"
+      ]
+    },
+    "injectCookies": [
+      "kuaishou.com",
+      "kuaishoupay.com",
+      "viviv.com",
+      "kwaishop.com",
+      "getkwai.com",
+      "yximgs.com",
+      "kuaishouzt.com",
+      "kwaizt.com",
+      "kuaijinniu.com",
+      "kuaishouapp.com",
+      "kwai666.com",
+      "etoote.com",
+      "chenzhongtech.com",
+      "kwaiying.com",
+      "kwaixiaodian.com",
+      "wipxygamdr1z.com",
+      "gifshow.com",
+      "acfun.cn",
+      "kstv.com",
+      "sm38g9v4orxkd2.com",
+      "get666bjt6ao7kxyiv8t.com",
+      "xurcpq85avgcbd.com",
+      "chenzhongkj.com",
+      "get666bjrqu985xvp14v.com",
+      "uw36gicu5xav.com",
+      "mok8uptsmk19.com",
+      "v9kax8tsovbzr.com",
+      "ac19.awrzuqiekom68z.com",
+      "im.kwaishop.com",
+      "www.kwaishop.com",
+      "special.kuaishou.com",
+      "app.viviv.com",
+      "kuai666bjeve6ks43qyw4vc8.com",
+      "kuai666bjgkoe5u3rmhbd.com",
+      "kuai666bjs3gsymi6v4h5pz.com",
+      "kuai666bjxcpyx9a55x3e.com",
+      "yuncheapp.cn",
+      "kuai666ogv754urmpb4.com",
+      "kuaishou.cn",
+      "p4wtpoqzihi8v.com",
+      "stozxmveui4pvr.com",
+      "v6eq34ykhek5.com",
+      "igo5q36ivt234.com",
+      "ugqs8mo3e79gr1.com",
+      "kuai666bjyc7rzoge9a69ec.com",
+      "urq7wvyumzfdi5.com",
+      "kuai666bj7tu65rkdz82.com",
+      "ms7caryw5i48t.com",
+      "qae3orq9we9t7.com",
+      "otqyzk7mx2t8.com",
+      "app.kwaixiaodian.com",
+      "sf2021.kuaishou.com",
+      "ac1.iac8i8z0d4.com",
+      "x9gc3siwevbpc.com",
+      "ro8qwpaikd4kx.com",
+      "sx3i65zvgw3g8k.com"
+    ],
+    "preloadFiles": [
+      {
+        "md5": "8b13b3d5a40624481ea91d6bc4db28e5",
+        "name": "WKHookJSLatest",
+        "platform": "IPHONE",
+        "url": "https://static.yximgs.com/udata/pkg/fe/KMYWKJSBridge.a40624481ea91d6b.js"
+      },
+      {
+        "md5": "a14faa1c27fb2cfea921417deadc8d0b",
+        "name": "yoda_web_inject_jserror",
+        "platform": "All",
+        "url": "https://static.yximgs.com/udata/pkg/fe/error-report.0.0.2.js"
+      }
+    ]
+  },
+  "bizConfigs": [
+    {
+      "url": "https://app.m.kuaishou.com/isp/free/yoda.html",
+      "data": "{}",
+      "launchOptions": {
+        "hyId": "isp",
+        "title": "免流量服务",
+        "titleColor": "default",
+        "onSlideBack": "default",
+        "enableLoading": false,
+        "topBarBgColor": "default",
+        "enableProgress": true,
+        "topBarPosition": "default",
+        "webviewBgColor": "default",
+        "enableErrorPage": true,
+        "enableWKWebView": false,
+        "progressBarColor": "default",
+        "topBarBorderColor": "default",
+        "statusBarColorType": "default"
+      },
+      "bizId": "isp",
+      "bizName": "免流量服务",
+      "version": 15
+    },
+    {
+      "url": "https://app.m.kuaishou.com/lab/yoda.html",
+      "data": "{}",
+      "launchOptions": {
+        "hyId": "lab",
+        "title": "",
+        "titleColor": "default",
+        "onSlideBack": "default",
+        "enableLoading": false,
+        "topBarBgColor": "default",
+        "enableProgress": true,
+        "topBarPosition": "fixed",
+        "webviewBgColor": "default",
+        "enableErrorPage": true,
+        "enableWKWebView": false,
+        "progressBarColor": "default",
+        "topBarBorderColor": "default",
+        "statusBarColorType": "default"
+      },
+      "bizId": "lab",
+      "bizName": "实验室",
+      "version": 18
+    },
+    {
+      "url": "https://special.kuaishou.com/nd2020/summary-2020/summary-2020.html?layoutType=4&inKwaiWK=1",
+      "data": {},
+      "launchOptions": {
+        "hyId": "annual_summary_2020",
+        "enableLoading": true
+      },
+      "bizId": "summary-2020",
+      "bizName": "年度总结",
+      "version": 265
+    }
+  ]
+}

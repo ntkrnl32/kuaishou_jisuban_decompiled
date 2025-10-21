@@ -1,0 +1,88 @@
+.class public Lzwi/f$b;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lzwi/f;->k(F)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lzwi/f;
+
+
+# direct methods
+.method public constructor <init>(Lzwi/f;)V
+    .locals 0
+
+    .line 17039360
+    iput-object p1, p0, Lzwi/f$b;->a:Lzwi/f;
+
+    .line 17039361
+    .line 17039362
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 1
+
+    .line 17039360
+    iget-object p1, p0, Lzwi/f$b;->a:Lzwi/f;
+
+    .line 17039361
+    .line 17039362
+    const/4 v0, 0x0
+
+    .line 17039363
+    iput-boolean v0, p1, Lzwi/f;->h:Z
+
+    .line 17039364
+    .line 17039365
+    iget-object p1, p1, Lzwi/f;->j:Lzwi/h;
+
+    .line 17039366
+    .line 17039367
+    invoke-virtual {p1}, Lzwi/h;->f()V
+
+    .line 17039368
+    .line 17039369
+    .line 17039370
+    return-void
+.end method
+
+.method public onAnimationStart(Landroid/animation/Animator;)V
+    .locals 1
+
+    .line 17039360
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
+
+    .line 17039361
+    .line 17039362
+    .line 17039363
+    iget-object p1, p0, Lzwi/f$b;->a:Lzwi/f;
+
+    .line 17039364
+    .line 17039365
+    const/4 v0, 0x1
+
+    .line 17039366
+    iput-boolean v0, p1, Lzwi/f;->h:Z
+
+    .line 17039367
+    .line 17039368
+    return-void
+.end method

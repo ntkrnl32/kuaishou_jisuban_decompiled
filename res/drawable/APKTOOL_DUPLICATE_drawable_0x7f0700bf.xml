@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060066" android:color="@color/APKTOOL_DUPLICATE_color_0x7f050068" android:dashWidth="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" />
+    <gradient android:startColor="@color/APKTOOL_DUPLICATE_color_0x7f050102" android:endColor="@color/APKTOOL_DUPLICATE_color_0x7f0501aa" android:angle="270.0" android:type="linear" />
+    <corners android:radius="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" />
+</shape>

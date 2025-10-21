@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<handoff-app>
+    <item deviceTypes="PHONE" packageName="com.kuaishou.nebula" signature="3DAE5D8307467C77B03E3600451B5E9D466195D7" />
+    <item deviceTypes="PAD" packageName="com.kuaishou.nebula" signature="3DAE5D8307467C77B03E3600451B5E9D466195D7" />
+</handoff-app>

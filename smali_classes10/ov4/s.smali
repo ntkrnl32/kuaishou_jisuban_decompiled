@@ -1,0 +1,42 @@
+.class public final synthetic Lov4/s;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Laz/c;
+
+
+# instance fields
+.field public final synthetic b:Ljava/lang/String;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lov4/s;->b:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic appendTag(Ljava/lang/String;)Ljava/util/List;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/kuaishou/android/live/log/a;->a(Laz/c;Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 1
+
+    iget-object v0, p0, Lov4/s;->b:Ljava/lang/String;
+
+    return-object v0
+.end method

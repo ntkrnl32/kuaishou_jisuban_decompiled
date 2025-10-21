@@ -1,0 +1,45 @@
+.class public final synthetic Lcom/yxcorp/gifshow/model/m3;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lcgh/b1$c;
+
+
+# static fields
+.field public static final synthetic a:Lcom/yxcorp/gifshow/model/m3;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/yxcorp/gifshow/model/m3;
+
+    invoke-direct {v0}, Lcom/yxcorp/gifshow/model/m3;-><init>()V
+
+    sput-object v0, Lcom/yxcorp/gifshow/model/m3;->a:Lcom/yxcorp/gifshow/model/m3;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lcgh/b1;Ljava/lang/String;)V
+    .locals 0
+
+    .line 33619968
+    iput-object p2, p1, Lcgh/b1;->K:Ljava/lang/String;
+
+    .line 33619969
+    .line 33619970
+    return-void
+.end method

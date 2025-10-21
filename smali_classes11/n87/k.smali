@@ -1,0 +1,44 @@
+.class public final synthetic Ln87/k;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lj2/a;
+
+
+# instance fields
+.field public final synthetic a:[B
+
+
+# direct methods
+.method public synthetic constructor <init>([B)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ln87/k;->a:[B
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 16908288
+    iget-object v0, p0, Ln87/k;->a:[B
+
+    .line 16908289
+    .line 16908290
+    check-cast p1, Lo87/c;
+
+    .line 16908291
+    .line 16908292
+    invoke-interface {p1, v0}, Lo87/c;->k([B)V
+
+    .line 16908293
+    .line 16908294
+    .line 16908295
+    return-void
+.end method

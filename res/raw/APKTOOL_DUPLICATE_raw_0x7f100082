@@ -1,0 +1,52 @@
+{
+  "api_group_host_list": [
+    {
+      "region": "HB1",
+      "api_group": "follow",
+      "host_list": [
+        "apissl.gifshow.com",
+        "apissl.ksapisrv.com"
+      ]
+    },
+    {
+      "region": "HN1",
+      "api_group": "follow",
+      "host_list": [
+        "apihn1.gifshow.com",
+        "apihn1.ksapisrv.com"
+      ]
+    },
+    {
+      "region": "HB1",
+      "api_group": "nearby",
+      "host_list": [
+        "apissl.gifshow.com",
+        "apissl.ksapisrv.com"
+      ]
+    },
+    {
+      "region": "HN1",
+      "api_group": "nearby",
+      "host_list": [
+        "apihn1.gifshow.com",
+        "apihn1.ksapisrv.com"
+      ]
+    }
+  ],
+  "api_mapping": [
+    {
+      "path": [
+        "/rest/n/feed/myfollow"
+      ],
+      "path_regex": [],
+      "api_group": "follow"
+    },
+    {
+      "path": [
+        "/rest/n/feed/nearby"
+      ],
+      "path_regex": [],
+      "api_group": "nearby"
+    }
+  ]
+}

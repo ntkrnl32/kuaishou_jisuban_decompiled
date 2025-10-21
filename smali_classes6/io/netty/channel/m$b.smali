@@ -1,0 +1,63 @@
+.class public Lio/netty/channel/m$b;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lio/netty/channel/m;->f(Z)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Lodk/i;
+
+.field public final synthetic c:Lio/netty/channel/m;
+
+
+# direct methods
+.method public constructor <init>(Lio/netty/channel/m;Lodk/i;)V
+    .locals 0
+
+    .line 33751040
+    iput-object p1, p0, Lio/netty/channel/m$b;->c:Lio/netty/channel/m;
+
+    .line 33751041
+    .line 33751042
+    iput-object p2, p0, Lio/netty/channel/m$b;->b:Lodk/i;
+
+    .line 33751043
+    .line 33751044
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 33751045
+    .line 33751046
+    .line 33751047
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 1
+
+    .line 327680
+    iget-object v0, p0, Lio/netty/channel/m$b;->b:Lodk/i;
+
+    .line 327681
+    .line 327682
+    invoke-interface {v0}, Lodk/i;->q0()Lodk/i;
+
+    .line 327683
+    .line 327684
+    .line 327685
+    return-void
+.end method

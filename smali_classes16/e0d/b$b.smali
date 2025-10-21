@@ -1,0 +1,43 @@
+.class public final Le0d/b$b;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Le0d/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+
+# static fields
+.field public static final a:Le0d/b;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 2
+
+    .line 131072
+    new-instance v0, Le0d/b;
+
+    .line 131073
+    .line 131074
+    const/4 v1, 0x0
+
+    .line 131075
+    invoke-direct {v0, v1}, Le0d/b;-><init>(Le0d/b$a;)V
+
+    .line 131076
+    .line 131077
+    .line 131078
+    sput-object v0, Le0d/b$b;->a:Le0d/b;
+
+    .line 131079
+    .line 131080
+    return-void
+.end method

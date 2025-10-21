@@ -1,0 +1,96 @@
+.class public Lhrc/t$b;
+.super Lhrc/t$d;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lhrc/t;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "b"
+.end annotation
+
+
+# instance fields
+.field public b:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 131072
+    const/4 v0, 0x0
+
+    .line 131073
+    invoke-direct {p0, v0}, Lhrc/t$d;-><init>(Lhrc/t$a;)V
+
+    .line 131074
+    .line 131075
+    .line 131076
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lhrc/t$a;)V
+    .locals 0
+
+    .line 21495808
+    invoke-direct {p0}, Lhrc/t$b;-><init>()V
+
+    .line 21495809
+    .line 21495810
+    .line 21495811
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lgrc/b;)Ljava/lang/Object;
+    .locals 2
+
+    .line 22675456
+    const-class v0, Lhrc/t$b;
+
+    .line 22675457
+    .line 22675458
+    const-string v1, "1"
+
+    .line 22675459
+    .line 22675460
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 22675461
+    .line 22675462
+    .line 22675463
+    move-result-object v0
+
+    .line 22675464
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 22675465
+    .line 22675466
+    if-eq v0, v1, :cond_0
+
+    .line 22675467
+    .line 22675468
+    return-object v0
+
+    .line 22675469
+    :cond_0
+    iget v0, p0, Lhrc/t$b;->b:I
+
+    .line 22675470
+    .line 22675471
+    invoke-virtual {p1, v0}, Lgrc/b;->b(I)Ljava/lang/Object;
+
+    .line 22675472
+    .line 22675473
+    .line 22675474
+    move-result-object p1
+
+    .line 22675475
+    return-object p1
+.end method

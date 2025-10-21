@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:theme="@style/APKTOOL_DUPLICATE_style_0x7f120137" n1:id="@id/widget_root" n1:layout_width="168.0dip" n1:layout_height="168.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/widget_background" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700ff" />
+    <TextView n1:textSize="16.0dip" n1:textStyle="bold" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f05003d" n1:id="@id/appwidget_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="16.0dip" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f110039" />
+    <RelativeLayout n1:gravity="center" n1:orientation="horizontal" n1:id="@id/info_container" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070184" n1:paddingTop="20.0dip" n1:paddingBottom="20.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="15.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="15.0dip" n1:layout_below="@id/appwidget_text" n1:layout_centerInParent="true" n1:layout_marginHorizontal="12.0dip" n1:paddingVertical="20.0dip">
+        <TextView n1:textSize="15.0dip" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f05003d" n1:id="@id/loading_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f11003f" n1:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

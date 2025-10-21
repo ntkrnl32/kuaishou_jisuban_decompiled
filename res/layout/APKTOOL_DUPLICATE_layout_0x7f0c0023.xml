@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:gravity="center_vertical" n1:id="@id/root" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005e" n1:layout_weight="1.0" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0">
+        <LinearLayout n1:gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="wrap_content">
+            <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600fa" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050040" n1:ellipsize="end" n1:gravity="left" n1:layout_gravity="center_vertical" n1:id="@id/hot_rank_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:includeFontPadding="false" n1:layout_weight="1.0" />
+            <ImageView n1:layout_gravity="center_vertical" n1:id="@id/hot_rank_flag" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060064" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600a4" n1:scaleType="fitStart" n1:minWidth="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060064" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060066" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600d9" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050051" n1:gravity="right|center" n1:id="@id/hot_rank_heat" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600b3" n1:layout_height="wrap_content" n1:includeFontPadding="false" />
+</LinearLayout>

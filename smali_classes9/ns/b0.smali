@@ -1,0 +1,50 @@
+.class public final synthetic Lns/b0;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# direct methods
+.method public static bridge synthetic a(Lns/c0;Ljava/lang/Object;)Ljava/util/Collection;
+    .locals 0
+
+    .line 33554432
+    invoke-interface {p0, p1}, Lns/c0;->get(Ljava/lang/Object;)Ljava/util/List;
+
+    .line 33554433
+    .line 33554434
+    .line 33554435
+    move-result-object p1
+
+    .line 33554436
+    return-object p1
+.end method
+
+.method public static bridge synthetic b(Lns/c0;Ljava/lang/Object;)Ljava/util/Collection;
+    .locals 0
+
+    .line 33554432
+    invoke-interface {p0, p1}, Lns/c0;->removeAll(Ljava/lang/Object;)Ljava/util/List;
+
+    .line 33554433
+    .line 33554434
+    .line 33554435
+    move-result-object p1
+
+    .line 33554436
+    return-object p1
+.end method
+
+.method public static bridge synthetic c(Lns/c0;Ljava/lang/Object;Ljava/lang/Iterable;)Ljava/util/Collection;
+    .locals 0
+
+    .line 50987008
+    invoke-interface {p0, p1, p2}, Lns/c0;->replaceValues(Ljava/lang/Object;Ljava/lang/Iterable;)Ljava/util/List;
+
+    .line 50987009
+    .line 50987010
+    .line 50987011
+    move-result-object p1
+
+    .line 50987012
+    return-object p1
+.end method

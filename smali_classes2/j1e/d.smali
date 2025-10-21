@@ -1,0 +1,110 @@
+.class public final Lj1e/d;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# instance fields
+.field public selectItems:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lj1e/g;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation runtime Lxs/c;
+        value = "selectItems"
+    .end annotation
+.end field
+
+.field public selectPosition:Ljava/lang/Integer;
+    .annotation runtime Lxs/c;
+        value = "selectPosition"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    .line 65536
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 65537
+    .line 65538
+    .line 65539
+    const-class v0, Lj1e/d;
+
+    .line 65540
+    .line 65541
+    const-string v1, "1"
+
+    .line 65542
+    .line 65543
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoid(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 65544
+    .line 65545
+    .line 65546
+    move-result v0
+
+    .line 65547
+    if-eqz v0, :cond_0
+
+    .line 65548
+    .line 65549
+    return-void
+
+    .line 65550
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 65551
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 65552
+    .line 65553
+    .line 65554
+    move-result-object v0
+
+    .line 65555
+    iput-object v0, p0, Lj1e/d;->selectPosition:Ljava/lang/Integer;
+
+    .line 65556
+    .line 65557
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lj1e/g;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 16777216
+    iput-object p1, p0, Lj1e/d;->selectItems:Ljava/util/List;
+
+    .line 16777217
+    .line 16777218
+    return-void
+.end method
+
+.method public final b(Ljava/lang/Integer;)V
+    .locals 0
+
+    .line 16777216
+    iput-object p1, p0, Lj1e/d;->selectPosition:Ljava/lang/Integer;
+
+    .line 16777217
+    .line 16777218
+    return-void
+.end method

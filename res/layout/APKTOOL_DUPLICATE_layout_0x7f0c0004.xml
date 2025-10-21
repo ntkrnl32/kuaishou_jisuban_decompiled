@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_width="fill_parent" n1:layout_height="58.0dip" style="@style/APKTOOL_DUPLICATE_style_0x7f1200f4" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@android:id/icon1" n1:visibility="invisible" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060022" n1:layout_height="48.0dip" n1:scaleType="centerInside" n1:layout_alignParentTop="true" n1:layout_alignParentBottom="true" style="@style/APKTOOL_DUPLICATE_style_0x7f1200f5" />
+    <ImageView n1:id="@id/edit_query" n1:background="?APKTOOL_DUPLICATE_attr_0x7f030128" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:scaleType="centerInside" n1:layout_alignParentTop="true" n1:layout_alignParentBottom="true" style="@style/APKTOOL_DUPLICATE_style_0x7f1200f7" />
+    <ImageView n1:id="@android:id/icon2" n1:visibility="gone" n1:layout_width="48.0dip" n1:layout_height="48.0dip" n1:scaleType="centerInside" n1:layout_alignParentTop="true" n1:layout_alignParentBottom="true" n1:layout_alignWithParentIfMissing="true" style="@style/APKTOOL_DUPLICATE_style_0x7f1200f6" />
+    <TextView n1:textAppearance="?APKTOOL_DUPLICATE_attr_0x7f030142" n1:gravity="top" n1:id="@android:id/text2" n1:paddingBottom="4.0dip" n1:visibility="gone" n1:layout_width="fill_parent" n1:layout_height="29.0dip" n1:singleLine="true" n1:layout_alignParentBottom="true" n1:layout_alignWithParentIfMissing="true" style="?android:dropDownItemStyle" />
+    <TextView n1:textAppearance="?APKTOOL_DUPLICATE_attr_0x7f030143" n1:id="@android:id/text1" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:singleLine="true" n1:layout_above="@android:id/text2" n1:layout_centerVertical="true" style="?android:dropDownItemStyle" />
+</RelativeLayout>

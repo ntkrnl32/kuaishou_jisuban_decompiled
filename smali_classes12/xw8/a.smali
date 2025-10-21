@@ -1,0 +1,253 @@
+.class public final Lxw8/a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# instance fields
+.field public final magicAutoApplyAnimationEnabled:Z
+    .annotation runtime Lxs/c;
+        value = "magicAutoApplyAnimationEnabled"
+    .end annotation
+.end field
+
+.field public final magicAutoApplyReasonEnabled:Z
+    .annotation runtime Lxs/c;
+        value = "magicAutoApplyReasonEnabled"
+    .end annotation
+.end field
+
+.field public final magicButtonTitleNameMode:I
+    .annotation runtime Lxs/c;
+        value = "magicButtonTitleNameMode"
+    .end annotation
+.end field
+
+.field public final magicDownloadBarAutoDismissTime:J
+    .annotation runtime Lxs/c;
+        value = "magicDownloadBarAutoDismissTime"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 8
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const-wide/16 v4, 0x0
+
+    const/16 v6, 0xf
+
+    const/4 v7, 0x0
+
+    move-object v0, p0
+
+    invoke-direct/range {v0 .. v7}, Lxw8/a;-><init>(ZIZJILrfk/u;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(ZIZJ)V
+    .locals 8
+
+    .line 68747264
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 68747265
+    .line 68747266
+    .line 68747267
+    const-class v0, Lxw8/a;
+
+    .line 68747268
+    .line 68747269
+    invoke-static {v0}, Lcom/kwai/robust/PatchProxy;->isSupport(Ljava/lang/Class;)Z
+
+    .line 68747270
+    .line 68747271
+    .line 68747272
+    move-result v0
+
+    .line 68747273
+    if-eqz v0, :cond_0
+
+    .line 68747274
+    .line 68747275
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 68747276
+    .line 68747277
+    .line 68747278
+    move-result-object v1
+
+    .line 68747279
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 68747280
+    .line 68747281
+    .line 68747282
+    move-result-object v2
+
+    .line 68747283
+    invoke-static {p3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 68747284
+    .line 68747285
+    .line 68747286
+    move-result-object v3
+
+    .line 68747287
+    invoke-static {p4, p5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 68747288
+    .line 68747289
+    .line 68747290
+    move-result-object v4
+
+    .line 68747291
+    const-class v6, Lxw8/a;
+
+    .line 68747292
+    .line 68747293
+    const-string v7, "1"
+
+    .line 68747294
+    .line 68747295
+    move-object v5, p0
+
+    .line 68747296
+    invoke-static/range {v1 .. v7}, Lcom/kwai/robust/PatchProxy;->applyVoidFourRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 68747297
+    .line 68747298
+    .line 68747299
+    move-result v0
+
+    .line 68747300
+    if-eqz v0, :cond_0
+
+    .line 68747301
+    .line 68747302
+    return-void
+
+    .line 68747303
+    :cond_0
+    iput-boolean p1, p0, Lxw8/a;->magicAutoApplyAnimationEnabled:Z
+
+    .line 68747304
+    .line 68747305
+    iput p2, p0, Lxw8/a;->magicButtonTitleNameMode:I
+
+    .line 68747306
+    .line 68747307
+    iput-boolean p3, p0, Lxw8/a;->magicAutoApplyReasonEnabled:Z
+
+    .line 68747308
+    .line 68747309
+    iput-wide p4, p0, Lxw8/a;->magicDownloadBarAutoDismissTime:J
+
+    .line 68747310
+    .line 68747311
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ZIZJILrfk/u;)V
+    .locals 2
+
+    .line 102039552
+    and-int/lit8 p7, p6, 0x1
+
+    .line 102039553
+    .line 102039554
+    const/4 v0, 0x0
+
+    .line 102039555
+    if-eqz p7, :cond_0
+
+    .line 102039556
+    .line 102039557
+    const/4 p7, 0x0
+
+    .line 102039558
+    goto :goto_0
+
+    .line 102039559
+    :cond_0
+    move p7, p1
+
+    .line 102039560
+    :goto_0
+    and-int/lit8 p1, p6, 0x2
+
+    .line 102039561
+    .line 102039562
+    if-eqz p1, :cond_1
+
+    .line 102039563
+    .line 102039564
+    const/4 v1, 0x0
+
+    .line 102039565
+    goto :goto_1
+
+    .line 102039566
+    :cond_1
+    move v1, p2
+
+    .line 102039567
+    :goto_1
+    and-int/lit8 p1, p6, 0x4
+
+    .line 102039568
+    .line 102039569
+    if-eqz p1, :cond_2
+
+    .line 102039570
+    .line 102039571
+    goto :goto_2
+
+    .line 102039572
+    :cond_2
+    move v0, p3
+
+    .line 102039573
+    :goto_2
+    and-int/lit8 p1, p6, 0x8
+
+    .line 102039574
+    .line 102039575
+    if-eqz p1, :cond_3
+
+    .line 102039576
+    .line 102039577
+    const-wide/16 p4, 0x1b58
+
+    .line 102039578
+    .line 102039579
+    :cond_3
+    move-wide p5, p4
+
+    .line 102039580
+    move-object p1, p0
+
+    .line 102039581
+    move p2, p7
+
+    .line 102039582
+    move p3, v1
+
+    .line 102039583
+    move p4, v0
+
+    .line 102039584
+    invoke-direct/range {p1 .. p6}, Lxw8/a;-><init>(ZIZJ)V
+
+    .line 102039585
+    .line 102039586
+    .line 102039587
+    return-void
+.end method

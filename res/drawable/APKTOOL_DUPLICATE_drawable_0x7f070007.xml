@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:insetLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06000d" android:insetRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06000d" android:insetTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06000e" android:insetBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06000e"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape android:shape="rectangle">
+        <corners android:radius="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060011" />
+        <solid android:color="@android:color/white" />
+        <padding android:left="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06000f" android:top="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060010" android:right="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06000f" android:bottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060010" />
+    </shape>
+</inset>

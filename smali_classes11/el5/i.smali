@@ -1,0 +1,58 @@
+.class public final synthetic Lel5/i;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lhek/g;
+
+
+# static fields
+.field public static final synthetic b:Lel5/i;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lel5/i;
+
+    invoke-direct {v0}, Lel5/i;-><init>()V
+
+    sput-object v0, Lel5/i;->b:Lel5/i;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 16908288
+    check-cast p1, Ljava/lang/Throwable;
+
+    .line 16908289
+    .line 16908290
+    sget-object p1, Lcom/kuaishou/android/live/log/LiveLogTag;->LIVE_SHARE:Lcom/kuaishou/android/live/log/LiveLogTag;
+
+    .line 16908291
+    .line 16908292
+    const-string v0, "share live failed"
+
+    .line 16908293
+    .line 16908294
+    invoke-static {p1, v0}, Lcom/kuaishou/android/live/log/b;->r(Laz/c;Ljava/lang/String;)V
+
+    .line 16908295
+    .line 16908296
+    .line 16908297
+    return-void
+.end method

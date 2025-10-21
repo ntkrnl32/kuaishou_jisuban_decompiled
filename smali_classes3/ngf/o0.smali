@@ -1,0 +1,104 @@
+.class public final Lngf/o0;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Liqc/b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Liqc/b<",
+        "Lngf/l0;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/smile/gifshow/annotation/provider/v2/a;Ljava/lang/Object;)V
+    .locals 2
+
+    .line 34013184
+    check-cast p2, Lngf/l0;
+
+    .line 34013185
+    .line 34013186
+    const-class v0, Lcom/yxcorp/gifshow/follow/slide/detail/data/f;
+
+    .line 34013187
+    .line 34013188
+    new-instance v1, Lngf/m0;
+
+    .line 34013189
+    .line 34013190
+    invoke-direct {v1, p0, p2}, Lngf/m0;-><init>(Lngf/o0;Lngf/l0;)V
+
+    .line 34013191
+    .line 34013192
+    .line 34013193
+    invoke-virtual {p1, v0, v1}, Lcom/smile/gifshow/annotation/provider/v2/a;->h(Ljava/lang/Class;Lcom/smile/gifshow/annotation/provider/v2/Accessor;)Lcom/smile/gifshow/annotation/provider/v2/a;
+
+    .line 34013194
+    .line 34013195
+    .line 34013196
+    :try_start_0
+    const-class v0, Lngf/l0;
+
+    .line 34013197
+    .line 34013198
+    new-instance v1, Lngf/n0;
+
+    .line 34013199
+    .line 34013200
+    invoke-direct {v1, p0, p2}, Lngf/n0;-><init>(Lngf/o0;Lngf/l0;)V
+
+    .line 34013201
+    .line 34013202
+    .line 34013203
+    invoke-virtual {p1, v0, v1}, Lcom/smile/gifshow/annotation/provider/v2/a;->h(Ljava/lang/Class;Lcom/smile/gifshow/annotation/provider/v2/Accessor;)Lcom/smile/gifshow/annotation/provider/v2/a;
+    :try_end_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 34013204
+    .line 34013205
+    .line 34013206
+    :catch_0
+    return-void
+.end method
+
+.method public synthetic b(Ljava/lang/Object;)Lcom/smile/gifshow/annotation/provider/v2/a;
+    .locals 0
+
+    invoke-static {p0, p1}, Liqc/a;->a(Liqc/b;Ljava/lang/Object;)Lcom/smile/gifshow/annotation/provider/v2/a;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public synthetic init()Liqc/b;
+    .locals 1
+
+    invoke-static {p0}, Liqc/a;->b(Liqc/b;)Liqc/b;
+
+    move-result-object v0
+
+    return-object v0
+.end method

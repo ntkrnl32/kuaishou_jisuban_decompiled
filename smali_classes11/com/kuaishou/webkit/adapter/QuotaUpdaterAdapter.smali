@@ -1,0 +1,46 @@
+.class public Lcom/kuaishou/webkit/adapter/QuotaUpdaterAdapter;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lcom/kuaishou/webkit/WebStorage$QuotaUpdater;
+
+
+# instance fields
+.field public mStub:Landroid/webkit/WebStorage$QuotaUpdater;
+
+
+# direct methods
+.method public constructor <init>(Landroid/webkit/WebStorage$QuotaUpdater;)V
+    .locals 0
+
+    .line 16908288
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 16908289
+    .line 16908290
+    .line 16908291
+    iput-object p1, p0, Lcom/kuaishou/webkit/adapter/QuotaUpdaterAdapter;->mStub:Landroid/webkit/WebStorage$QuotaUpdater;
+
+    .line 16908292
+    .line 16908293
+    return-void
+.end method
+
+
+# virtual methods
+.method public updateQuota(J)V
+    .locals 1
+
+    .line 16908288
+    iget-object v0, p0, Lcom/kuaishou/webkit/adapter/QuotaUpdaterAdapter;->mStub:Landroid/webkit/WebStorage$QuotaUpdater;
+
+    .line 16908289
+    .line 16908290
+    invoke-interface {v0, p1, p2}, Landroid/webkit/WebStorage$QuotaUpdater;->updateQuota(J)V
+
+    .line 16908291
+    .line 16908292
+    .line 16908293
+    return-void
+.end method

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/notification_custom_root" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <FrameLayout n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+        <LinearLayout n1:layout_gravity="center_vertical" n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+            <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060055" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f0501f9" n1:ellipsize="end" n1:id="@id/notification_custom_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060054" n1:maxLines="1" />
+            <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060055" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050209" n1:ellipsize="end" n1:id="@id/notification_custom_content" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060077" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060086" n1:maxLines="2" />
+        </LinearLayout>
+        <ImageView n1:layout_gravity="right" n1:id="@id/notification_custom_big_img" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060078" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060078" n1:scaleType="centerCrop" />
+    </FrameLayout>
+</FrameLayout>

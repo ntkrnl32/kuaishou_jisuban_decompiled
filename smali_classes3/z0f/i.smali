@@ -1,0 +1,111 @@
+.class public final synthetic Lz0f/i;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lqfk/l;
+
+
+# instance fields
+.field public final synthetic b:Lz0f/x;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lz0f/x;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lz0f/i;->b:Lz0f/x;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+
+    .line 17367040
+    iget-object v0, p0, Lz0f/i;->b:Lz0f/x;
+
+    .line 17367041
+    .line 17367042
+    check-cast p1, Lcom/kwai/video/wayne/player/main/IWaynePlayer;
+
+    .line 17367043
+    .line 17367044
+    const-class v1, Lz0f/x;
+
+    .line 17367045
+    .line 17367046
+    const/4 v2, 0x0
+
+    .line 17367047
+    const-string v3, "37"
+
+    .line 17367048
+    .line 17367049
+    invoke-static {v0, p1, v2, v1, v3}, Lcom/kwai/robust/PatchProxy;->applyTwoRefsWithListener(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 17367050
+    .line 17367051
+    .line 17367052
+    move-result-object v2
+
+    .line 17367053
+    const-class v4, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 17367054
+    .line 17367055
+    if-eq v2, v4, :cond_0
+
+    .line 17367056
+    .line 17367057
+    check-cast v2, Ltek/q1;
+
+    .line 17367058
+    .line 17367059
+    goto :goto_0
+
+    .line 17367060
+    :cond_0
+    const-string v2, "this$0"
+
+    .line 17367061
+    .line 17367062
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 17367063
+    .line 17367064
+    .line 17367065
+    if-eqz p1, :cond_1
+
+    .line 17367066
+    .line 17367067
+    invoke-virtual {v0}, Lz0f/x;->a()Lcom/kwai/video/player/IMediaPlayer$OnFirstFrameRenderingStartListener;
+
+    .line 17367068
+    .line 17367069
+    .line 17367070
+    move-result-object v0
+
+    .line 17367071
+    invoke-interface {p1, v0}, Lcom/kwai/video/wayne/player/main/IPlayerListener;->addOnFirstFrameRenderingStartListener(Lcom/kwai/video/player/IMediaPlayer$OnFirstFrameRenderingStartListener;)V
+
+    .line 17367072
+    .line 17367073
+    .line 17367074
+    :cond_1
+    sget-object v2, Ltek/q1;->a:Ltek/q1;
+
+    .line 17367075
+    .line 17367076
+    invoke-static {v1, v3}, Lcom/kwai/robust/PatchProxy;->onMethodExit(Ljava/lang/Class;Ljava/lang/String;)V
+
+    .line 17367077
+    .line 17367078
+    .line 17367079
+    :goto_0
+    return-object v2
+.end method

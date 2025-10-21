@@ -1,0 +1,52 @@
+.class public Landroidx/work/impl/workers/CombineContinuationsWorker;
+.super Landroidx/work/Worker;
+.source "kSourceFile"
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Landroidx/work/WorkerParameters;)V
+    .locals 0
+    .param p1    # Landroid/content/Context;
+        .annotation build Lz0/a;
+        .end annotation
+    .end param
+    .param p2    # Landroidx/work/WorkerParameters;
+        .annotation build Lz0/a;
+        .end annotation
+    .end param
+
+    .line 34340864
+    invoke-direct {p0, p1, p2}, Landroidx/work/Worker;-><init>(Landroid/content/Context;Landroidx/work/WorkerParameters;)V
+
+    .line 34340865
+    .line 34340866
+    .line 34340867
+    return-void
+.end method
+
+
+# virtual methods
+.method public o()Landroidx/work/ListenableWorker$a;
+    .locals 1
+    .annotation build Lz0/a;
+    .end annotation
+
+    .line 65536
+    invoke-virtual {p0}, Landroidx/work/ListenableWorker;->f()Landroidx/work/a;
+
+    .line 65537
+    .line 65538
+    .line 65539
+    move-result-object v0
+
+    .line 65540
+    invoke-static {v0}, Landroidx/work/ListenableWorker$a;->d(Landroidx/work/a;)Landroidx/work/ListenableWorker$a;
+
+    .line 65541
+    .line 65542
+    .line 65543
+    move-result-object v0
+
+    .line 65544
+    return-object v0
+.end method

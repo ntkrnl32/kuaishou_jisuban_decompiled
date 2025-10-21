@@ -1,0 +1,44 @@
+.class public final synthetic Lh88/b;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lhek/g;
+
+
+# static fields
+.field public static final synthetic b:Lh88/b;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lh88/b;
+
+    invoke-direct {v0}, Lh88/b;-><init>()V
+
+    sput-object v0, Lh88/b;->b:Lh88/b;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 0
+
+    check-cast p1, Ljava/lang/Boolean;
+
+    sget-object p1, Lh88/f;->b:Lh88/f;
+
+    return-void
+.end method

@@ -1,0 +1,155 @@
+.class public Lwoe/d0$a$a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lcom/kwai/library/widget/popup/common/PopupInterface$h;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lwoe/d0$a;->a()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Lwoe/d0$a;
+
+
+# direct methods
+.method public constructor <init>(Lwoe/d0$a;)V
+    .locals 0
+
+    .line 16777216
+    iput-object p1, p0, Lwoe/d0$a$a;->b:Lwoe/d0$a;
+
+    .line 16777217
+    .line 16777218
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 16777219
+    .line 16777220
+    .line 16777221
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic G(Lcom/kwai/library/widget/popup/common/Popup;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lvda/p;->a(Lcom/kwai/library/widget/popup/common/PopupInterface$h;Lcom/kwai/library/widget/popup/common/Popup;)V
+
+    return-void
+.end method
+
+.method public synthetic N0(Lcom/kwai/library/widget/popup/common/Popup;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lvda/p;->f(Lcom/kwai/library/widget/popup/common/PopupInterface$h;Lcom/kwai/library/widget/popup/common/Popup;)V
+
+    return-void
+.end method
+
+.method public synthetic S(Lcom/kwai/library/widget/popup/common/Popup;I)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, Lvda/p;->c(Lcom/kwai/library/widget/popup/common/PopupInterface$h;Lcom/kwai/library/widget/popup/common/Popup;I)V
+
+    return-void
+.end method
+
+.method public synthetic c(Lcom/kwai/library/widget/popup/common/Popup;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lvda/p;->e(Lcom/kwai/library/widget/popup/common/PopupInterface$h;Lcom/kwai/library/widget/popup/common/Popup;)V
+
+    return-void
+.end method
+
+.method public o0(Lcom/kwai/library/widget/popup/common/Popup;I)V
+    .locals 2
+    .param p1    # Lcom/kwai/library/widget/popup/common/Popup;
+        .annotation build Lz0/a;
+        .end annotation
+    .end param
+
+    .line 33816576
+    const-class v0, Lwoe/d0$a$a;
+
+    .line 33816577
+    .line 33816578
+    const-string v1, "1"
+
+    .line 33816579
+    .line 33816580
+    invoke-static {v0, v1, p0, p1, p2}, Lcom/kwai/robust/PatchProxy;->applyVoidObjectInt(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;I)Z
+
+    .line 33816581
+    .line 33816582
+    .line 33816583
+    move-result p1
+
+    .line 33816584
+    if-eqz p1, :cond_0
+
+    .line 33816585
+    .line 33816586
+    return-void
+
+    .line 33816587
+    :cond_0
+    iget-object p1, p0, Lwoe/d0$a$a;->b:Lwoe/d0$a;
+
+    .line 33816588
+    .line 33816589
+    iget-object p1, p1, Lwoe/d0$a;->b:Lwoe/d0;
+
+    .line 33816590
+    .line 33816591
+    iget-object p1, p1, Lwoe/d0;->t:Lcom/yxcorp/gifshow/recycler/fragment/BaseFragment;
+
+    .line 33816592
+    .line 33816593
+    const/4 v0, 0x2
+
+    .line 33816594
+    if-ne p2, v0, :cond_1
+
+    .line 33816595
+    .line 33816596
+    const/4 p2, 0x1
+
+    .line 33816597
+    goto :goto_0
+
+    .line 33816598
+    :cond_1
+    const/4 p2, 0x0
+
+    .line 33816599
+    :goto_0
+    const-string v0, "908211"
+
+    .line 33816600
+    .line 33816601
+    invoke-static {p1, v0, p2}, Lyba/g;->a(Lkbg/o0;Ljava/lang/String;Z)V
+
+    .line 33816602
+    .line 33816603
+    .line 33816604
+    return-void
+.end method
+
+.method public synthetic p(Lcom/kwai/library/widget/popup/common/Popup;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lvda/p;->d(Lcom/kwai/library/widget/popup/common/PopupInterface$h;Lcom/kwai/library/widget/popup/common/Popup;)V
+
+    return-void
+.end method

@@ -1,0 +1,51 @@
+.class public final Ls1a/a$b;
+.super Ls1a/a;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Ls1a/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+
+# static fields
+.field public static final c:Ls1a/a$b;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Ls1a/a$b;
+
+    invoke-direct {v0}, Ls1a/a$b;-><init>()V
+
+    sput-object v0, Ls1a/a$b;->c:Ls1a/a$b;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 2
+
+    .line 131072
+    const-string v0, "[Component]"
+
+    .line 131073
+    .line 131074
+    const/4 v1, 0x0
+
+    .line 131075
+    invoke-direct {p0, v0, v1}, Ls1a/a;-><init>(Ljava/lang/String;Lrfk/u;)V
+
+    .line 131076
+    .line 131077
+    .line 131078
+    return-void
+.end method

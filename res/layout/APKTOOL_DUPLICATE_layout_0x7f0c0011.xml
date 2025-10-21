@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:layout_gravity="center" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700db" n1:layout_width="280.0dip" n1:layout_height="wrap_content" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <TextView n1:textSize="18.0sp" n1:textColor="#ff222222" n1:gravity="center" n1:id="@id/arsc_dialog_title" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="24.0dip" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f110053" n1:layout_centerHorizontal="true" />
+    <TextView n1:textSize="16.0sp" n1:textColor="#ff666666" n1:id="@id/arsc_dialog_message" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginTop="12.0dip" n1:layout_marginBottom="24.0dip" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f110052" n1:layout_below="@id/arsc_dialog_title" n1:lineSpacingExtra="5.0dip" n1:layout_marginStart="24.0dip" n1:layout_marginEnd="24.0dip" />
+    <View n1:background="#ffeaeaea" n1:layout_width="fill_parent" n1:layout_height="1.0dip" n1:layout_below="@id/arsc_dialog_message" />
+    <LinearLayout n1:gravity="center_horizontal" n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_below="@id/arsc_dialog_message">
+        <TextView n1:textSize="17.0sp" n1:textColor="#ff666666" n1:gravity="center" n1:id="@id/arsc_dialog_button_negative" n1:paddingLeft="12.0dip" n1:paddingTop="13.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="14.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f110050" n1:layout_weight="1.0" />
+        <View n1:id="@id/arsc_dialog_button_split" n1:background="#ffeaeaea" n1:layout_width="1.0dip" n1:layout_height="fill_parent" />
+        <TextView n1:textSize="17.0sp" n1:textColor="#ff5181fb" n1:gravity="center" n1:id="@id/arsc_dialog_button_positive" n1:paddingLeft="12.0dip" n1:paddingTop="13.0dip" n1:paddingRight="12.0dip" n1:paddingBottom="14.0dip" n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f110051" n1:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

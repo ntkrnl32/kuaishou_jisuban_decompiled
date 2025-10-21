@@ -1,0 +1,211 @@
+.class public Lsck/b;
+.super Lnh/b;
+.source "kSourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 65536
+    invoke-direct {p0}, Lnh/b;-><init>()V
+
+    .line 65537
+    .line 65538
+    .line 65539
+    return-void
+.end method
+
+
+# virtual methods
+.method public getNativeModules(Lcom/facebook/react/bridge/ReactApplicationContext;)Ljava/util/List;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/facebook/react/bridge/ReactApplicationContext;",
+            ")",
+            "Ljava/util/List<",
+            "Lcom/facebook/react/bridge/ModuleSpec;",
+            ">;"
+        }
+    .end annotation
+
+    .line 17235968
+    const-class v0, Lsck/b;
+
+    .line 17235969
+    .line 17235970
+    const-string v1, "1"
+
+    .line 17235971
+    .line 17235972
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 17235973
+    .line 17235974
+    .line 17235975
+    move-result-object p1
+
+    .line 17235976
+    const-class v0, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 17235977
+    .line 17235978
+    if-eq p1, v0, :cond_0
+
+    .line 17235979
+    .line 17235980
+    check-cast p1, Ljava/util/List;
+
+    .line 17235981
+    .line 17235982
+    return-object p1
+
+    .line 17235983
+    :cond_0
+    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+
+    .line 17235984
+    .line 17235985
+    .line 17235986
+    move-result-object p1
+
+    .line 17235987
+    return-object p1
+.end method
+
+.method public getReactModuleInfos()Ljava/util/Map;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Lcom/facebook/react/module/model/ReactModuleInfo;",
+            ">;"
+        }
+    .end annotation
+
+    .line 327680
+    const-class v0, Lsck/b;
+
+    .line 327681
+    .line 327682
+    const-string v1, "2"
+
+    .line 327683
+    .line 327684
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 327685
+    .line 327686
+    .line 327687
+    move-result-object v0
+
+    .line 327688
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 327689
+    .line 327690
+    if-eq v0, v1, :cond_0
+
+    .line 327691
+    .line 327692
+    check-cast v0, Ljava/util/Map;
+
+    .line 327693
+    .line 327694
+    return-object v0
+
+    .line 327695
+    :cond_0
+    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
+
+    .line 327696
+    .line 327697
+    .line 327698
+    move-result-object v0
+
+    .line 327699
+    return-object v0
+.end method
+
+.method public getViewManagers(Lcom/facebook/react/bridge/ReactApplicationContext;)Ljava/util/List;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/facebook/react/bridge/ReactApplicationContext;",
+            ")",
+            "Ljava/util/List<",
+            "Lcom/facebook/react/bridge/ModuleSpec;",
+            ">;"
+        }
+    .end annotation
+
+    .line 17235968
+    const-class v0, Lsck/b;
+
+    .line 17235969
+    .line 17235970
+    const-string v1, "3"
+
+    .line 17235971
+    .line 17235972
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 17235973
+    .line 17235974
+    .line 17235975
+    move-result-object p1
+
+    .line 17235976
+    const-class v0, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 17235977
+    .line 17235978
+    if-eq p1, v0, :cond_0
+
+    .line 17235979
+    .line 17235980
+    check-cast p1, Ljava/util/List;
+
+    .line 17235981
+    .line 17235982
+    return-object p1
+
+    .line 17235983
+    :cond_0
+    new-instance p1, Ljava/util/ArrayList;
+
+    .line 17235984
+    .line 17235985
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 17235986
+    .line 17235987
+    .line 17235988
+    sget-object v0, Lcom/zyu/a;->a:Lcom/zyu/a;
+
+    .line 17235989
+    .line 17235990
+    const-string v1, "WheelCurvedPicker"
+
+    .line 17235991
+    .line 17235992
+    invoke-static {v1, v0}, Lcom/facebook/react/bridge/ModuleSpec;->nativeModuleSpec(Ljava/lang/String;Ljavax/inject/Provider;)Lcom/facebook/react/bridge/ModuleSpec;
+
+    .line 17235993
+    .line 17235994
+    .line 17235995
+    move-result-object v0
+
+    .line 17235996
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 17235997
+    .line 17235998
+    .line 17235999
+    return-object p1
+.end method

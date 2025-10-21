@@ -1,0 +1,17 @@
+@startuml
+'https://plantuml.com/state-diagram
+hide empty description
+
+[*] --> UNKNOWN
+UNKNOWN --> PRELOADED: preload
+UNKNOWN --> ATTACHED: attachTo
+PRELOADED --> RELEASED: cancelPreload
+PRELOADED: 预加载专用
+PRELOADED --> ATTACHED: attachTo
+ATTACHED --> WILL_ATTACH: detachFrom&registerSessionObserverTag
+WILL_ATTACH --> ATTACHED: attachTo
+WILL_ATTACH: 临时状态被业务复用注册，等待被attach
+WILL_ATTACH --> RELEASED: unregisterSessionObserverTag
+ATTACHED --> RELEASED: detachFrom or release
+RELEASED --> [*]
+@enduml

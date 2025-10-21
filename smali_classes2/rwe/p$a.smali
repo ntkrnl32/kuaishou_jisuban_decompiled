@@ -1,0 +1,96 @@
+.class public synthetic Lrwe/p$a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lrwe/p;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1009
+    name = null
+.end annotation
+
+
+# static fields
+.field public static final synthetic a:[I
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    .line 786432
+    invoke-static {}, Lcom/yxcorp/gifshow/events/OpenDetailAtlasType;->values()[Lcom/yxcorp/gifshow/events/OpenDetailAtlasType;
+
+    .line 786433
+    .line 786434
+    .line 786435
+    move-result-object v0
+
+    .line 786436
+    array-length v0, v0
+
+    .line 786437
+    new-array v0, v0, [I
+
+    .line 786438
+    .line 786439
+    sput-object v0, Lrwe/p$a;->a:[I
+
+    .line 786440
+    .line 786441
+    :try_start_0
+    sget-object v1, Lcom/yxcorp/gifshow/events/OpenDetailAtlasType;->CAPTION_OR_COMMENT:Lcom/yxcorp/gifshow/events/OpenDetailAtlasType;
+
+    .line 786442
+    .line 786443
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 786444
+    .line 786445
+    .line 786446
+    move-result v1
+
+    .line 786447
+    const/4 v2, 0x1
+
+    .line 786448
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 786449
+    .line 786450
+    :catch_0
+    :try_start_1
+    sget-object v0, Lrwe/p$a;->a:[I
+
+    .line 786451
+    .line 786452
+    sget-object v1, Lcom/yxcorp/gifshow/events/OpenDetailAtlasType;->PICTURE_ICON:Lcom/yxcorp/gifshow/events/OpenDetailAtlasType;
+
+    .line 786453
+    .line 786454
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 786455
+    .line 786456
+    .line 786457
+    move-result v1
+
+    .line 786458
+    const/4 v2, 0x2
+
+    .line 786459
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 786460
+    .line 786461
+    :catch_1
+    return-void
+.end method

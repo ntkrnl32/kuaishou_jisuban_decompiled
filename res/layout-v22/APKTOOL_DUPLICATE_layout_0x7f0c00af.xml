@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/root" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07026b" n1:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:layout_gravity="right" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005d" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005d" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07020c" />
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <ImageView n1:layout_gravity="center" n1:id="@id/image_view" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f0600f1" n1:layout_height="0.0dip" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070281" n1:layout_weight="72.0" />
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="8.0" />
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050101" n1:gravity="center" n1:layout_gravity="center" n1:id="@id/text_view" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:text="登录查看精彩视频" n1:textFontWeight="600" />
+        <FrameLayout n1:layout_width="fill_parent" n1:layout_height="0.0dip" n1:layout_weight="12.0" />
+        <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:gravity="center" n1:layout_gravity="center_horizontal" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07025b" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060069" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:text="打开快手" n1:layout_alignParentBottom="true" n1:textFontWeight="500" />
+    </LinearLayout>
+</FrameLayout>

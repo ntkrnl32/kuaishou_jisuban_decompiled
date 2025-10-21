@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout n1:theme="@style/APKTOOL_DUPLICATE_style_0x7f120137" n1:id="@id/root_widget" n1:layout_width="168.0dip" n1:layout_height="168.0dip" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:id="@id/widget_background" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700ff" />
+    <TextView n1:textSize="16.0dip" n1:textStyle="bold" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050022" n1:id="@id/appwidget_text" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="16.0dip" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f110039" />
+    <RelativeLayout n1:orientation="horizontal" n1:id="@id/info_container" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070184" n1:paddingLeft="8.0dip" n1:paddingBottom="10.0dip" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:layout_marginLeft="12.0dip" n1:layout_marginTop="15.0dip" n1:layout_marginRight="12.0dip" n1:layout_marginBottom="12.0dip" n1:layout_below="@id/appwidget_text" n1:layout_centerInParent="true">
+        <ImageView n1:id="@id/item_icon" n1:layout_width="41.0dip" n1:layout_height="41.0dip" n1:layout_marginTop="12.0dip" n1:layout_alignParentLeft="true" />
+        <LinearLayout n1:gravity="center_vertical" n1:layout_width="wrap_content" n1:layout_height="40.0dip" n1:layout_marginLeft="5.0dip" n1:layout_marginTop="12.0dip" n1:layout_toEndOf="@id/item_icon">
+            <TextView n1:textSize="14.0dip" n1:textStyle="bold" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050022" n1:id="@id/item_title" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="73.0dip" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f110033" n1:maxLines="2" />
+            <ImageView n1:id="@id/item_arrow" n1:layout_width="14.0dip" n1:layout_height="14.0dip" n1:layout_marginTop="1.0dip" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070102" />
+        </LinearLayout>
+        <LinearLayout n1:id="@id/item_position_desc" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="5.0dip" n1:layout_below="@id/item_icon">
+            <ImageView n1:layout_gravity="center_vertical" n1:id="@id/item_position_icon" n1:visibility="gone" n1:layout_width="11.0dip" n1:layout_height="11.0dip" n1:layout_marginTop="1.0dip" n1:layout_marginRight="2.0dip" />
+            <TextView n1:textSize="12.0dip" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050022" n1:ellipsize="end" n1:id="@id/item_position" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxWidth="128.0dip" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f110033" n1:maxLines="1" />
+        </LinearLayout>
+        <TextView n1:textSize="12.0dip" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f05003f" n1:id="@id/update_time" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:layout_marginTop="1.0dip" n1:text="@string/APKTOOL_DUPLICATE_string_0x7f110012" n1:layout_below="@id/item_position_desc" />
+    </RelativeLayout>
+</RelativeLayout>

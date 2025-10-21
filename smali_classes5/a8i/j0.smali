@@ -1,0 +1,57 @@
+.class public final synthetic La8i/j0;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lhek/r;
+
+
+# static fields
+.field public static final synthetic b:La8i/j0;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, La8i/j0;
+
+    invoke-direct {v0}, La8i/j0;-><init>()V
+
+    sput-object v0, La8i/j0;->b:La8i/j0;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final test(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 16908288
+    check-cast p1, Lr5i/c;
+
+    .line 16908289
+    .line 16908290
+    invoke-virtual {p1}, Lr5i/c;->a()Z
+
+    .line 16908291
+    .line 16908292
+    .line 16908293
+    move-result p1
+
+    .line 16908294
+    xor-int/lit8 p1, p1, 0x1
+
+    .line 16908295
+    .line 16908296
+    return p1
+.end method

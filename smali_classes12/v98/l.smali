@@ -1,0 +1,85 @@
+.class public final Lv98/l;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# static fields
+.field public static final a:Landroid/content/SharedPreferences;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    .line 65536
+    invoke-static {}, Lgqc/b;->b()Ljava/lang/Object;
+
+    .line 65537
+    .line 65538
+    .line 65539
+    move-result-object v0
+
+    .line 65540
+    check-cast v0, Landroid/content/SharedPreferences;
+
+    .line 65541
+    .line 65542
+    sput-object v0, Lv98/l;->a:Landroid/content/SharedPreferences;
+
+    .line 65543
+    .line 65544
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 65536
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 65537
+    .line 65538
+    .line 65539
+    return-void
+.end method
+
+.method public static a(Lcom/kwai/feature/api/danmaku/startup/DanmakuHostStartupConfig;)V
+    .locals 2
+
+    .line 17104896
+    sget-object v0, Lv98/l;->a:Landroid/content/SharedPreferences;
+
+    .line 17104897
+    .line 17104898
+    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    .line 17104899
+    .line 17104900
+    .line 17104901
+    move-result-object v0
+
+    .line 17104902
+    invoke-static {p0}, Lgqc/b;->g(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 17104903
+    .line 17104904
+    .line 17104905
+    move-result-object p0
+
+    .line 17104906
+    const-string v1, "danmakuHostStartupConfig"
+
+    .line 17104907
+    .line 17104908
+    invoke-interface {v0, v1, p0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 17104909
+    .line 17104910
+    .line 17104911
+    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    .line 17104912
+    .line 17104913
+    .line 17104914
+    return-void
+.end method

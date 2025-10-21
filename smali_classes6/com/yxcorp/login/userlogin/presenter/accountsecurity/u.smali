@@ -1,0 +1,195 @@
+.class public Lcom/yxcorp/login/userlogin/presenter/accountsecurity/u;
+.super Lcom/smile/gifmaker/mvps/presenter/PresenterV2;
+.source "kSourceFile"
+
+
+# instance fields
+.field public t:Landroid/view/View;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 65536
+    invoke-direct {p0}, Lcom/smile/gifmaker/mvps/presenter/PresenterV2;-><init>()V
+
+    .line 65537
+    .line 65538
+    .line 65539
+    return-void
+.end method
+
+
+# virtual methods
+.method public doBindView(Landroid/view/View;)V
+    .locals 2
+
+    .line 17235968
+    const-class v0, Lcom/yxcorp/login/userlogin/presenter/accountsecurity/u;
+
+    .line 17235969
+    .line 17235970
+    const-string v1, "1"
+
+    .line 17235971
+    .line 17235972
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 17235973
+    .line 17235974
+    .line 17235975
+    move-result v0
+
+    .line 17235976
+    if-eqz v0, :cond_0
+
+    .line 17235977
+    .line 17235978
+    return-void
+
+    .line 17235979
+    :cond_0
+    const v0, 0x7f09208b
+
+    .line 17235980
+    .line 17235981
+    .line 17235982
+    invoke-static {p1, v0}, Ly4k/l1;->f(Landroid/view/View;I)Landroid/view/View;
+
+    .line 17235983
+    .line 17235984
+    .line 17235985
+    move-result-object p1
+
+    .line 17235986
+    iput-object p1, p0, Lcom/yxcorp/login/userlogin/presenter/accountsecurity/u;->t:Landroid/view/View;
+
+    .line 17235987
+    .line 17235988
+    return-void
+.end method
+
+.method public xe()V
+    .locals 5
+
+    .line 917504
+    const-class v0, Lcom/yxcorp/login/userlogin/presenter/accountsecurity/u;
+
+    .line 917505
+    .line 917506
+    const-string v1, "2"
+
+    .line 917507
+    .line 917508
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoid(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 917509
+    .line 917510
+    .line 917511
+    move-result v0
+
+    .line 917512
+    if-eqz v0, :cond_0
+
+    .line 917513
+    .line 917514
+    return-void
+
+    .line 917515
+    :cond_0
+    const-class v0, Lcom/kwai/social/startup/relation/model/AccountFreezeConfig;
+
+    .line 917516
+    .line 917517
+    invoke-static {v0}, Lq97/a;->a(Ljava/lang/reflect/Type;)Lcom/kwai/social/startup/relation/model/AccountFreezeConfig;
+
+    .line 917518
+    .line 917519
+    .line 917520
+    move-result-object v0
+
+    .line 917521
+    if-eqz v0, :cond_3
+
+    .line 917522
+    .line 917523
+    iget-object v1, v0, Lcom/kwai/social/startup/relation/model/AccountFreezeConfig;->mUnFreezeUrl:Ljava/lang/String;
+
+    .line 917524
+    .line 917525
+    invoke-static {v1}, Lcom/yxcorp/utility/TextUtils;->z(Ljava/lang/CharSequence;)Z
+
+    .line 917526
+    .line 917527
+    .line 917528
+    move-result v1
+
+    .line 917529
+    if-nez v1, :cond_1
+
+    .line 917530
+    .line 917531
+    const/4 v2, 0x0
+
+    .line 917532
+    const-string v3, "ACCOUNT_FREEZE_OR_UNFREEZE"
+
+    .line 917533
+    .line 917534
+    const-string v4, "account_unfreeze"
+
+    .line 917535
+    .line 917536
+    invoke-static {v3, v4, v2}, Lafj/o;->b(Ljava/lang/String;Ljava/lang/String;Lcom/kuaishou/client/log/content/packages/nano/ClientContent$ContentPackage;)V
+
+    .line 917537
+    .line 917538
+    .line 917539
+    :cond_1
+    iget-object v2, p0, Lcom/yxcorp/login/userlogin/presenter/accountsecurity/u;->t:Landroid/view/View;
+
+    .line 917540
+    .line 917541
+    if-eqz v1, :cond_2
+
+    .line 917542
+    .line 917543
+    const/16 v1, 0x8
+
+    .line 917544
+    .line 917545
+    goto :goto_0
+
+    .line 917546
+    :cond_2
+    const/4 v1, 0x0
+
+    .line 917547
+    :goto_0
+    invoke-virtual {v2, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 917548
+    .line 917549
+    .line 917550
+    iget-object v1, p0, Lcom/yxcorp/login/userlogin/presenter/accountsecurity/u;->t:Landroid/view/View;
+
+    .line 917551
+    .line 917552
+    new-instance v2, Lsfj/j0;
+
+    .line 917553
+    .line 917554
+    invoke-direct {v2, p0, v0}, Lsfj/j0;-><init>(Lcom/yxcorp/login/userlogin/presenter/accountsecurity/u;Lcom/kwai/social/startup/relation/model/AccountFreezeConfig;)V
+
+    .line 917555
+    .line 917556
+    .line 917557
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 917558
+    .line 917559
+    .line 917560
+    :cond_3
+    return-void
+.end method

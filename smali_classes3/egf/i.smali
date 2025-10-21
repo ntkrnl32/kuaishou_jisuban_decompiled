@@ -1,0 +1,169 @@
+.class public final synthetic Legf/i;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lqfk/a;
+
+
+# instance fields
+.field public final synthetic b:Legf/j;
+
+
+# direct methods
+.method public synthetic constructor <init>(Legf/j;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Legf/i;->b:Legf/j;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 6
+
+    .line 65536
+    iget-object v0, p0, Legf/i;->b:Legf/j;
+
+    .line 65537
+    .line 65538
+    const-class v1, Legf/j;
+
+    .line 65539
+    .line 65540
+    const/4 v2, 0x0
+
+    .line 65541
+    const-string v3, "10"
+
+    .line 65542
+    .line 65543
+    invoke-static {v0, v2, v1, v3}, Lcom/kwai/robust/PatchProxy;->applyOneRefsWithListener(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 65544
+    .line 65545
+    .line 65546
+    move-result-object v4
+
+    .line 65547
+    const-class v5, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 65548
+    .line 65549
+    if-eq v4, v5, :cond_0
+
+    .line 65550
+    .line 65551
+    check-cast v4, Ltek/q1;
+
+    .line 65552
+    .line 65553
+    goto :goto_2
+
+    .line 65554
+    :cond_0
+    const-string v4, "this$0"
+
+    .line 65555
+    .line 65556
+    invoke-static {v0, v4}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 65557
+    .line 65558
+    .line 65559
+    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 65560
+    .line 65561
+    .line 65562
+    const-string v4, "7"
+
+    .line 65563
+    .line 65564
+    invoke-static {v0, v1, v4}, Lcom/kwai/robust/PatchProxy;->applyVoid(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 65565
+    .line 65566
+    .line 65567
+    move-result v4
+
+    .line 65568
+    if-eqz v4, :cond_1
+
+    .line 65569
+    .line 65570
+    goto :goto_1
+
+    .line 65571
+    :cond_1
+    iget-object v4, v0, Legf/j;->w:Lcom/kwai/library/groot/api/viewmodel/SlidePlayViewModel;
+
+    .line 65572
+    .line 65573
+    if-eqz v4, :cond_2
+
+    .line 65574
+    .line 65575
+    invoke-virtual {v4}, Lcom/kwai/library/groot/api/viewmodel/SlidePlayViewModel;->J0()Lp7a/g;
+
+    .line 65576
+    .line 65577
+    .line 65578
+    move-result-object v4
+
+    .line 65579
+    goto :goto_0
+
+    .line 65580
+    :cond_2
+    move-object v4, v2
+
+    .line 65581
+    :goto_0
+    instance-of v5, v4, Ldye/c;
+
+    .line 65582
+    .line 65583
+    if-eqz v5, :cond_3
+
+    .line 65584
+    .line 65585
+    move-object v2, v4
+
+    .line 65586
+    check-cast v2, Ldye/c;
+
+    .line 65587
+    .line 65588
+    :cond_3
+    if-eqz v2, :cond_4
+
+    .line 65589
+    .line 65590
+    iget-object v0, v0, Legf/j;->u:Ldye/c$a;
+
+    .line 65591
+    .line 65592
+    invoke-virtual {v2, v0}, Ldye/c;->B1(Ldye/c$a;)V
+
+    .line 65593
+    .line 65594
+    .line 65595
+    :cond_4
+    :goto_1
+    sget-object v4, Ltek/q1;->a:Ltek/q1;
+
+    .line 65596
+    .line 65597
+    invoke-static {v1, v3}, Lcom/kwai/robust/PatchProxy;->onMethodExit(Ljava/lang/Class;Ljava/lang/String;)V
+
+    .line 65598
+    .line 65599
+    .line 65600
+    :goto_2
+    return-object v4
+.end method

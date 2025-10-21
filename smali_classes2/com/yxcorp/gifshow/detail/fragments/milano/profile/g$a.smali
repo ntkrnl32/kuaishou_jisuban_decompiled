@@ -1,0 +1,408 @@
+.class public Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g$a;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lcx7/b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;
+
+
+# direct methods
+.method public constructor <init>(Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;)V
+    .locals 0
+
+    .line 16777216
+    iput-object p1, p0, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g$a;->b:Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;
+
+    .line 16777217
+    .line 16777218
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 16777219
+    .line 16777220
+    .line 16777221
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic a(Lcom/yxcorp/gifshow/entity/QPhoto;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lcx7/a;->c(Lcx7/b;Lcom/yxcorp/gifshow/entity/QPhoto;)V
+
+    return-void
+.end method
+
+.method public c(Lcom/yxcorp/gifshow/entity/QPhoto;)V
+    .locals 3
+
+    .line 18022400
+    const-class v0, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g$a;
+
+    .line 18022401
+    .line 18022402
+    const-string v1, "1"
+
+    .line 18022403
+    .line 18022404
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 18022405
+    .line 18022406
+    .line 18022407
+    move-result p1
+
+    .line 18022408
+    if-eqz p1, :cond_0
+
+    .line 18022409
+    .line 18022410
+    return-void
+
+    .line 18022411
+    :cond_0
+    iget-object p1, p0, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g$a;->b:Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;
+
+    .line 18022412
+    .line 18022413
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 18022414
+    .line 18022415
+    .line 18022416
+    const-class v0, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;
+
+    .line 18022417
+    .line 18022418
+    const-string v1, "4"
+
+    .line 18022419
+    .line 18022420
+    invoke-static {p1, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoid(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 18022421
+    .line 18022422
+    .line 18022423
+    move-result v0
+
+    .line 18022424
+    if-eqz v0, :cond_1
+
+    .line 18022425
+    .line 18022426
+    goto/16 :goto_1
+
+    .line 18022427
+    .line 18022428
+    :cond_1
+    iget-object v0, p1, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->w:Lcp7/a;
+
+    .line 18022429
+    .line 18022430
+    iget-boolean v0, v0, Lcp7/a;->d:Z
+
+    .line 18022431
+    .line 18022432
+    if-eqz v0, :cond_2
+
+    .line 18022433
+    .line 18022434
+    const/16 v0, 0x8
+
+    .line 18022435
+    .line 18022436
+    invoke-virtual {p1, v0}, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->Je(I)V
+
+    .line 18022437
+    .line 18022438
+    .line 18022439
+    goto/16 :goto_1
+
+    .line 18022440
+    .line 18022441
+    :cond_2
+    const/4 v0, 0x0
+
+    .line 18022442
+    invoke-virtual {p1, v0}, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->Je(I)V
+
+    .line 18022443
+    .line 18022444
+    .line 18022445
+    iget-object v0, p1, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->u:Lcom/yxcorp/gifshow/entity/QPhoto;
+
+    .line 18022446
+    .line 18022447
+    if-eqz v0, :cond_7
+
+    .line 18022448
+    .line 18022449
+    invoke-virtual {v0}, Lcom/yxcorp/gifshow/entity/QPhoto;->getUser()Lcom/kwai/framework/model/user/User;
+
+    .line 18022450
+    .line 18022451
+    .line 18022452
+    move-result-object v0
+
+    .line 18022453
+    if-eqz v0, :cond_7
+
+    .line 18022454
+    .line 18022455
+    iget-object v0, p1, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->u:Lcom/yxcorp/gifshow/entity/QPhoto;
+
+    .line 18022456
+    .line 18022457
+    invoke-virtual {v0}, Lcom/yxcorp/gifshow/entity/QPhoto;->getUser()Lcom/kwai/framework/model/user/User;
+
+    .line 18022458
+    .line 18022459
+    .line 18022460
+    move-result-object v0
+
+    .line 18022461
+    invoke-virtual {v0}, Lcom/kwai/framework/model/user/User;->isMale()Z
+
+    .line 18022462
+    .line 18022463
+    .line 18022464
+    move-result v0
+
+    .line 18022465
+    if-eqz v0, :cond_3
+
+    .line 18022466
+    .line 18022467
+    const v0, 0x7f113999
+
+    .line 18022468
+    .line 18022469
+    .line 18022470
+    goto :goto_0
+
+    .line 18022471
+    :cond_3
+    const v0, 0x7f113998
+
+    .line 18022472
+    .line 18022473
+    .line 18022474
+    :goto_0
+    invoke-static {}, Lcom/kwai/framework/model/user/QCurrentUser;->me()Lcom/kwai/framework/model/user/QCurrentUser;
+
+    .line 18022475
+    .line 18022476
+    .line 18022477
+    move-result-object v1
+
+    .line 18022478
+    invoke-virtual {v1}, Lcom/kwai/framework/model/user/QCurrentUser;->isLogined()Z
+
+    .line 18022479
+    .line 18022480
+    .line 18022481
+    move-result v1
+
+    .line 18022482
+    if-eqz v1, :cond_4
+
+    .line 18022483
+    .line 18022484
+    iget-object v1, p1, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->u:Lcom/yxcorp/gifshow/entity/QPhoto;
+
+    .line 18022485
+    .line 18022486
+    invoke-virtual {v1}, Lcom/yxcorp/gifshow/entity/QPhoto;->getUser()Lcom/kwai/framework/model/user/User;
+
+    .line 18022487
+    .line 18022488
+    .line 18022489
+    move-result-object v1
+
+    .line 18022490
+    iget-object v1, v1, Lcom/kwai/framework/model/user/User;->mId:Ljava/lang/String;
+
+    .line 18022491
+    .line 18022492
+    invoke-static {}, Lcom/kwai/framework/model/user/QCurrentUser;->me()Lcom/kwai/framework/model/user/QCurrentUser;
+
+    .line 18022493
+    .line 18022494
+    .line 18022495
+    move-result-object v2
+
+    .line 18022496
+    invoke-virtual {v2}, Lcom/kwai/framework/model/user/QCurrentUser;->getId()Ljava/lang/String;
+
+    .line 18022497
+    .line 18022498
+    .line 18022499
+    move-result-object v2
+
+    .line 18022500
+    invoke-static {v1, v2}, Lcom/yxcorp/utility/TextUtils;->m(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    .line 18022501
+    .line 18022502
+    .line 18022503
+    move-result v1
+
+    .line 18022504
+    if-eqz v1, :cond_4
+
+    .line 18022505
+    .line 18022506
+    const v0, 0x7f110025
+
+    .line 18022507
+    .line 18022508
+    .line 18022509
+    :cond_4
+    invoke-static {}, Lww7/m;->a()Z
+
+    .line 18022510
+    .line 18022511
+    .line 18022512
+    move-result v1
+
+    .line 18022513
+    if-eqz v1, :cond_5
+
+    .line 18022514
+    .line 18022515
+    const v0, 0x7f112a83
+
+    .line 18022516
+    .line 18022517
+    .line 18022518
+    :cond_5
+    iget-object v1, p1, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->x:Lcom/kwai/library/groot/api/viewmodel/SlidePlayViewModel;
+
+    .line 18022519
+    .line 18022520
+    invoke-virtual {v1}, Lcom/kwai/library/groot/api/viewmodel/SlidePlayViewModel;->a()Z
+
+    .line 18022521
+    .line 18022522
+    .line 18022523
+    move-result v1
+
+    .line 18022524
+    if-eqz v1, :cond_6
+
+    .line 18022525
+    .line 18022526
+    iget-object v1, p1, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->u:Lcom/yxcorp/gifshow/entity/QPhoto;
+
+    .line 18022527
+    .line 18022528
+    invoke-virtual {v1}, Lcom/yxcorp/gifshow/entity/QPhoto;->getCommonMeta()Lcom/kuaishou/android/model/mix/CommonMeta;
+
+    .line 18022529
+    .line 18022530
+    .line 18022531
+    move-result-object v1
+
+    .line 18022532
+    if-eqz v1, :cond_6
+
+    .line 18022533
+    .line 18022534
+    iget-object v1, p1, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->u:Lcom/yxcorp/gifshow/entity/QPhoto;
+
+    .line 18022535
+    .line 18022536
+    invoke-virtual {v1}, Lcom/yxcorp/gifshow/entity/QPhoto;->getCommonMeta()Lcom/kuaishou/android/model/mix/CommonMeta;
+
+    .line 18022537
+    .line 18022538
+    .line 18022539
+    move-result-object v1
+
+    .line 18022540
+    iget-boolean v1, v1, Lcom/kuaishou/android/model/mix/CommonMeta;->mIsProfileRecoPhoto:Z
+
+    .line 18022541
+    .line 18022542
+    if-nez v1, :cond_7
+
+    .line 18022543
+    .line 18022544
+    :cond_6
+    iget-object v1, p1, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->z:Lax7/o;
+
+    .line 18022545
+    .line 18022546
+    invoke-static {v0}, Lsvi/q1;->q(I)Ljava/lang/String;
+
+    .line 18022547
+    .line 18022548
+    .line 18022549
+    move-result-object v0
+
+    .line 18022550
+    invoke-virtual {v1, v0}, Lax7/o;->b(Ljava/lang/String;)V
+
+    .line 18022551
+    .line 18022552
+    .line 18022553
+    :cond_7
+    iget-object v0, p1, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->t:Lww7/i;
+
+    .line 18022554
+    .line 18022555
+    iget-object v0, v0, Lww7/i;->p:Lcom/kwai/feed/uiturbo/ext/viewcombin/b;
+
+    .line 18022556
+    .line 18022557
+    sget-object v1, Lwy8/e;->x:Lwy8/e;
+
+    .line 18022558
+    .line 18022559
+    new-instance v2, Lwoe/p;
+
+    .line 18022560
+    .line 18022561
+    invoke-direct {v2, p1}, Lwoe/p;-><init>(Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;)V
+
+    .line 18022562
+    .line 18022563
+    .line 18022564
+    invoke-virtual {v0, v1, v2}, Lcom/kwai/feed/uiturbo/ext/viewcombin/b;->m(Lwy8/e;Ljava/lang/Object;)V
+
+    .line 18022565
+    .line 18022566
+    .line 18022567
+    :goto_1
+    return-void
+.end method
+
+.method public e(Lcom/yxcorp/gifshow/entity/QPhoto;)V
+    .locals 1
+
+    .line 16777216
+    iget-object v0, p0, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g$a;->b:Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;
+
+    .line 16777217
+    .line 16777218
+    iput-object p1, v0, Lcom/yxcorp/gifshow/detail/fragments/milano/profile/g;->u:Lcom/yxcorp/gifshow/entity/QPhoto;
+
+    .line 16777219
+    .line 16777220
+    return-void
+.end method

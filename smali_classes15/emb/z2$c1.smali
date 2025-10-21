@@ -1,0 +1,108 @@
+.class public final Lemb/z2$c1;
+.super Llkb/a;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lemb/z2;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Llkb/a;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Lo2a/c;
+    .locals 2
+
+    .line 327680
+    const-class v0, Lemb/z2$c1;
+
+    .line 327681
+    .line 327682
+    const-string v1, "1"
+
+    .line 327683
+    .line 327684
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 327685
+    .line 327686
+    .line 327687
+    move-result-object v0
+
+    .line 327688
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 327689
+    .line 327690
+    if-eq v0, v1, :cond_0
+
+    .line 327691
+    .line 327692
+    check-cast v0, Lo2a/c;
+
+    .line 327693
+    .line 327694
+    return-object v0
+
+    .line 327695
+    :cond_0
+    sget-object v0, Ls2a/a;->a:Ls2a/a;
+
+    .line 327696
+    .line 327697
+    invoke-virtual {v0}, Ls2a/a;->i()Lo2a/c;
+
+    .line 327698
+    .line 327699
+    .line 327700
+    move-result-object v0
+
+    .line 327701
+    return-object v0
+.end method
+
+.method public b()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "MERCHANT_LIVING"
+
+    return-object v0
+.end method
+
+.method public f()I
+    .locals 1
+
+    const/16 v0, 0xb
+
+    return v0
+.end method
+
+.method public i()I
+    .locals 1
+
+    .line 0
+    sget v0, Lemb/a3;->d0:I
+
+    .line 1
+    .line 2
+    return v0
+.end method

@@ -1,0 +1,1495 @@
+.class public final Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+.super Lcom/google/protobuf/nano/MessageNano;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Action"
+.end annotation
+
+
+# static fields
+.field public static volatile _emptyArray:[Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+
+# instance fields
+.field public entryCase_:I
+
+.field public entry_:Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 0
+    invoke-direct {p0}, Lcom/google/protobuf/nano/MessageNano;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    iput v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->clear()Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public static emptyArray()[Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 2
+
+    .line 0
+    sget-object v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->_emptyArray:[Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 1
+    .line 2
+    if-nez v0, :cond_1
+
+    .line 3
+    .line 4
+    sget-object v0, Lcom/google/protobuf/nano/InternalNano;->LAZY_INIT_LOCK:Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    monitor-enter v0
+
+    .line 7
+    :try_start_0
+    sget-object v1, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->_emptyArray:[Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 8
+    .line 9
+    if-nez v1, :cond_0
+
+    .line 10
+    .line 11
+    const/4 v1, 0x0
+
+    .line 12
+    new-array v1, v1, [Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 13
+    .line 14
+    sput-object v1, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->_emptyArray:[Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 15
+    .line 16
+    :cond_0
+    monitor-exit v0
+
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :catchall_0
+    move-exception v1
+
+    .line 19
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 20
+    throw v1
+
+    .line 21
+    :cond_1
+    :goto_0
+    sget-object v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->_emptyArray:[Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 22
+    .line 23
+    return-object v0
+.end method
+
+.method public static parseFrom(Lcom/google/protobuf/nano/CodedInputByteBufferNano;)Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 16908288
+    new-instance v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 16908289
+    .line 16908290
+    invoke-direct {v0}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;-><init>()V
+
+    .line 16908291
+    .line 16908292
+    .line 16908293
+    invoke-virtual {v0, p0}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->mergeFrom(Lcom/google/protobuf/nano/CodedInputByteBufferNano;)Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 16908294
+    .line 16908295
+    .line 16908296
+    move-result-object p0
+
+    .line 16908297
+    return-object p0
+.end method
+
+.method public static parseFrom([B)Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/google/protobuf/nano/InvalidProtocolBufferNanoException;
+        }
+    .end annotation
+
+    .line 17039360
+    new-instance v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 17039361
+    .line 17039362
+    invoke-direct {v0}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;-><init>()V
+
+    .line 17039363
+    .line 17039364
+    .line 17039365
+    invoke-static {v0, p0}, Lcom/google/protobuf/nano/MessageNano;->mergeFrom(Lcom/google/protobuf/nano/MessageNano;[B)Lcom/google/protobuf/nano/MessageNano;
+
+    .line 17039366
+    .line 17039367
+    .line 17039368
+    move-result-object p0
+
+    .line 17039369
+    check-cast p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 17039370
+    .line 17039371
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public clear()Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 1
+
+    .line 0
+    invoke-virtual {p0}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->clearEntry()Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 1
+    .line 2
+    .line 3
+    const/4 v0, -0x1
+
+    .line 4
+    iput v0, p0, Lcom/google/protobuf/nano/MessageNano;->cachedSize:I
+
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public clearEntry()Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 1
+
+    .line 0
+    const/4 v0, 0x0
+
+    .line 1
+    iput v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    iput-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public computeSerializedSize()I
+    .locals 3
+
+    .line 65536
+    invoke-super {p0}, Lcom/google/protobuf/nano/MessageNano;->computeSerializedSize()I
+
+    .line 65537
+    .line 65538
+    .line 65539
+    move-result v0
+
+    .line 65540
+    iget v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 65541
+    .line 65542
+    const/4 v2, 0x1
+
+    .line 65543
+    if-ne v1, v2, :cond_0
+
+    .line 65544
+    .line 65545
+    iget-object v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 65546
+    .line 65547
+    check-cast v1, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 65548
+    .line 65549
+    invoke-static {v2, v1}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->computeMessageSize(ILcom/google/protobuf/nano/MessageNano;)I
+
+    .line 65550
+    .line 65551
+    .line 65552
+    move-result v1
+
+    .line 65553
+    add-int/2addr v0, v1
+
+    .line 65554
+    :cond_0
+    iget v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 65555
+    .line 65556
+    const/4 v2, 0x2
+
+    .line 65557
+    if-ne v1, v2, :cond_1
+
+    .line 65558
+    .line 65559
+    iget-object v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 65560
+    .line 65561
+    check-cast v1, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 65562
+    .line 65563
+    invoke-static {v2, v1}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->computeMessageSize(ILcom/google/protobuf/nano/MessageNano;)I
+
+    .line 65564
+    .line 65565
+    .line 65566
+    move-result v1
+
+    .line 65567
+    add-int/2addr v0, v1
+
+    .line 65568
+    :cond_1
+    iget v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 65569
+    .line 65570
+    const/4 v2, 0x3
+
+    .line 65571
+    if-ne v1, v2, :cond_2
+
+    .line 65572
+    .line 65573
+    iget-object v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 65574
+    .line 65575
+    check-cast v1, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 65576
+    .line 65577
+    invoke-static {v2, v1}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->computeMessageSize(ILcom/google/protobuf/nano/MessageNano;)I
+
+    .line 65578
+    .line 65579
+    .line 65580
+    move-result v1
+
+    .line 65581
+    add-int/2addr v0, v1
+
+    .line 65582
+    :cond_2
+    iget v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 65583
+    .line 65584
+    const/4 v2, 0x4
+
+    .line 65585
+    if-ne v1, v2, :cond_3
+
+    .line 65586
+    .line 65587
+    iget-object v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 65588
+    .line 65589
+    check-cast v1, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 65590
+    .line 65591
+    invoke-static {v2, v1}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->computeMessageSize(ILcom/google/protobuf/nano/MessageNano;)I
+
+    .line 65592
+    .line 65593
+    .line 65594
+    move-result v1
+
+    .line 65595
+    add-int/2addr v0, v1
+
+    .line 65596
+    :cond_3
+    iget v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 65597
+    .line 65598
+    const/4 v2, 0x5
+
+    .line 65599
+    if-ne v1, v2, :cond_4
+
+    .line 65600
+    .line 65601
+    iget-object v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 65602
+    .line 65603
+    check-cast v1, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 65604
+    .line 65605
+    invoke-static {v2, v1}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->computeMessageSize(ILcom/google/protobuf/nano/MessageNano;)I
+
+    .line 65606
+    .line 65607
+    .line 65608
+    move-result v1
+
+    .line 65609
+    add-int/2addr v0, v1
+
+    .line 65610
+    :cond_4
+    iget v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 65611
+    .line 65612
+    const/4 v2, 0x6
+
+    .line 65613
+    if-ne v1, v2, :cond_5
+
+    .line 65614
+    .line 65615
+    iget-object v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 65616
+    .line 65617
+    check-cast v1, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 65618
+    .line 65619
+    invoke-static {v2, v1}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->computeMessageSize(ILcom/google/protobuf/nano/MessageNano;)I
+
+    .line 65620
+    .line 65621
+    .line 65622
+    move-result v1
+
+    .line 65623
+    add-int/2addr v0, v1
+
+    .line 65624
+    :cond_5
+    return v0
+.end method
+
+.method public getEntryCase()I
+    .locals 1
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    return v0
+.end method
+
+.method public getFollow()Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionFollow;
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x1
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionFollow;
+
+    .line 8
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public getKwaiUrlJump()Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionKwaiUrlJump;
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x4
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionKwaiUrlJump;
+
+    .line 8
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public getLiveRouterJump()Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionLiveRouterJump;
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x6
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionLiveRouterJump;
+
+    .line 8
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public getOpenProfile()Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionOpenProfile;
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x3
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionOpenProfile;
+
+    .line 8
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public getShowMenu()Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionShowMenu;
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x2
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionShowMenu;
+
+    .line 8
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public getWebViewJump()Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionWebViewJump;
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x5
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionWebViewJump;
+
+    .line 8
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return-object v0
+.end method
+
+.method public hasFollow()Z
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x1
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    goto :goto_0
+
+    .line 6
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 7
+    :goto_0
+    return v1
+.end method
+
+.method public hasKwaiUrlJump()Z
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x4
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    :goto_0
+    return v0
+.end method
+
+.method public hasLiveRouterJump()Z
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x6
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    :goto_0
+    return v0
+.end method
+
+.method public hasOpenProfile()Z
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x3
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    :goto_0
+    return v0
+.end method
+
+.method public hasShowMenu()Z
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x2
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    :goto_0
+    return v0
+.end method
+
+.method public hasWebViewJump()Z
+    .locals 2
+
+    .line 0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 1
+    .line 2
+    const/4 v1, 0x5
+
+    .line 3
+    if-ne v0, v1, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    :goto_0
+    return v0
+.end method
+
+.method public bridge synthetic mergeFrom(Lcom/google/protobuf/nano/CodedInputByteBufferNano;)Lcom/google/protobuf/nano/MessageNano;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 16908288
+    invoke-virtual {p0, p1}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->mergeFrom(Lcom/google/protobuf/nano/CodedInputByteBufferNano;)Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+
+    .line 16908289
+    .line 16908290
+    .line 16908291
+    move-result-object p1
+
+    .line 16908292
+    return-object p1
+.end method
+
+.method public mergeFrom(Lcom/google/protobuf/nano/CodedInputByteBufferNano;)Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 17039360
+    :cond_0
+    :goto_0
+    invoke-virtual {p1}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readTag()I
+
+    .line 17039361
+    .line 17039362
+    .line 17039363
+    move-result v0
+
+    .line 17039364
+    if-eqz v0, :cond_d
+
+    .line 17039365
+    .line 17039366
+    const/16 v1, 0xa
+
+    .line 17039367
+    .line 17039368
+    if-eq v0, v1, :cond_b
+
+    .line 17039369
+    .line 17039370
+    const/16 v1, 0x12
+
+    .line 17039371
+    .line 17039372
+    if-eq v0, v1, :cond_9
+
+    .line 17039373
+    .line 17039374
+    const/16 v1, 0x1a
+
+    .line 17039375
+    .line 17039376
+    if-eq v0, v1, :cond_7
+
+    .line 17039377
+    .line 17039378
+    const/16 v1, 0x22
+
+    .line 17039379
+    .line 17039380
+    if-eq v0, v1, :cond_5
+
+    .line 17039381
+    .line 17039382
+    const/16 v1, 0x2a
+
+    .line 17039383
+    .line 17039384
+    if-eq v0, v1, :cond_3
+
+    .line 17039385
+    .line 17039386
+    const/16 v1, 0x32
+
+    .line 17039387
+    .line 17039388
+    if-eq v0, v1, :cond_1
+
+    .line 17039389
+    .line 17039390
+    invoke-static {p1, v0}, Lcom/google/protobuf/nano/WireFormatNano;->parseUnknownField(Lcom/google/protobuf/nano/CodedInputByteBufferNano;I)Z
+
+    .line 17039391
+    .line 17039392
+    .line 17039393
+    move-result v0
+
+    .line 17039394
+    if-nez v0, :cond_0
+
+    .line 17039395
+    .line 17039396
+    return-object p0
+
+    .line 17039397
+    :cond_1
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039398
+    .line 17039399
+    const/4 v1, 0x6
+
+    .line 17039400
+    if-eq v0, v1, :cond_2
+
+    .line 17039401
+    .line 17039402
+    new-instance v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionLiveRouterJump;
+
+    .line 17039403
+    .line 17039404
+    invoke-direct {v0}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionLiveRouterJump;-><init>()V
+
+    .line 17039405
+    .line 17039406
+    .line 17039407
+    iput-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039408
+    .line 17039409
+    :cond_2
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039410
+    .line 17039411
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 17039412
+    .line 17039413
+    invoke-virtual {p1, v0}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readMessage(Lcom/google/protobuf/nano/MessageNano;)V
+
+    .line 17039414
+    .line 17039415
+    .line 17039416
+    iput v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039417
+    .line 17039418
+    goto :goto_0
+
+    .line 17039419
+    :cond_3
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039420
+    .line 17039421
+    const/4 v1, 0x5
+
+    .line 17039422
+    if-eq v0, v1, :cond_4
+
+    .line 17039423
+    .line 17039424
+    new-instance v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionWebViewJump;
+
+    .line 17039425
+    .line 17039426
+    invoke-direct {v0}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionWebViewJump;-><init>()V
+
+    .line 17039427
+    .line 17039428
+    .line 17039429
+    iput-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039430
+    .line 17039431
+    :cond_4
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039432
+    .line 17039433
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 17039434
+    .line 17039435
+    invoke-virtual {p1, v0}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readMessage(Lcom/google/protobuf/nano/MessageNano;)V
+
+    .line 17039436
+    .line 17039437
+    .line 17039438
+    iput v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039439
+    .line 17039440
+    goto :goto_0
+
+    .line 17039441
+    :cond_5
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039442
+    .line 17039443
+    const/4 v1, 0x4
+
+    .line 17039444
+    if-eq v0, v1, :cond_6
+
+    .line 17039445
+    .line 17039446
+    new-instance v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionKwaiUrlJump;
+
+    .line 17039447
+    .line 17039448
+    invoke-direct {v0}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionKwaiUrlJump;-><init>()V
+
+    .line 17039449
+    .line 17039450
+    .line 17039451
+    iput-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039452
+    .line 17039453
+    :cond_6
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039454
+    .line 17039455
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 17039456
+    .line 17039457
+    invoke-virtual {p1, v0}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readMessage(Lcom/google/protobuf/nano/MessageNano;)V
+
+    .line 17039458
+    .line 17039459
+    .line 17039460
+    iput v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039461
+    .line 17039462
+    goto :goto_0
+
+    .line 17039463
+    :cond_7
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039464
+    .line 17039465
+    const/4 v1, 0x3
+
+    .line 17039466
+    if-eq v0, v1, :cond_8
+
+    .line 17039467
+    .line 17039468
+    new-instance v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionOpenProfile;
+
+    .line 17039469
+    .line 17039470
+    invoke-direct {v0}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionOpenProfile;-><init>()V
+
+    .line 17039471
+    .line 17039472
+    .line 17039473
+    iput-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039474
+    .line 17039475
+    :cond_8
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039476
+    .line 17039477
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 17039478
+    .line 17039479
+    invoke-virtual {p1, v0}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readMessage(Lcom/google/protobuf/nano/MessageNano;)V
+
+    .line 17039480
+    .line 17039481
+    .line 17039482
+    iput v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039483
+    .line 17039484
+    goto :goto_0
+
+    .line 17039485
+    :cond_9
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039486
+    .line 17039487
+    const/4 v1, 0x2
+
+    .line 17039488
+    if-eq v0, v1, :cond_a
+
+    .line 17039489
+    .line 17039490
+    new-instance v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionShowMenu;
+
+    .line 17039491
+    .line 17039492
+    invoke-direct {v0}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionShowMenu;-><init>()V
+
+    .line 17039493
+    .line 17039494
+    .line 17039495
+    iput-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039496
+    .line 17039497
+    :cond_a
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039498
+    .line 17039499
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 17039500
+    .line 17039501
+    invoke-virtual {p1, v0}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readMessage(Lcom/google/protobuf/nano/MessageNano;)V
+
+    .line 17039502
+    .line 17039503
+    .line 17039504
+    iput v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039505
+    .line 17039506
+    goto/16 :goto_0
+
+    .line 17039507
+    .line 17039508
+    :cond_b
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039509
+    .line 17039510
+    const/4 v1, 0x1
+
+    .line 17039511
+    if-eq v0, v1, :cond_c
+
+    .line 17039512
+    .line 17039513
+    new-instance v0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionFollow;
+
+    .line 17039514
+    .line 17039515
+    invoke-direct {v0}, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionFollow;-><init>()V
+
+    .line 17039516
+    .line 17039517
+    .line 17039518
+    iput-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039519
+    .line 17039520
+    :cond_c
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 17039521
+    .line 17039522
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 17039523
+    .line 17039524
+    invoke-virtual {p1, v0}, Lcom/google/protobuf/nano/CodedInputByteBufferNano;->readMessage(Lcom/google/protobuf/nano/MessageNano;)V
+
+    .line 17039525
+    .line 17039526
+    .line 17039527
+    iput v1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 17039528
+    .line 17039529
+    goto/16 :goto_0
+
+    .line 17039530
+    .line 17039531
+    :cond_d
+    return-object p0
+.end method
+
+.method public setFollow(Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionFollow;)Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 1
+
+    .line 16908288
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16908289
+    .line 16908290
+    .line 16908291
+    const/4 v0, 0x1
+
+    .line 16908292
+    iput v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908293
+    .line 16908294
+    iput-object p1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908295
+    .line 16908296
+    return-object p0
+.end method
+
+.method public setKwaiUrlJump(Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionKwaiUrlJump;)Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 1
+
+    .line 16908288
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16908289
+    .line 16908290
+    .line 16908291
+    const/4 v0, 0x4
+
+    .line 16908292
+    iput v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908293
+    .line 16908294
+    iput-object p1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908295
+    .line 16908296
+    return-object p0
+.end method
+
+.method public setLiveRouterJump(Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionLiveRouterJump;)Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 1
+
+    .line 16908288
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16908289
+    .line 16908290
+    .line 16908291
+    const/4 v0, 0x6
+
+    .line 16908292
+    iput v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908293
+    .line 16908294
+    iput-object p1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908295
+    .line 16908296
+    return-object p0
+.end method
+
+.method public setOpenProfile(Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionOpenProfile;)Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 1
+
+    .line 16908288
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16908289
+    .line 16908290
+    .line 16908291
+    const/4 v0, 0x3
+
+    .line 16908292
+    iput v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908293
+    .line 16908294
+    iput-object p1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908295
+    .line 16908296
+    return-object p0
+.end method
+
+.method public setShowMenu(Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionShowMenu;)Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 1
+
+    .line 16908288
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16908289
+    .line 16908290
+    .line 16908291
+    const/4 v0, 0x2
+
+    .line 16908292
+    iput v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908293
+    .line 16908294
+    iput-object p1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908295
+    .line 16908296
+    return-object p0
+.end method
+
+.method public setWebViewJump(Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$ActionWebViewJump;)Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;
+    .locals 1
+
+    .line 16908288
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16908289
+    .line 16908290
+    .line 16908291
+    const/4 v0, 0x5
+
+    .line 16908292
+    iput v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908293
+    .line 16908294
+    iput-object p1, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908295
+    .line 16908296
+    return-object p0
+.end method
+
+.method public writeTo(Lcom/google/protobuf/nano/CodedOutputByteBufferNano;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 16908288
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908289
+    .line 16908290
+    const/4 v1, 0x1
+
+    .line 16908291
+    if-ne v0, v1, :cond_0
+
+    .line 16908292
+    .line 16908293
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908294
+    .line 16908295
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 16908296
+    .line 16908297
+    invoke-virtual {p1, v1, v0}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->writeMessage(ILcom/google/protobuf/nano/MessageNano;)V
+
+    .line 16908298
+    .line 16908299
+    .line 16908300
+    :cond_0
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908301
+    .line 16908302
+    const/4 v1, 0x2
+
+    .line 16908303
+    if-ne v0, v1, :cond_1
+
+    .line 16908304
+    .line 16908305
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908306
+    .line 16908307
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 16908308
+    .line 16908309
+    invoke-virtual {p1, v1, v0}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->writeMessage(ILcom/google/protobuf/nano/MessageNano;)V
+
+    .line 16908310
+    .line 16908311
+    .line 16908312
+    :cond_1
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908313
+    .line 16908314
+    const/4 v1, 0x3
+
+    .line 16908315
+    if-ne v0, v1, :cond_2
+
+    .line 16908316
+    .line 16908317
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908318
+    .line 16908319
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 16908320
+    .line 16908321
+    invoke-virtual {p1, v1, v0}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->writeMessage(ILcom/google/protobuf/nano/MessageNano;)V
+
+    .line 16908322
+    .line 16908323
+    .line 16908324
+    :cond_2
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908325
+    .line 16908326
+    const/4 v1, 0x4
+
+    .line 16908327
+    if-ne v0, v1, :cond_3
+
+    .line 16908328
+    .line 16908329
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908330
+    .line 16908331
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 16908332
+    .line 16908333
+    invoke-virtual {p1, v1, v0}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->writeMessage(ILcom/google/protobuf/nano/MessageNano;)V
+
+    .line 16908334
+    .line 16908335
+    .line 16908336
+    :cond_3
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908337
+    .line 16908338
+    const/4 v1, 0x5
+
+    .line 16908339
+    if-ne v0, v1, :cond_4
+
+    .line 16908340
+    .line 16908341
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908342
+    .line 16908343
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 16908344
+    .line 16908345
+    invoke-virtual {p1, v1, v0}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->writeMessage(ILcom/google/protobuf/nano/MessageNano;)V
+
+    .line 16908346
+    .line 16908347
+    .line 16908348
+    :cond_4
+    iget v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entryCase_:I
+
+    .line 16908349
+    .line 16908350
+    const/4 v1, 0x6
+
+    .line 16908351
+    if-ne v0, v1, :cond_5
+
+    .line 16908352
+    .line 16908353
+    iget-object v0, p0, Lcom/kuaishou/protobuf/livestream/nano/LiveCommentAction$Action;->entry_:Ljava/lang/Object;
+
+    .line 16908354
+    .line 16908355
+    check-cast v0, Lcom/google/protobuf/nano/MessageNano;
+
+    .line 16908356
+    .line 16908357
+    invoke-virtual {p1, v1, v0}, Lcom/google/protobuf/nano/CodedOutputByteBufferNano;->writeMessage(ILcom/google/protobuf/nano/MessageNano;)V
+
+    .line 16908358
+    .line 16908359
+    .line 16908360
+    :cond_5
+    invoke-super {p0, p1}, Lcom/google/protobuf/nano/MessageNano;->writeTo(Lcom/google/protobuf/nano/CodedOutputByteBufferNano;)V
+
+    .line 16908361
+    .line 16908362
+    .line 16908363
+    return-void
+.end method

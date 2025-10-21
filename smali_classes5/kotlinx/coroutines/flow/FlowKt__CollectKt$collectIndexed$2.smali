@@ -1,0 +1,266 @@
+.class public final Lkotlinx/coroutines/flow/FlowKt__CollectKt$collectIndexed$2;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lrgk/f;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lkotlinx/coroutines/flow/FlowKt__CollectKt;->d(Lrgk/e;Lqfk/q;Ldfk/c;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lrgk/f<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public b:I
+
+.field public final synthetic c:Lqfk/q;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lqfk/q<",
+            "Ljava/lang/Integer;",
+            "TT;",
+            "Ldfk/c<",
+            "-",
+            "Ltek/q1;",
+            ">;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lqfk/q;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lqfk/q<",
+            "-",
+            "Ljava/lang/Integer;",
+            "-TT;-",
+            "Ldfk/c<",
+            "-",
+            "Ltek/q1;",
+            ">;+",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 16908288
+    iput-object p1, p0, Lkotlinx/coroutines/flow/FlowKt__CollectKt$collectIndexed$2;->c:Lqfk/q;
+
+    .line 16908289
+    .line 16908290
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 16908291
+    .line 16908292
+    .line 16908293
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Ljava/lang/Object;Ldfk/c;)Ljava/lang/Object;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;",
+            "Ldfk/c<",
+            "-",
+            "Ltek/q1;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .line 34209792
+    const/4 v0, 0x4
+
+    .line 34209793
+    invoke-static {v0}, Lrfk/c0;->e(I)V
+
+    .line 34209794
+    .line 34209795
+    .line 34209796
+    new-instance v0, Lkotlinx/coroutines/flow/FlowKt__CollectKt$collectIndexed$2$emit$1;
+
+    .line 34209797
+    .line 34209798
+    invoke-direct {v0, p0, p2}, Lkotlinx/coroutines/flow/FlowKt__CollectKt$collectIndexed$2$emit$1;-><init>(Lkotlinx/coroutines/flow/FlowKt__CollectKt$collectIndexed$2;Ldfk/c;)V
+
+    .line 34209799
+    .line 34209800
+    .line 34209801
+    const/4 v0, 0x5
+
+    .line 34209802
+    invoke-static {v0}, Lrfk/c0;->e(I)V
+
+    .line 34209803
+    .line 34209804
+    .line 34209805
+    iget-object v0, p0, Lkotlinx/coroutines/flow/FlowKt__CollectKt$collectIndexed$2;->c:Lqfk/q;
+
+    .line 34209806
+    .line 34209807
+    iget v1, p0, Lkotlinx/coroutines/flow/FlowKt__CollectKt$collectIndexed$2;->b:I
+
+    .line 34209808
+    .line 34209809
+    add-int/lit8 v2, v1, 0x1
+
+    .line 34209810
+    .line 34209811
+    iput v2, p0, Lkotlinx/coroutines/flow/FlowKt__CollectKt$collectIndexed$2;->b:I
+
+    .line 34209812
+    .line 34209813
+    if-ltz v1, :cond_0
+
+    .line 34209814
+    .line 34209815
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 34209816
+    .line 34209817
+    .line 34209818
+    move-result-object v1
+
+    .line 34209819
+    invoke-interface {v0, v1, p1, p2}, Lqfk/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 34209820
+    .line 34209821
+    .line 34209822
+    sget-object p1, Ltek/q1;->a:Ltek/q1;
+
+    .line 34209823
+    .line 34209824
+    return-object p1
+
+    .line 34209825
+    :cond_0
+    new-instance p1, Ljava/lang/ArithmeticException;
+
+    .line 34209826
+    .line 34209827
+    const-string p2, "Index overflow has happened"
+
+    .line 34209828
+    .line 34209829
+    invoke-direct {p1, p2}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
+
+    .line 34209830
+    .line 34209831
+    .line 34209832
+    throw p1
+.end method
+
+.method public emit(Ljava/lang/Object;Ldfk/c;)Ljava/lang/Object;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;",
+            "Ldfk/c<",
+            "-",
+            "Ltek/q1;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .line 34209792
+    iget-object v0, p0, Lkotlinx/coroutines/flow/FlowKt__CollectKt$collectIndexed$2;->c:Lqfk/q;
+
+    .line 34209793
+    .line 34209794
+    iget v1, p0, Lkotlinx/coroutines/flow/FlowKt__CollectKt$collectIndexed$2;->b:I
+
+    .line 34209795
+    .line 34209796
+    add-int/lit8 v2, v1, 0x1
+
+    .line 34209797
+    .line 34209798
+    iput v2, p0, Lkotlinx/coroutines/flow/FlowKt__CollectKt$collectIndexed$2;->b:I
+
+    .line 34209799
+    .line 34209800
+    if-ltz v1, :cond_1
+
+    .line 34209801
+    .line 34209802
+    invoke-static {v1}, Lgfk/a;->f(I)Ljava/lang/Integer;
+
+    .line 34209803
+    .line 34209804
+    .line 34209805
+    move-result-object v1
+
+    .line 34209806
+    invoke-interface {v0, v1, p1, p2}, Lqfk/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 34209807
+    .line 34209808
+    .line 34209809
+    move-result-object p1
+
+    .line 34209810
+    invoke-static {}, Lffk/b;->h()Ljava/lang/Object;
+
+    .line 34209811
+    .line 34209812
+    .line 34209813
+    move-result-object p2
+
+    .line 34209814
+    if-ne p1, p2, :cond_0
+
+    .line 34209815
+    .line 34209816
+    return-object p1
+
+    .line 34209817
+    :cond_0
+    sget-object p1, Ltek/q1;->a:Ltek/q1;
+
+    .line 34209818
+    .line 34209819
+    return-object p1
+
+    .line 34209820
+    :cond_1
+    new-instance p1, Ljava/lang/ArithmeticException;
+
+    .line 34209821
+    .line 34209822
+    const-string p2, "Index overflow has happened"
+
+    .line 34209823
+    .line 34209824
+    invoke-direct {p1, p2}, Ljava/lang/ArithmeticException;-><init>(Ljava/lang/String;)V
+
+    .line 34209825
+    .line 34209826
+    .line 34209827
+    throw p1
+.end method

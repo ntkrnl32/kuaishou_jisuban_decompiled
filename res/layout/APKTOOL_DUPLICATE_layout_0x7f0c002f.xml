@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout n1:id="@id/root" n1:layout_width="fill_parent" n1:layout_height="fill_parent" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <ImageView n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070084" n1:layout_width="fill_parent" n1:layout_height="fill_parent" />
+    <ImageView n1:layout_gravity="center" n1:id="@id/iv_msg_icon" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07021b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:scaleType="centerCrop" />
+    <ImageView n1:id="@id/iv_icon_shadow" n1:layout_width="fill_parent" n1:layout_height="fill_parent" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700d8" />
+    <RelativeLayout n1:paddingLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060066" n1:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_width="fill_parent" n1:layout_height="fill_parent">
+        <FrameLayout n1:id="@id/btn_refresh" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006d" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006d" n1:layout_alignParentRight="true">
+            <ImageView n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f07021c" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_marginLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:layout_marginTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" />
+        </FrameLayout>
+        <ImageView n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f070215" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_alignParentRight="true" n1:layout_alignParentBottom="true" />
+        <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_alignParentBottom="true">
+            <LinearLayout n1:orientation="horizontal" n1:layout_width="fill_parent" n1:layout_height="wrap_content">
+                <TextView n1:textAppearance="@style/APKTOOL_DUPLICATE_style_0x7f1201e8" n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:ellipsize="end" n1:id="@id/tv_user_name" n1:paddingRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007b" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:maxLines="1" n1:layout_toLeftOf="@id/iv_spark_icon" />
+                <ImageView n1:layout_gravity="center_vertical" n1:id="@id/iv_spark_icon" n1:visibility="gone" n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06004a" n1:layout_marginRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060077" n1:layout_toLeftOf="@id/tv_user_status" />
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060088" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f05018f" n1:layout_gravity="center_vertical" n1:id="@id/tv_user_status" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700da" n1:paddingLeft="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006f" n1:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005c" n1:paddingRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06006f" n1:paddingBottom="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005c" n1:visibility="invisible" n1:layout_width="wrap_content" n1:layout_height="wrap_content" n1:text="在线" n1:maxLines="1" n1:layout_alignParentRight="true" n1:layout_centerInParent="true" />
+            </LinearLayout>
+            <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:textColor="@color/APKTOOL_DUPLICATE_color_0x7f050181" n1:ellipsize="end" n1:id="@id/tv_msg_content" n1:paddingRight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:maxLines="2" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

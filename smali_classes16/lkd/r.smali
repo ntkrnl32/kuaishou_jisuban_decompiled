@@ -1,0 +1,94 @@
+.class public final Llkd/r;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lhek/g;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lhek/g;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final b:Llkd/r;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Llkd/r<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Llkd/r;
+
+    invoke-direct {v0}, Llkd/r;-><init>()V
+
+    sput-object v0, Llkd/r;->b:Llkd/r;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public accept(Ljava/lang/Object;)V
+    .locals 2
+
+    .line 22413312
+    check-cast p1, Lcom/kwai/video/wayne/player/main/IWaynePlayer;
+
+    .line 22413313
+    .line 22413314
+    const-class v0, Llkd/r;
+
+    .line 22413315
+    .line 22413316
+    const-string v1, "1"
+
+    .line 22413317
+    .line 22413318
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 22413319
+    .line 22413320
+    .line 22413321
+    move-result v0
+
+    .line 22413322
+    if-eqz v0, :cond_0
+
+    .line 22413323
+    .line 22413324
+    goto :goto_0
+
+    .line 22413325
+    :cond_0
+    invoke-interface {p1}, Lcom/kwai/video/wayne/player/main/IMediaPlayerApi;->releaseAsync()V
+
+    .line 22413326
+    .line 22413327
+    .line 22413328
+    :goto_0
+    return-void
+.end method

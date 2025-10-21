@@ -1,0 +1,84 @@
+.class public final Lcom/kuaishou/live/ad/fanstop/n$d;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lhek/g;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/kuaishou/live/ad/fanstop/n;->xe()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lhek/g;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final b:Lcom/kuaishou/live/ad/fanstop/n$d;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/kuaishou/live/ad/fanstop/n$d<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/kuaishou/live/ad/fanstop/n$d;
+
+    invoke-direct {v0}, Lcom/kuaishou/live/ad/fanstop/n$d;-><init>()V
+
+    sput-object v0, Lcom/kuaishou/live/ad/fanstop/n$d;->b:Lcom/kuaishou/live/ad/fanstop/n$d;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public accept(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 16842752
+    check-cast p1, Lf37/d;
+
+    .line 16842753
+    .line 16842754
+    iget-object p1, p1, Lf37/d;->F:Lf37/e;
+
+    .line 16842755
+    .line 16842756
+    const/4 v0, 0x4
+
+    .line 16842757
+    iput v0, p1, Lf37/e;->z0:I
+
+    .line 16842758
+    .line 16842759
+    return-void
+.end method

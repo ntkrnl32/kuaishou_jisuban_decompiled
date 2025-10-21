@@ -1,0 +1,256 @@
+.class public final Ld21/g;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Landroid/animation/Animator$AnimatorListener;
+
+
+# instance fields
+.field public final synthetic a:Ld21/a;
+
+
+# direct methods
+.method public constructor <init>(Ld21/a;)V
+    .locals 0
+
+    .line 16842752
+    iput-object p1, p0, Ld21/g;->a:Ld21/a;
+
+    .line 16842753
+    .line 16842754
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 16842755
+    .line 16842756
+    .line 16842757
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 2
+
+    .line 16908288
+    const-class v0, Ld21/g;
+
+    .line 16908289
+    .line 16908290
+    const-string v1, "3"
+
+    .line 16908291
+    .line 16908292
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 16908293
+    .line 16908294
+    .line 16908295
+    move-result v0
+
+    .line 16908296
+    if-eqz v0, :cond_0
+
+    .line 16908297
+    .line 16908298
+    return-void
+
+    .line 16908299
+    :cond_0
+    const-string v0, "animator"
+
+    .line 16908300
+    .line 16908301
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16908302
+    .line 16908303
+    .line 16908304
+    return-void
+.end method
+
+.method public onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 2
+
+    .line 16908288
+    const-class v0, Ld21/g;
+
+    .line 16908289
+    .line 16908290
+    const-string v1, "2"
+
+    .line 16908291
+    .line 16908292
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 16908293
+    .line 16908294
+    .line 16908295
+    move-result v0
+
+    .line 16908296
+    if-eqz v0, :cond_0
+
+    .line 16908297
+    .line 16908298
+    return-void
+
+    .line 16908299
+    :cond_0
+    const-string v0, "animator"
+
+    .line 16908300
+    .line 16908301
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16908302
+    .line 16908303
+    .line 16908304
+    return-void
+.end method
+
+.method public onAnimationRepeat(Landroid/animation/Animator;)V
+    .locals 2
+
+    .line 16908288
+    const-class v0, Ld21/g;
+
+    .line 16908289
+    .line 16908290
+    const-string v1, "1"
+
+    .line 16908291
+    .line 16908292
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 16908293
+    .line 16908294
+    .line 16908295
+    move-result v0
+
+    .line 16908296
+    if-eqz v0, :cond_0
+
+    .line 16908297
+    .line 16908298
+    return-void
+
+    .line 16908299
+    :cond_0
+    const-string v0, "animator"
+
+    .line 16908300
+    .line 16908301
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16908302
+    .line 16908303
+    .line 16908304
+    return-void
+.end method
+
+.method public onAnimationStart(Landroid/animation/Animator;)V
+    .locals 2
+
+    .line 16973824
+    const-class v0, Ld21/g;
+
+    .line 16973825
+    .line 16973826
+    const-string v1, "4"
+
+    .line 16973827
+    .line 16973828
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 16973829
+    .line 16973830
+    .line 16973831
+    move-result v0
+
+    .line 16973832
+    if-eqz v0, :cond_0
+
+    .line 16973833
+    .line 16973834
+    return-void
+
+    .line 16973835
+    :cond_0
+    const-string v0, "animator"
+
+    .line 16973836
+    .line 16973837
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/a;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16973838
+    .line 16973839
+    .line 16973840
+    const-string p1, "UnionWidgetAbsorbAnimHelper"
+
+    .line 16973841
+    .line 16973842
+    const-string v0, "doShowAnimActionStart  doOnStart"
+
+    .line 16973843
+    .line 16973844
+    invoke-static {p1, v0}, Lmk8/c;->c(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 16973845
+    .line 16973846
+    .line 16973847
+    sget-object p1, Ld21/i;->a:Ld21/i;
+
+    .line 16973848
+    .line 16973849
+    iget-object v0, p0, Ld21/g;->a:Ld21/a;
+
+    .line 16973850
+    .line 16973851
+    invoke-virtual {v0}, Ld21/a;->b()Ljava/lang/String;
+
+    .line 16973852
+    .line 16973853
+    .line 16973854
+    move-result-object v0
+
+    .line 16973855
+    const/4 v1, 0x1
+
+    .line 16973856
+    invoke-virtual {p1, v0, v1}, Ld21/i;->c(Ljava/lang/String;Z)V
+
+    .line 16973857
+    .line 16973858
+    .line 16973859
+    iget-object p1, p0, Ld21/g;->a:Ld21/a;
+
+    .line 16973860
+    .line 16973861
+    iput-boolean v1, p1, Ld21/a;->c:Z
+
+    .line 16973862
+    .line 16973863
+    sget-object v0, Lck8/l;->a:Lck8/l;
+
+    .line 16973864
+    .line 16973865
+    invoke-virtual {p1}, Ld21/a;->b()Ljava/lang/String;
+
+    .line 16973866
+    .line 16973867
+    .line 16973868
+    move-result-object p1
+
+    .line 16973869
+    const-string v1, "change_to_absorb"
+
+    .line 16973870
+    .line 16973871
+    invoke-virtual {v0, v1, p1}, Lck8/l;->b(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 16973872
+    .line 16973873
+    .line 16973874
+    return-void
+.end method

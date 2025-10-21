@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout n1:orientation="vertical" n1:background="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700cc" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:minHeight="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060053" xmlns=""
+  xmlns:n1="http://schemas.android.com/apk/res/android">
+    <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rise_widget_bar" n1:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060069" n1:paddingStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:paddingEnd="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060050">
+        <ImageView n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060057" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701b4" n1:tint="@color/APKTOOL_DUPLICATE_color_0x7f0500a7" />
+        <ImageView n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007c" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701ac" n1:tint="@color/APKTOOL_DUPLICATE_color_0x7f0500a7" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060077" />
+        <FrameLayout n1:layout_width="0.0dip" n1:layout_height="wrap_content" n1:layout_weight="1.0" />
+        <ImageView n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005d" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005d" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701b0" n1:tint="@color/APKTOOL_DUPLICATE_color_0x7f05012b" />
+    </LinearLayout>
+    <LinearLayout n1:orientation="vertical" n1:layout_width="fill_parent" n1:layout_height="wrap_content" n1:paddingStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:paddingEnd="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052">
+        <LinearLayout n1:orientation="horizontal" n1:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060062">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rise_search_1" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_tv_1" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="快手放映厅" n1:maxLines="1" />
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_limit_tv_1" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" n1:maxEms="7" />
+                <ImageView n1:id="@id/rise_search_iv_1" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701ae" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007b" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rise_search_2" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005f">
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_tv_2" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="王者荣耀皮肤" n1:maxLines="1" />
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_limit_tv_2" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" n1:maxEms="7" />
+                <ImageView n1:id="@id/rise_search_iv_2" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007b" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060062">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rise_search_3" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_tv_3" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="有格局大气的头像" n1:maxLines="1" />
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_limit_tv_3" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" n1:maxEms="7" />
+                <ImageView n1:id="@id/rise_search_iv_3" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007b" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rise_search_4" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005f">
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_tv_4" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="高级感简短文案" n1:maxLines="1" />
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_limit_tv_4" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" n1:maxEms="7" />
+                <ImageView n1:id="@id/rise_search_iv_4" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007b" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060062">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rise_search_5" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_tv_5" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="白桃星座" n1:maxLines="1" />
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_limit_tv_5" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" n1:maxEms="7" />
+                <ImageView n1:id="@id/rise_search_iv_5" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701b2" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007b" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rise_search_6" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005f">
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_tv_6" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="NBA" n1:maxLines="1" />
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_limit_tv_6" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" n1:maxEms="7" />
+                <ImageView n1:id="@id/rise_search_iv_6" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007b" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout n1:orientation="horizontal" n1:paddingTop="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060085" n1:layout_width="fill_parent" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060062">
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rise_search_7" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0">
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_tv_7" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="小猪佩奇" n1:maxLines="1" />
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700de" n1:ellipsize="end" n1:id="@id/rise_search_limit_tv_7" n1:visibility="gone" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:maxLines="1" n1:maxEms="7" />
+                <ImageView n1:id="@id/rise_search_iv_7" n1:visibility="visible" n1:layout_width="wrap_content" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06007b" />
+            </LinearLayout>
+            <LinearLayout n1:gravity="center_vertical" n1:orientation="horizontal" n1:id="@id/rise_search_more" n1:layout_width="0.0dip" n1:layout_height="fill_parent" n1:layout_weight="1.0" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005f">
+                <TextView n1:textSize="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060051" n1:textColor="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700dd" n1:layout_width="wrap_content" n1:layout_height="fill_parent" n1:text="更多热搜" />
+                <ImageView n1:layout_width="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:layout_height="@dimen/APKTOOL_DUPLICATE_dimen_0x7f060052" n1:src="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0701b1" n1:tint="@drawable/APKTOOL_DUPLICATE_drawable_0x7f0700dd" n1:layout_marginStart="@dimen/APKTOOL_DUPLICATE_dimen_0x7f06005c" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

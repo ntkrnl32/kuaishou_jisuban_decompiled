@@ -1,0 +1,76 @@
+.class public final Ly6d/j;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "kSourceFile"
+
+
+# instance fields
+.field public final synthetic a:Landroid/widget/TextView;
+
+
+# direct methods
+.method public constructor <init>(Landroid/widget/TextView;)V
+    .locals 0
+
+    .line 22020096
+    iput-object p1, p0, Ly6d/j;->a:Landroid/widget/TextView;
+
+    .line 22020097
+    .line 22020098
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 22020099
+    .line 22020100
+    .line 22020101
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 2
+
+    .line 22675456
+    const-class v0, Ly6d/j;
+
+    .line 22675457
+    .line 22675458
+    const-string v1, "1"
+
+    .line 22675459
+    .line 22675460
+    invoke-static {p1, p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->applyVoidOneRefs(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Z
+
+    .line 22675461
+    .line 22675462
+    .line 22675463
+    move-result v0
+
+    .line 22675464
+    if-eqz v0, :cond_0
+
+    .line 22675465
+    .line 22675466
+    return-void
+
+    .line 22675467
+    :cond_0
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
+
+    .line 22675468
+    .line 22675469
+    .line 22675470
+    iget-object p1, p0, Ly6d/j;->a:Landroid/widget/TextView;
+
+    .line 22675471
+    .line 22675472
+    const/16 v0, 0x8
+
+    .line 22675473
+    .line 22675474
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setVisibility(I)V
+
+    .line 22675475
+    .line 22675476
+    .line 22675477
+    return-void
+.end method

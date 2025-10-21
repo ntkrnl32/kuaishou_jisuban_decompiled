@@ -1,0 +1,169 @@
+.class public final synthetic Lamf/v;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+# interfaces
+.implements Lqfk/a;
+
+
+# static fields
+.field public static final synthetic b:Lamf/v;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lamf/v;
+
+    invoke-direct {v0}, Lamf/v;-><init>()V
+
+    sput-object v0, Lamf/v;->b:Lamf/v;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 6
+
+    .line 65536
+    sget-object v0, Lamf/y;->a:Lamf/y;
+
+    .line 65537
+    .line 65538
+    const-class v0, Lamf/y;
+
+    .line 65539
+    .line 65540
+    const/4 v1, 0x0
+
+    .line 65541
+    const-string v2, "32"
+
+    .line 65542
+    .line 65543
+    invoke-static {v1, v0, v2}, Lcom/kwai/robust/PatchProxy;->applyWithListener(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 65544
+    .line 65545
+    .line 65546
+    move-result-object v1
+
+    .line 65547
+    const-class v3, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 65548
+    .line 65549
+    if-eq v1, v3, :cond_0
+
+    .line 65550
+    .line 65551
+    check-cast v1, Lcom/yxcorp/gifshow/gemini/opt/config/HomeFeedLoadMoreOptModel;
+
+    .line 65552
+    .line 65553
+    goto :goto_0
+
+    .line 65554
+    :cond_0
+    invoke-static {}, Lamf/y;->l()Lcom/yxcorp/gifshow/gemini/opt/config/HomeFeedLoadMoreOptModel;
+
+    .line 65555
+    .line 65556
+    .line 65557
+    move-result-object v1
+
+    .line 65558
+    invoke-virtual {v1}, Lcom/yxcorp/gifshow/gemini/opt/config/HomeFeedLoadMoreOptModel;->isValid()Z
+
+    .line 65559
+    .line 65560
+    .line 65561
+    move-result v1
+
+    .line 65562
+    if-eqz v1, :cond_1
+
+    .line 65563
+    .line 65564
+    invoke-static {}, Lamf/y;->l()Lcom/yxcorp/gifshow/gemini/opt/config/HomeFeedLoadMoreOptModel;
+
+    .line 65565
+    .line 65566
+    .line 65567
+    move-result-object v1
+
+    .line 65568
+    invoke-static {v0, v2}, Lcom/kwai/robust/PatchProxy;->onMethodExit(Ljava/lang/Class;Ljava/lang/String;)V
+
+    .line 65569
+    .line 65570
+    .line 65571
+    goto :goto_0
+
+    .line 65572
+    :cond_1
+    invoke-static {}, Lcom/kwai/sdk/switchconfig/a;->D()Lcom/kwai/sdk/switchconfig/a;
+
+    .line 65573
+    .line 65574
+    .line 65575
+    move-result-object v1
+
+    .line 65576
+    const-class v3, Lcom/yxcorp/gifshow/gemini/opt/config/HomeFeedLoadMoreOptModel;
+
+    .line 65577
+    .line 65578
+    new-instance v4, Lcom/yxcorp/gifshow/gemini/opt/config/HomeFeedLoadMoreOptModel;
+
+    .line 65579
+    .line 65580
+    invoke-direct {v4}, Lcom/yxcorp/gifshow/gemini/opt/config/HomeFeedLoadMoreOptModel;-><init>()V
+
+    .line 65581
+    .line 65582
+    .line 65583
+    const-string v5, "homeFeedLoadmoreOptimize"
+
+    .line 65584
+    .line 65585
+    invoke-interface {v1, v5, v3, v4}, Liib/f;->getValue(Ljava/lang/String;Ljava/lang/reflect/Type;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 65586
+    .line 65587
+    .line 65588
+    move-result-object v1
+
+    .line 65589
+    const-string v3, "getInstance().getValue(\n\u2026dLoadMoreOptModel()\n    )"
+
+    .line 65590
+    .line 65591
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/a;->o(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 65592
+    .line 65593
+    .line 65594
+    check-cast v1, Lcom/yxcorp/gifshow/gemini/opt/config/HomeFeedLoadMoreOptModel;
+
+    .line 65595
+    .line 65596
+    invoke-static {v0, v2}, Lcom/kwai/robust/PatchProxy;->onMethodExit(Ljava/lang/Class;Ljava/lang/String;)V
+
+    .line 65597
+    .line 65598
+    .line 65599
+    :goto_0
+    return-object v1
+.end method

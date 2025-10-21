@@ -1,0 +1,110 @@
+.class public Lcom/kwai/social/startup/follow/model/KwaiIdUpdateConfig;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# instance fields
+.field public mEnableUpdateKwaiId:Z
+    .annotation runtime Lxs/c;
+        value = "enableUpdateKwaiId"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1
+    .line 2
+    .line 3
+    return-void
+.end method
+
+
+# virtual methods
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    .line 327680
+    const-class v0, Lcom/kwai/social/startup/follow/model/KwaiIdUpdateConfig;
+
+    .line 327681
+    .line 327682
+    const-string v1, "1"
+
+    .line 327683
+    .line 327684
+    invoke-static {p0, v0, v1}, Lcom/kwai/robust/PatchProxy;->apply(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 327685
+    .line 327686
+    .line 327687
+    move-result-object v0
+
+    .line 327688
+    const-class v1, Lcom/kwai/robust/PatchProxyResult;
+
+    .line 327689
+    .line 327690
+    if-eq v0, v1, :cond_0
+
+    .line 327691
+    .line 327692
+    check-cast v0, Ljava/lang/String;
+
+    .line 327693
+    .line 327694
+    return-object v0
+
+    .line 327695
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 327696
+    .line 327697
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 327698
+    .line 327699
+    .line 327700
+    const-string v1, "KwaiIdUpdateConfig{mEnableUpdateKwaiId="
+
+    .line 327701
+    .line 327702
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 327703
+    .line 327704
+    .line 327705
+    iget-boolean v1, p0, Lcom/kwai/social/startup/follow/model/KwaiIdUpdateConfig;->mEnableUpdateKwaiId:Z
+
+    .line 327706
+    .line 327707
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 327708
+    .line 327709
+    .line 327710
+    const/16 v1, 0x7d
+
+    .line 327711
+    .line 327712
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 327713
+    .line 327714
+    .line 327715
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 327716
+    .line 327717
+    .line 327718
+    move-result-object v0
+
+    .line 327719
+    return-object v0
+.end method

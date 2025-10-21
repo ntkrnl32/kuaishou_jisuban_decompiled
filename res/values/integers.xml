@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="arg">220</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0001">150</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0002">240</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0003">300</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0004">300</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0005">300</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0006">300</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0007">150</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0008">150</integer>
+    <item type="integer" name="APKTOOL_DUPLICATE_integer_0x7f0a0009">0.5</item>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a000a">250</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a000b">150</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a000c">220</integer>
+    <item type="integer" name="APKTOOL_DUPLICATE_integer_0x7f0a000d">0.4</item>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a000e">300</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0010">100</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0011">100</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0012">100</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0013">300</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0014">300</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0015">300</integer>
+    <integer name="APKTOOL_DUPLICATE_integer_0x7f0a0016">250</integer>
+</resources>

@@ -1,0 +1,38 @@
+{
+  "easyGoVersion": "1.0",
+  "client": "com.kuaishou.nebula",
+  "logicEntities": [
+    {
+      "head": {
+        "function": "magicwindow",
+        "required": "true"
+      },
+      "body": {
+        "mode": "1",
+        "activityPairs": [
+          {"from": "com.yxcorp.gifshow.detail.PhotoDetailActivity", "to": "com.kuaishou.merchant.transaction.detail.self.selfdetail.MerchantSelfDetailActivity"},
+          {"from": "com.yxcorp.gifshow.detail.PhotoDetailActivity", "to": "com.kuaishou.merchant.basic.foldadapter.LiveMerchantFoldWrapperActivity"},
+          {"from": "com.yxcorp.gifshow.detail.PhotoDetailActivity", "to": "com.kuaishou.merchant.basic.MerchantYodaWebViewActivity"},
+          {"from": "com.yxcorp.gifshow.detail.PhotoDetailActivity", "to": "com.kuaishou.merchant.basic.MerchantYodaTranslucentWebViewActivity"},
+          {"from": "com.yxcorp.gifshow.detail.PhotoDetailActivity", "to": "com.kuaishou.merchant.transaction.detail.trilateral.MerchantDetailActivity"},
+          {"from": "com.kuaishou.live.core.basic.activity.LivePlayActivity", "to": "com.kuaishou.merchant.transaction.detail.self.selfdetail.MerchantSelfDetailActivity"},
+          {"from": "com.kuaishou.live.core.basic.activity.LivePlayActivity", "to": "com.kuaishou.merchant.basic.foldadapter.LiveMerchantFoldWrapperActivity"},
+          {"from": "com.kuaishou.live.core.basic.activity.LivePlayActivity", "to": "com.kuaishou.merchant.basic.MerchantYodaWebViewActivity"},
+          {"from": "com.kuaishou.live.core.basic.activity.LivePlayActivity", "to": "com.kuaishou.merchant.basic.MerchantYodaTranslucentWebViewActivity"},
+          {"from": "com.kuaishou.live.core.basic.activity.LivePlayActivity", "to": "com.kuaishou.merchant.transaction.detail.trilateral.MerchantDetailActivity"},
+          {"from": "com.kuaishou.live.core.basic.activity.LiveSlideActivity", "to": "com.kuaishou.merchant.transaction.detail.self.selfdetail.MerchantSelfDetailActivity"},
+          {"from": "com.kuaishou.live.core.basic.activity.LiveSlideActivity", "to": "com.kuaishou.merchant.basic.foldadapter.LiveMerchantFoldWrapperActivity"},
+          {"from": "com.kuaishou.live.core.basic.activity.LiveSlideActivity", "to": "com.kuaishou.merchant.basic.MerchantYodaWebViewActivity"},
+          {"from": "com.kuaishou.live.core.basic.activity.LiveSlideActivity", "to": "com.kuaishou.merchant.basic.MerchantYodaTranslucentWebViewActivity"},
+          {"from": "com.kuaishou.live.core.basic.activity.LiveSlideActivity", "to": "com.kuaishou.merchant.transaction.detail.trilateral.MerchantDetailActivity"},
+          {"from": "com.kuaishou.merchant.interpretation.MerchantInterpretationActivity", "to": "com.kuaishou.merchant.transaction.detail.trilateral.MerchantDetailActivity"},
+          {"from": "com.kuaishou.merchant.interpretation.MerchantInterpretationActivity", "to": "com.kuaishou.merchant.basic.MerchantYodaWebViewActivity"},
+          {"from": "com.kuaishou.merchant.interpretation.MerchantInterpretationActivity", "to": "com.kuaishou.merchant.basic.MerchantYodaTranslucentWebViewActivity"},
+          {"from": "com.kuaishou.merchant.interpretation.MerchantInterpretationActivity", "to": "com.kuaishou.merchant.transaction.detail.self.selfdetail.MerchantSelfDetailActivity"}
+        ],
+        "excludeDevice": "PAD",
+        "includeFoldDevice": "true"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/kwai/video/player/IMediaPlayer$OnPreparedListener;
+.super Ljava/lang/Object;
+.source "kSourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/kwai/video/player/IMediaPlayer;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "OnPreparedListener"
+.end annotation
+
+
+# virtual methods
+.method public abstract onPrepared(Lcom/kwai/video/player/IMediaPlayer;)V
+.end method

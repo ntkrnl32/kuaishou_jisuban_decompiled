@@ -1,0 +1,140 @@
+{
+  "result": 1,
+  "host-name": "public-xm-c-kce-node231.idchb1az1.hb1.kwaidc.com",
+  "ktraceId": "EJGBgIDg4JiOrAEYjAQgq_L1hMAxKOzCtDo=",
+  "data": {
+    "unfollowIntimateReminder": {
+      "subtitleText": "将同时解除双方的亲密关系",
+      "id": "3"
+    },
+    "intimateTypeList": [1, 2, 3, 4, 5, 6],
+    "metaInfoList": [{
+      "type": 100,
+      "nameMap": {
+        "en": "confidant",
+        "zh": "亲密朋友",
+        "tw": "親密朋友"
+      },
+      "upperLimit": -1,
+      "icon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/b25b66cb0e754b69aacb481f04d1b3cb.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/b25b66cb0e754b69aacb481f04d1b3cb.webp"],
+      "color": ["#18BFBA", "#18BFBA"],
+      "dialogBgStartColor": ["#0A18BFBA", "#0A18BFBA"],
+      "dialogBgEndColor": ["#0A18BFBA", "#0A18BFBA"],
+      "tagBgColor": ["#1A18BFBA", "#1A18BFBA"],
+      "dialogBgImage": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/ffaba216c16842cd8fdf615c4adf7b01.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/ffaba216c16842cd8fdf615c4adf7b01.webp"],
+      "avatarBorderColor": ["#E2F7F7", "#E2F7F7"],
+      "selectIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/467c98cf001843e9863ef7de8e00c3fe.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/467c98cf001843e9863ef7de8e00c3fe.webp"],
+      "shareIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/40b565db29de4f9a8caeb8e65d1b3598.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/40b565db29de4f9a8caeb8e65d1b3598.webp"],
+      "tagIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/467c98cf001843e9863ef7de8e00c3fe.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/467c98cf001843e9863ef7de8e00c3fe.webp"]
+    }, {
+      "type": 1,
+      "nameKey": "intimate_relation_type_1",
+      "nameMap": {
+        "en": "Lover",
+        "zh": "恋人",
+        "tw": "戀人"
+      },
+      "upperLimit": 1,
+      "icon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_lover.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_lover.png"],
+      "color": ["#FF6187", "#FF6187"],
+      "dialogBgStartColor": ["#0AFF6187", "#0AFF6187"],
+      "dialogBgEndColor": ["#0AFF6187", "#0AFF6187"],
+      "tagBgColor": ["#1AFF6187", "#1AFF6187"],
+      "dialogBgImage": ["https://static.yximgs.com/udata/pkg/kwai-client-image/intimate_relation/intimate_alert_background_new_1.png", "https://static.yximgs.com/udata/pkg/kwai-client-image/intimate_relation/intimate_alert_background_new_1.png"],
+      "avatarBorderColor": ["#FFE8EE", "#FFE8EE"],
+      "selectIcon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_lover.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_lover.png"],
+      "shareIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/d2e1643e6f1a4a2eb44974abf874a0bd.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/d2e1643e6f1a4a2eb44974abf874a0bd.webp"],
+      "tagIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/593f8b2e38ac40f0985b0a97d4066dd5.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/593f8b2e38ac40f0985b0a97d4066dd5.webp"]
+    }, {
+      "type": 2,
+      "nameMap": {
+        "en": "buddy",
+        "zh": "哥们",
+        "tw": "哥們"
+      },
+      "upperLimit": -1,
+      "icon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_brother.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_brother.png"],
+      "color": ["#5C9EFF", "#5C9EFF"],
+      "dialogBgStartColor": ["#0A5C9EFF", "#0A5C9EFF"],
+      "dialogBgEndColor": ["#0A5C9EFF", "#0A5C9EFF"],
+      "tagBgColor": ["#1A5C9EFF", "#1A5C9EFF"],
+      "dialogBgImage": ["https://static.yximgs.com/udata/pkg/kwai-client-image/intimate_relation/intimate_alert_background_new_3.png", "https://static.yximgs.com/udata/pkg/kwai-client-image/intimate_relation/intimate_alert_background_new_3.png"],
+      "avatarBorderColor": ["#E8F0FF", "#E8F0FF"],
+      "selectIcon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_brother.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_brother.png"],
+      "shareIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/232132d29d4a41ebab307d484688e48b.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/232132d29d4a41ebab307d484688e48b.webp"],
+      "tagIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/5184a9fae1c04bfea026a457d2470306.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/5184a9fae1c04bfea026a457d2470306.webp"]
+    }, {
+      "type": 3,
+      "nameMap": {
+        "en": "sister",
+        "zh": "姐妹",
+        "tw": "姐妹"
+      },
+      "upperLimit": -1,
+      "icon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_sister.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_sister.png"],
+      "color": ["#FE7527", "#FE7527"],
+      "dialogBgStartColor": ["#0AFE7527", "#0AFE7527"],
+      "dialogBgEndColor": ["#0AFE7527", "#0AFE7527"],
+      "tagBgColor": ["#1AFE7527", "#1AFE7527"],
+      "dialogBgImage": ["https://static.yximgs.com/udata/pkg/kwai-client-image/intimate_relation/intimate_alert_background_new_2.png", "https://static.yximgs.com/udata/pkg/kwai-client-image/intimate_relation/intimate_alert_background_new_2.png"],
+      "avatarBorderColor": ["#FFEEE6", "#FFEEE6"],
+      "selectIcon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_sister.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_sister.png"],
+      "shareIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/66a21f049b9640e1a036af043107e431.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/66a21f049b9640e1a036af043107e431.webp"],
+      "tagIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/bb012ba9183e4458802f394c73e07543.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/bb012ba9183e4458802f394c73e07543.webp"]
+    }, {
+      "type": 4,
+      "nameMap": {
+        "en": "classmate",
+        "zh": "同学",
+        "tw": "同學"
+      },
+      "upperLimit": -1,
+      "icon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_classmate.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_classmate.png"],
+      "color": ["#1FCD8C", "#1FCD8C"],
+      "dialogBgStartColor": ["#0A1FCD8C", "#0A1FCD8C"],
+      "dialogBgEndColor": ["#0A1FCD8C", "#0A1FCD8C"],
+      "tagBgColor": ["#1A1FCD8C", "#1A1FCD8C"],
+      "dialogBgImage": ["https://static.yximgs.com/udata/pkg/kwai-client-image/intimate_relation/intimate_alert_background_new_4.png", "https://static.yximgs.com/udata/pkg/kwai-client-image/intimate_relation/intimate_alert_background_new_4.png"],
+      "avatarBorderColor": ["#E5F7EB", "#E5F7EB"],
+      "selectIcon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_classmate.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_classmate.png"],
+      "shareIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/33ce4022d81144a48840c51345cfa02f.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/33ce4022d81144a48840c51345cfa02f.webp"],
+      "tagIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/e7ece5c6ff74431491a6034cd4258296.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/e7ece5c6ff74431491a6034cd4258296.webp"]
+    }, {
+      "type": 5,
+      "nameMap": {
+        "en": "CP",
+        "zh": "CP",
+        "tw": "CP"
+      },
+      "upperLimit": -1,
+      "icon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_cp.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_cp.png"],
+      "color": ["#A378FF", "#A378FF"],
+      "dialogBgStartColor": ["#0AA378FF", "#0AA378FF"],
+      "dialogBgEndColor": ["#0AA378FF", "#0AA378FF"],
+      "tagBgColor": ["#1AA378FF", "#1AA378FF"],
+      "dialogBgImage": ["https://s2-10652.kwimgs.com/kos/nlav10652/intimate/cp_background.png", "https://s2-10652.kwimgs.com/kos/nlav10652/intimate/cp_background.png"],
+      "avatarBorderColor": ["#F1EAFE", "#F1EAFE"],
+      "selectIcon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_cp.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_cp.png"],
+      "shareIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/7d80078e8ce846b681c1a6eed7692705.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/7d80078e8ce846b681c1a6eed7692705.webp"],
+      "tagIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/0f8e9cb843c04005835520fa1a05c3b5.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/0f8e9cb843c04005835520fa1a05c3b5.webp"]
+    }, {
+      "type": 6,
+      "nameMap": {
+        "en": "family",
+        "zh": "家人",
+        "tw": "家人"
+      },
+      "upperLimit": -1,
+      "icon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_family.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_intimate_family.png"],
+      "color": ["#FF6969", "#FF6969"],
+      "dialogBgStartColor": ["#0AFF6969", "#0AFF6969"],
+      "dialogBgEndColor": ["#0AFF6969", "#0AFF6969"],
+      "tagBgColor": ["#1AFF6969", "#1AFF6969"],
+      "dialogBgImage": ["https://s2-10652.kwimgs.com/kos/nlav10652/intimate/family_background.png", "https://s2-10652.kwimgs.com/kos/nlav10652/intimate/family_background.png"],
+      "avatarBorderColor": ["#FFEAEA", "#FFEAEA"],
+      "selectIcon": ["https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_family.png", "https://s1-11289.kwimgs.com/kos/nlav11289/1/social_friend_select_family.png"],
+      "shareIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/79ba386d5b9a4a289ee48abb612911dc.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/79ba386d5b9a4a289ee48abb612911dc.webp"],
+      "tagIcon": ["https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/6d5077d82f0840db8bb62f172633c3ba.webp", "https://ali2.a.kwimgs.com/kos/nlav11289/kidcdn/1/7/6d5077d82f0840db8bb62f172633c3ba.webp"]
+    }]
+  }
+}
